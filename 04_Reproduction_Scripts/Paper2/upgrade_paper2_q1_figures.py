@@ -214,7 +214,7 @@ print("  [1/13] Fig1_P2_StudyArea_OmoGibe_300dpi (with CAST NND)", flush=True)
 # ==============================================================================
 # FIG 2: 5-FAMILY DOT-AND-95%-CI BENCHMARK ACROSS SCHEMES + RMSE/ECE + ZONE RESIDUALS
 # ==============================================================================
-fig, axes = plt.subplots(1, 3, figsize=(W_WIDE, 3.55), gridspec_kw={"width_ratios": [1.22, 1.08, 0.92]})
+fig, axes = plt.subplots(1, 3, figsize=(W_WIDE, 3.55), gridspec_kw={"width_ratios": [1.18, 1.16, 0.88]})
 xm = np.arange(len(m_order)); short_ms = [s for s, _ in m_order]
 
 # Panel (a): Dot-and-95%-CI Yield R2 across 4 schemes + leaky Random-8 band
@@ -238,7 +238,7 @@ for sk, df_s, df_ci, lbl, col, mk, off in scheme_specs:
         ax.errorbar(xm + off, ym, yerr=[ylo, yhi], fmt=mk, color=col, ms=4.6, elinewidth=1.0, capsize=2.0, label=lbl, zorder=4)
     else:
         ax.plot(xm + off, ym, mk, color=col, ms=4.8, mec="white", mew=0.4, label=lbl, zorder=5)
-ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=6.4, rotation=0, ha="center")
+ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=5.9, rotation=0, ha="center")
 ax.set_ylim(0.32, 1.03); ax.set_ylabel("Out-of-sample grain yield $R^2$")
 ax.set_title("Five-family generalization", fontsize=7.9, pad=42)
 ax.grid(axis="y"); panel_label(ax, "a", x=-0.16, y=1.24)
@@ -255,7 +255,7 @@ r_hi  = [max(0.0, r_cis[i][1] - rmses[i]) for i in range(6)]
 eces  = [float(lopo_b.loc[mf, "Freq_ECE"]) for _, mf in m_order]
 ax.bar(xm, rmses, width=0.52, color="#1B4F72", alpha=0.85, edgecolor="white", label="LOPO RMSE (95% CI)", zorder=3)
 ax.errorbar(xm, rmses, yerr=[r_lo, r_hi], fmt="none", ecolor="#111111", lw=0.95, capsize=2.2, zorder=4)
-ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=6.4, rotation=0, ha="center")
+ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=5.9, rotation=0, ha="center")
 ax.set_ylim(0, 620); ax.set_ylabel("LOPO yield RMSE (kg ha$^{-1}$)")
 ax2 = ax.twinx(); ax2.spines["top"].set_visible(False)
 ax2.plot(xm, eces, color="#C84B31", marker="D", lw=1.6, ms=4.5, label="Shortfall ECE (right)", zorder=6)
@@ -967,9 +967,9 @@ print("  [12/13] Fig5_P2_Spatial_Yield_and_ShortfallRisk_Maps_300dpi (with 4-cla
 # ==============================================================================
 t9 = pd.read_csv(os.path.join(OUT_ROOT, "MapSPAM2020_Zonal_Summary_4320_AOA_AllCultivars.csv"))
 sub_t9 = t9[(t9.Domain == "Inside AOA") & (t9.Cultivar.isin(["Dekalb_XL82", "early"])) & (~t9.Zone.str.contains("Lowland:"))].copy()
-labels13 = [f"{r.Crop}\n{r.Zone.split(' (')[0]}" for _, r in sub_t9.iterrows()]
+labels13 = [f"{r.Crop}\n({'30N' if r.Crop == 'Maize' else '0N'})\n{r.Zone.split(' (')[0]}" for _, r in sub_t9.iterrows()]
 x13 = np.arange(len(labels13)); bw13 = 0.36
-fig, axes = plt.subplots(1, 2, figsize=(W_DOUBLE, 3.25))
+fig, axes = plt.subplots(1, 2, figsize=(W_DOUBLE, 3.45))
 
 ax = axes[0]
 ax.bar(x13 - bw13 / 2, sub_t9["CropWt_Base_kgha"] / 1000.0, width=bw13, color=SCEN_COLORS["Historical"], edgecolor="white", label="Baseline (1985–2014)")
@@ -978,7 +978,7 @@ ax.axhline(2.5, color="#C84B31", ls="--", lw=1.0, label="2.5 t ha$^{-1}$ thresho
 for i, (_, r) in enumerate(sub_t9.iterrows()):
     ty_s = r.CropWt_SSP585_kgha / 1000.0
     ax.text(i + bw13 / 2, ty_s + 0.14, f"{ty_s:.1f} t", ha="center", va="bottom", fontsize=6.4, fontweight="bold", color=CROP_COLORS["Maize"])
-ax.set_xticks(x13); ax.set_xticklabels(labels13, fontsize=6.8); ax.set_ylim(0, 6.20)
+ax.set_xticks(x13); ax.set_xticklabels(labels13, fontsize=6.2); ax.set_ylim(0, 6.20)
 ax.set_ylabel("Cropland-weighted yield (t ha$^{-1}$)")
 ax.set_title("MapSPAM 2020 yield (Inside AOA)", fontsize=8.0, pad=22)
 ax.grid(axis="y"); panel_label(ax, "a", x=-0.15, y=1.12); add_outside_legend(ax, ncol=3, y=1.01, fontsize=6.2)
@@ -990,7 +990,7 @@ for i, (_, r) in enumerate(sub_t9.iterrows()):
     v = r.CropWt_RiskArea_ge30_SSP585_pct
     ax.text(i + bw13 / 2, v + 1.2, f"{v:.1f}%", ha="center", va="bottom", fontsize=6.6,
             fontweight="bold" if v > 0 else "normal", color="#111111" if v > 0 else "#64748B")
-ax.set_xticks(x13); ax.set_xticklabels(labels13, fontsize=6.8); ax.set_ylim(0, 62)
+ax.set_xticks(x13); ax.set_xticklabels(labels13, fontsize=6.2); ax.set_ylim(0, 62)
 ax.set_ylabel("Cropland with shortfall prob. $\\geq 0.30$ (%)")
 ax.set_title("Yield-shortfall risk area (Inside AOA)", fontsize=8.0, pad=22)
 ax.grid(axis="y"); panel_label(ax, "b", x=-0.15, y=1.12); add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.4)
