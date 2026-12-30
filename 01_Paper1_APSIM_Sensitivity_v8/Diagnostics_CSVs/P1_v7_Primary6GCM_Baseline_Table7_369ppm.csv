@@ -1,0 +1,13 @@
+CO2,Crop_N,Management,Zone,Mean,Median,Spatial_SD,Within_CV_pct,Fail500_pct,n
+369,Maize_30N,adapted,Lowland,4398.0,4658.0,1159.0,24.2,1.2,20
+369,Maize_30N,adapted,Midland,5159.0,5270.0,596.0,16.7,0.3,20
+369,Maize_30N,adapted,Highland,4634.0,4672.0,416.0,20.7,0.9,20
+369,Maize_30N,fixed,Lowland,4227.0,4683.0,1430.0,19.7,1.1,20
+369,Maize_30N,fixed,Midland,4785.0,5029.0,890.0,19.2,0.0,20
+369,Maize_30N,fixed,Highland,4714.0,4875.0,552.0,19.4,0.2,20
+369,Sorghum_30N,adapted,Lowland,3355.0,3430.0,620.0,13.3,0.7,20
+369,Sorghum_30N,adapted,Midland,3884.0,3947.0,321.0,8.9,0.2,20
+369,Sorghum_30N,adapted,Highland,3379.0,3473.0,444.0,10.5,0.6,20
+369,Sorghum_30N,fixed,Lowland,3291.0,3308.0,702.0,11.4,0.6,20
+369,Sorghum_30N,fixed,Midland,3748.0,3764.0,304.0,6.7,0.0,20
+369,Sorghum_30N,fixed,Highland,3354.0,3379.0,420.0,9.1,0.2,20

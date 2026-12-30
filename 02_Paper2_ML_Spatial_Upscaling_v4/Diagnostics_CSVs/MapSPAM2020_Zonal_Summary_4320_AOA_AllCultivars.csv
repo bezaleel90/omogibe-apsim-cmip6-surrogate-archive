@@ -1,0 +1,61 @@
+Domain,Crop,Cultivar,Zone,Cropland_ha,Unw_Base_kgha,Unw_SSP585_kgha,Unw_Chg_pct,CropWt_Base_kgha,CropWt_SSP585_kgha,CropWt_Chg_pct,CropWt_MeanShortfallProb_Base_pct,CropWt_MeanShortfallProb_SSP585_pct,CropWt_RiskArea_ge30_Base_pct,CropWt_RiskArea_ge30_SSP585_pct
+Inside AOA,Maize,Dekalb_XL82,"Lowland (<1,200 m)",11293.5,4988.7,4152.6,-16.8,4941.7,3984.3,-19.4,3.8,15.3,0.0,0.5
+Inside AOA,Maize,Dekalb_XL82,  Lowland: Far-south (<500 m),1689.9,4772.4,4206.9,-11.8,5001.2,4230.4,-15.4,4.0,20.8,0.0,0.0
+Inside AOA,Maize,Dekalb_XL82,"  Lowland: Upper (500–1,200 m)",9603.6,5008.6,4147.6,-17.2,4931.3,3941.0,-20.1,3.8,14.3,0.0,0.6
+Inside AOA,Maize,Dekalb_XL82,"Midland (1,200–1,850 m)",96618.6,5091.1,4632.8,-9.0,4976.9,4597.1,-7.6,3.3,7.4,0.0,0.0
+Inside AOA,Maize,Dekalb_XL82,"Highland (≥1,850 m)",91042.5,4918.3,4896.2,-0.4,4869.4,4870.6,0.0,3.6,3.8,0.0,0.0
+All Pixels,Maize,Dekalb_XL82,"Lowland (<1,200 m)",13426.3,4348.1,3968.3,-8.7,4547.5,3825.2,-15.9,9.5,19.7,10.9,10.3
+All Pixels,Maize,Dekalb_XL82,  Lowland: Far-south (<500 m),3647.9,3213.4,3567.4,11.0,3540.1,3488.2,-1.5,24.2,34.5,40.0,36.3
+All Pixels,Maize,Dekalb_XL82,"  Lowland: Upper (500–1,200 m)",9778.4,4840.2,4142.1,-14.4,4923.4,3951.0,-19.8,4.0,14.2,0.0,0.6
+All Pixels,Maize,Dekalb_XL82,"Midland (1,200–1,850 m)",96697.9,5090.7,4632.9,-9.0,4976.9,4597.2,-7.6,3.3,7.4,0.0,0.0
+All Pixels,Maize,Dekalb_XL82,"Highland (≥1,850 m)",91047.9,4918.3,4896.1,-0.5,4869.4,4870.5,0.0,3.6,3.8,0.0,0.0
+Inside AOA,Maize,GH_5009,"Lowland (<1,200 m)",11293.5,4680.7,3829.4,-18.2,4616.0,3649.0,-20.9,5.9,20.6,0.0,12.1
+Inside AOA,Maize,GH_5009,  Lowland: Far-south (<500 m),1689.9,4418.4,3838.2,-13.1,4696.2,3916.2,-16.6,6.3,28.7,0.0,14.1
+Inside AOA,Maize,GH_5009,"  Lowland: Upper (500–1,200 m)",9603.6,4704.8,3828.6,-18.6,4601.9,3602.0,-21.7,5.9,19.1,0.0,11.8
+Inside AOA,Maize,GH_5009,"Midland (1,200–1,850 m)",96618.6,4811.2,4375.5,-9.1,4684.2,4343.3,-7.3,4.3,9.9,0.0,0.6
+Inside AOA,Maize,GH_5009,"Highland (≥1,850 m)",91042.5,4667.0,4660.5,-0.1,4619.2,4645.8,0.6,5.0,5.1,0.0,0.0
+All Pixels,Maize,GH_5009,"Lowland (<1,200 m)",13426.3,4088.9,3630.1,-11.2,4251.5,3502.0,-17.6,11.5,24.9,10.9,20.9
+All Pixels,Maize,GH_5009,  Lowland: Far-south (<500 m),3647.9,3014.8,3215.4,6.7,3333.4,3205.7,-3.8,26.1,40.9,40.3,45.7
+All Pixels,Maize,GH_5009,"  Lowland: Upper (500–1,200 m)",9778.4,4554.7,3809.9,-16.4,4594.0,3612.6,-21.4,6.0,19.0,0.0,11.6
+All Pixels,Maize,GH_5009,"Midland (1,200–1,850 m)",96697.9,4810.8,4375.6,-9.0,4684.1,4343.4,-7.3,4.3,9.9,0.0,0.6
+All Pixels,Maize,GH_5009,"Highland (≥1,850 m)",91047.9,4667.0,4660.4,-0.1,4619.2,4645.7,0.6,5.0,5.1,0.0,0.0
+Inside AOA,Maize,malawi_local,"Lowland (<1,200 m)",11293.5,2786.4,2679.9,-3.8,2775.5,2590.3,-6.7,16.7,34.9,17.5,77.6
+Inside AOA,Maize,malawi_local,  Lowland: Far-south (<500 m),1689.9,2731.1,2732.3,0.0,2859.8,2789.5,-2.5,13.4,32.0,2.3,97.5
+Inside AOA,Maize,malawi_local,"  Lowland: Upper (500–1,200 m)",9603.6,2791.5,2675.0,-4.2,2760.7,2555.3,-7.4,17.3,35.4,20.1,74.1
+Inside AOA,Maize,malawi_local,"Midland (1,200–1,850 m)",96618.6,2741.2,2663.9,-2.8,2679.9,2603.1,-2.9,17.4,26.1,20.4,30.9
+Inside AOA,Maize,malawi_local,"Highland (≥1,850 m)",91042.5,2665.0,2712.7,1.8,2629.4,2685.3,2.1,18.6,18.4,22.6,17.8
+All Pixels,Maize,malawi_local,"Lowland (<1,200 m)",13426.3,2478.5,2548.7,2.8,2566.2,2492.1,-2.9,21.7,37.1,26.5,79.2
+All Pixels,Maize,malawi_local,  Lowland: Far-south (<500 m),3647.9,1919.7,2320.3,20.9,2058.2,2316.8,12.6,33.4,42.6,43.4,96.4
+All Pixels,Maize,malawi_local,"  Lowland: Upper (500–1,200 m)",9778.4,2720.9,2647.8,-2.7,2755.7,2557.5,-7.2,17.4,35.1,20.3,72.8
+All Pixels,Maize,malawi_local,"Midland (1,200–1,850 m)",96697.9,2741.0,2663.9,-2.8,2679.8,2603.2,-2.9,17.4,26.1,20.3,30.9
+All Pixels,Maize,malawi_local,"Highland (≥1,850 m)",91047.9,2665.0,2712.6,1.8,2629.4,2685.3,2.1,18.6,18.4,22.6,17.8
+Inside AOA,Sorghum,Buster,"Lowland (<1,200 m)",1872.0,3696.0,2977.6,-19.4,3882.4,3159.9,-18.6,8.4,27.4,0.0,25.6
+Inside AOA,Sorghum,Buster,  Lowland: Far-south (<500 m),240.6,3443.6,3142.4,-8.7,3500.9,3118.8,-10.9,16.4,25.9,0.0,0.4
+Inside AOA,Sorghum,Buster,"  Lowland: Upper (500–1,200 m)",1631.4,3719.2,2962.5,-20.3,3938.7,3165.9,-19.6,7.3,27.6,0.0,29.3
+Inside AOA,Sorghum,Buster,"Midland (1,200–1,850 m)",45345.7,4138.5,3433.1,-17.0,4120.8,3868.7,-6.1,6.0,12.0,0.0,9.3
+Inside AOA,Sorghum,Buster,"Highland (≥1,850 m)",43264.9,4115.4,3975.8,-3.4,4220.5,4065.3,-3.7,6.2,9.3,2.1,10.0
+All Pixels,Sorghum,Buster,"Lowland (<1,200 m)",7699.9,3243.2,3009.7,-7.2,1707.7,2401.6,40.6,49.7,42.3,73.6,78.1
+All Pixels,Sorghum,Buster,  Lowland: Far-south (<500 m),6015.3,2412.6,2984.1,23.7,1089.1,2186.4,100.7,61.5,46.4,94.2,92.0
+All Pixels,Sorghum,Buster,"  Lowland: Upper (500–1,200 m)",1684.6,3603.5,3020.9,-16.2,3916.5,3170.2,-19.1,7.8,27.3,0.0,28.4
+All Pixels,Sorghum,Buster,"Midland (1,200–1,850 m)",45397.4,4137.7,3433.1,-17.0,4120.4,3868.5,-6.1,6.0,12.0,0.0,9.3
+All Pixels,Sorghum,Buster,"Highland (≥1,850 m)",43265.7,4115.4,3975.6,-3.4,4220.5,4065.3,-3.7,6.2,9.3,2.1,10.0
+Inside AOA,Sorghum,early,"Lowland (<1,200 m)",1872.0,3042.4,2665.7,-12.4,3188.3,2789.8,-12.5,10.1,33.4,0.2,52.7
+Inside AOA,Sorghum,early,  Lowland: Far-south (<500 m),240.6,2899.4,2787.5,-3.9,2984.0,2801.6,-6.1,20.1,36.6,0.0,100.0
+Inside AOA,Sorghum,early,"  Lowland: Upper (500–1,200 m)",1631.4,3055.6,2654.5,-13.1,3218.4,2788.0,-13.4,8.6,33.0,0.2,45.7
+Inside AOA,Sorghum,early,"Midland (1,200–1,850 m)",45345.7,3319.3,2909.0,-12.4,3312.8,3122.7,-5.7,5.6,15.2,0.0,10.1
+Inside AOA,Sorghum,early,"Highland (≥1,850 m)",43264.9,3362.5,3258.7,-3.1,3404.0,3292.6,-3.3,4.7,11.2,1.3,11.7
+All Pixels,Sorghum,early,"Lowland (<1,200 m)",7699.9,2686.3,2619.5,-2.5,1499.9,2128.5,41.9,50.8,50.0,73.6,87.9
+All Pixels,Sorghum,early,  Lowland: Far-south (<500 m),6015.3,2047.1,2535.3,23.8,1022.6,1943.6,90.1,62.4,54.9,94.2,100.0
+All Pixels,Sorghum,early,"  Lowland: Upper (500–1,200 m)",1684.6,2963.5,2656.1,-10.4,3204.2,2788.8,-13.0,9.1,32.6,0.2,44.5
+All Pixels,Sorghum,early,"Midland (1,200–1,850 m)",45397.4,3318.8,2909.0,-12.3,3312.6,3122.6,-5.7,5.6,15.2,0.0,10.1
+All Pixels,Sorghum,early,"Highland (≥1,850 m)",43265.7,3362.5,3258.7,-3.1,3404.0,3292.6,-3.3,4.7,11.2,1.3,11.7
+Inside AOA,Sorghum,medium,"Lowland (<1,200 m)",1872.0,3556.8,2940.8,-17.3,3708.7,3091.9,-16.6,8.3,26.7,0.0,24.6
+Inside AOA,Sorghum,medium,  Lowland: Far-south (<500 m),240.6,3357.7,3083.0,-8.2,3418.2,3048.4,-10.8,16.4,25.6,0.0,0.4
+Inside AOA,Sorghum,medium,"  Lowland: Upper (500–1,200 m)",1631.4,3575.1,2927.7,-18.1,3751.5,3098.3,-17.4,7.1,26.8,0.0,28.1
+Inside AOA,Sorghum,medium,"Midland (1,200–1,850 m)",45345.7,3951.4,3300.1,-16.5,3948.7,3660.8,-7.3,5.0,11.1,0.0,8.6
+Inside AOA,Sorghum,medium,"Highland (≥1,850 m)",43264.9,3982.3,3806.8,-4.4,4074.3,3876.1,-4.9,4.9,8.3,1.8,8.0
+All Pixels,Sorghum,medium,"Lowland (<1,200 m)",7699.9,3142.1,2952.5,-6.0,1685.4,2328.0,38.1,49.6,41.8,73.6,77.8
+All Pixels,Sorghum,medium,  Lowland: Far-south (<500 m),6015.3,2374.1,2901.5,22.2,1111.6,2111.2,89.9,61.4,46.1,94.2,92.0
+All Pixels,Sorghum,medium,"  Lowland: Upper (500–1,200 m)",1684.6,3475.2,2974.5,-14.4,3734.2,3102.1,-16.9,7.6,26.5,0.0,27.2
+All Pixels,Sorghum,medium,"Midland (1,200–1,850 m)",45397.4,3950.7,3300.1,-16.5,3948.4,3660.7,-7.3,5.0,11.1,0.0,8.6
+All Pixels,Sorghum,medium,"Highland (≥1,850 m)",43265.7,3982.3,3806.7,-4.4,4074.3,3876.1,-4.9,4.9,8.3,1.8,8.0

@@ -1,0 +1,2 @@
+Model,Validation,n,Yield_R2,Yield_RMSE,Yield_MAE,Yield_Bias,Willmott_d,KGE,Freq_R2,Freq_RMSE,Freq_MAE,Freq_ECE,Brier_vs_Bin,ROC_AUC,PR_AUC,Precision,Recall,F1,MCC
+HGB (Nested-Tuned),5-Block Spatial-Block CV,4320,0.638,745.4,521.3,-161.2,0.88,0.719,0.438,0.213,0.125,0.038,0.083,0.846,0.615,0.554,0.641,0.594,0.521

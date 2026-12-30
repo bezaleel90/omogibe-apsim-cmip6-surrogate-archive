@@ -1,0 +1,5 @@
+Subset,n,Yield_R2,Yield_RMSE,Yield_Bias_APSIMminusSurr,pShort_R2,pShort_RMSE,pShort_Bias_APSIMminusSurr,pShort_ECE
+"All 2,880 Single-GCM Runs",2880,0.774,549.4,-252.1,0.728,0.161,0.067,0.067
+"Maize (30N, n=1,440)",1440,0.695,665.8,-332.8,0.723,0.142,0.041,0.041
+"Sorghum (0N, n=1,440)",1440,0.635,400.4,-171.4,0.678,0.177,0.093,0.093
+SSP5-8.5 Adapted (n=720),720,0.722,619.8,-352.6,0.684,0.176,0.068,0.068

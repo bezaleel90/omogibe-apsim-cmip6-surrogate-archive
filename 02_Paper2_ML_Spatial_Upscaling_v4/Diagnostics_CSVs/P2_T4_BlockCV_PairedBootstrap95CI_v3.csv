@@ -1,0 +1,19 @@
+Resampling,Contrast,Delta_R2,R2_CI95,R2_Excl0,Delta_RMSE,RMSE_CI95,RMSE_Excl0
+Profile-cluster (60 profiles),HGB - Ens-4,0.0301,"[-0.0191, +0.0701]",False,-30.7,"[-74.8, +17.9]",False
+Profile-cluster (60 profiles),HGB - ET,0.0253,"[-0.0033, +0.0485]",False,-25.8,"[-49.3, +3.0]",False
+Profile-cluster (60 profiles),HGB - RF,0.0727,"[+0.0522, +0.0932]",True,-72.0,"[-94.5, -48.4]",True
+Profile-cluster (60 profiles),HGB - MLP,0.1518,"[+0.0079, +0.2777]",True,-143.7,"[-262.6, -7.0]",True
+Profile-cluster (60 profiles),Ens-4 - ET,-0.0049,"[-0.0287, +0.0243]",False,4.9,"[-22.7, +30.5]",False
+Profile-cluster (60 profiles),Ens-4 - RF,0.0426,"[+0.0126, +0.0838]",True,-41.4,"[-74.9, -12.8]",True
+Profile-cluster (60 profiles),Ens-4 - MLP,0.1217,"[+0.0232, +0.2093]",True,-113.1,"[-192.7, -20.3]",True
+Profile-cluster (60 profiles),ET - RF,0.0474,"[+0.0301, +0.0681]",True,-46.2,"[-63.9, -29.4]",True
+Profile-cluster (60 profiles),ET - MLP,0.1265,"[-0.0001, +0.2367]",False,-117.9,"[-220.4, +0.1]",False
+Block-cluster (5 blocks),HGB - Ens-4,0.0301,"[-0.0752, +0.1241]",False,-30.7,"[-128.0, +82.5]",False
+Block-cluster (5 blocks),HGB - ET,0.0253,"[-0.0483, +0.0758]",False,-25.8,"[-77.1, +49.1]",False
+Block-cluster (5 blocks),HGB - RF,0.0727,"[+0.0236, +0.1182]",True,-72.0,"[-115.1, -29.3]",True
+Block-cluster (5 blocks),HGB - MLP,0.1518,"[-0.1295, +0.4859]",False,-143.7,"[-410.2, +119.2]",False
+Block-cluster (5 blocks),Ens-4 - ET,-0.0049,"[-0.0601, +0.0416]",False,4.9,"[-42.6, +53.9]",False
+Block-cluster (5 blocks),Ens-4 - RF,0.0426,"[-0.0207, +0.1270]",False,-41.4,"[-117.4, +22.0]",False
+Block-cluster (5 blocks),Ens-4 - MLP,0.1217,"[-0.0472, +0.3478]",False,-113.1,"[-291.4, +54.4]",False
+Block-cluster (5 blocks),ET - RF,0.0474,"[+0.0069, +0.1007]",True,-46.2,"[-98.4, -9.3]",True
+Block-cluster (5 blocks),ET - MLP,0.1265,"[-0.0743, +0.4079]",False,-117.9,"[-354.5, +87.5]",False

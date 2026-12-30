@@ -1,0 +1,8 @@
+Model,Short,n_pairs,Mean_dY_APSIM,Mean_dY_Surr,OLS_Slope,Pearson_r,Corr_R2,RMSE_dY,Sign_Agree_pct,Sign_Agree_ge100_pct
+Histogram Gradient Boosting (HGB),HGB,648,-267.4,-157.6,0.733,0.922,0.849,352.9,90.0,92.7
+Random Forest (RF),RF,648,-267.4,-77.9,0.672,0.907,0.824,416.8,92.3,94.6
+Extremely Randomized Trees (ET),ET,648,-267.4,-146.3,0.605,0.933,0.87,395.9,93.2,95.3
+RBF-Kernel Support Vector Regression (SVR),SVR,648,-267.4,-254.4,0.804,0.908,0.824,345.2,92.4,96.4
+Multi-Layer Perceptron Neural Net (MLP),MLP,648,-267.4,-203.4,0.735,0.903,0.815,366.4,88.6,92.4
+5-Model Multi-Family Ensemble (HGB+RF+ET+SVR+MLP),Ens-5,648,-267.4,-167.9,0.71,0.942,0.888,331.1,92.1,95.8
+Tree-Boosted Ensemble (HGB+ET),HGB+ET,648,-267.4,-152.0,0.669,0.937,0.879,359.1,91.2,94.1

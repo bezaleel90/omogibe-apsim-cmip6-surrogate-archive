@@ -1,0 +1,1201 @@
+Source,Region_Group,Admin_1,Admin_2_Zone,Spatial_Level,Crop,Year,Season,Area_ha,Production_t,Yield_kgha,QC_Flag
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,1997,Meher,57925.9766593694,117533.13627309978,2029.02,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,1998,Meher,62979.96765260365,145989.3332194409,2318.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,1999,Meher,74779.57472358443,175719.47004424184,2349.83,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2000,Meher,78719.73850067891,184289.67433042737,2341.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2001,Meher,53037.18016512888,149410.09848138908,2817.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2003,Meher,61044.692864560784,124675.76213919913,2042.37,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2004,Meher,55470.68378979128,127592.10986205812,2300.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2005,Meher,76215.44419501073,202330.06225485943,2654.71,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2006,Meher,79754.24,205834.56,2580.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2007,Meher,95897.23,238761.68,2489.77,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2008,Meher,77460.41,182540.62,2356.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2010,Meher,121854.26,344417.06,2826.47,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2011,Meher,111413.61,433805.08,3893.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2012,Meher,115649.92,445279.03,3850.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2013,Meher,124707.64,499227.78,4003.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2014,Meher,132274.38,555960.65,4203.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2015,Meher,126372.4,556018.48,4399.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2016,Meher,135191.93,603621.26,4464.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2019,Meher,142114.58,661392.28,4653.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2020,Meher,192235.75,911804.14,4743.16,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Maize,2021,Meher,200135.14,934917.66,4671.43,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,1997,Meher,15630.0,20285.0,1297.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,1998,Meher,22710.0,44376.0,1954.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,1999,Meher,31800.0,46112.0,1450.06,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2000,Meher,27840.0,38739.0,1391.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2001,Meher,25458.31,51279.93,2014.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2003,Meher,36561.0,59908.6,1638.59,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2004,Meher,36117.0,52915.6,1465.12,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2005,Meher,34322.94,67255.14,1959.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2006,Meher,36112.67,73529.66,2036.12,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2007,Meher,52840.48,87139.55,1649.11,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2008,Meher,55901.76,103578.23,1852.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2010,Meher,51172.61,124604.41,2434.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2011,Meher,53900.89,127055.7,2357.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2012,Meher,43392.9,97808.45,2254.02,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2013,Meher,36071.65,98473.39,2729.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2014,Meher,39818.74,112534.62,2826.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2015,Meher,41887.24,121912.95,2910.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2016,Meher,36605.32,111253.62,3039.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2019,Meher,36571.8,116634.79,3189.2,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2020,Meher,35380.76,107902.33,3049.75,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,East Wellega,Zone (admin_2),Sorghum,2021,Meher,33425.41,101871.12,3047.71,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,1997,Meher,68955.4732665785,129895.21972416398,1883.76,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,1998,Meher,79968.91932741356,156588.20460986206,1958.11,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,1999,Meher,89941.49064802569,179017.56829775174,1990.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2000,Meher,118015.36935575287,283714.697525033,2404.05,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2001,Meher,103059.565607406,247121.0508936331,2397.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2003,Meher,112677.1689023238,211011.9760627243,1872.71,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2004,Meher,100828.0491214812,230515.8869450217,2286.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2005,Meher,109248.42837710182,256429.6730001889,2347.22,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2006,Meher,133094.49756326413,311914.194122832,2343.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2007,Meher,121486.55556440148,253833.24995450667,2089.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2008,Meher,115963.06544213818,287827.8584020472,2482.06,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2010,Meher,160127.1825589991,417850.67349445546,2609.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2011,Meher,134939.23715098097,380235.1437759454,2817.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2012,Meher,143541.87703724764,452169.3883167472,3150.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2013,Meher,148969.72415979527,487856.1589707136,3274.87,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2014,Meher,164083.32662780778,576416.2173585441,3512.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2015,Meher,151828.7528376457,543559.6104663064,3580.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2016,Meher,164879.80143872616,662805.7394512368,4019.93,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2019,Meher,172113.53,799173.69,4643.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2020,Meher,188042.37,878549.0,4672.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Maize,2021,Meher,201384.96,929483.45,4615.46,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,1997,Meher,33793.73323257132,40670.44568297752,1203.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,1998,Meher,28966.057056489703,34335.97940676365,1185.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,1999,Meher,36232.3540525222,43058.50972983185,1188.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2000,Meher,41228.55280559229,54588.42792367277,1324.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2001,Meher,34709.94091819384,48298.29299829964,1391.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2003,Meher,47390.53126771207,55102.421783487625,1162.73,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2004,Meher,65282.67239750614,114129.139599471,1748.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2005,Meher,58330.77905157755,77833.76801624788,1334.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2006,Meher,55259.97780494739,78614.1210719363,1422.62,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2007,Meher,66515.11754620414,100582.13189081605,1512.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2008,Meher,72074.11459766846,114321.98111174296,1586.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2010,Meher,61882.50234290588,104860.21473130508,1694.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2011,Meher,71434.97992891668,122927.424961615,1720.83,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2012,Meher,64831.19819732727,124441.16758316748,1919.46,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2013,Meher,67030.16191071937,118644.22140744951,1770.01,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2014,Meher,65333.33637475121,125417.39435882852,1919.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2015,Meher,68630.07172590276,137997.21798407735,2010.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2016,Meher,49869.78532840489,123690.07323286892,2480.26,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2019,Meher,51968.06,156976.39,3020.63,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2020,Meher,63090.95,189971.68,3011.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Jimma,Zone (admin_2),Sorghum,2021,Meher,44834.53,127631.44,2846.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,1997,Meher,16898.20467335454,32818.8572914118,1942.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,1998,Meher,21897.581355517497,50880.46831416687,2323.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,1999,Meher,23506.93418155126,52301.890261805725,2224.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2000,Meher,28080.61108392464,60865.72388059702,2167.54,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2001,Meher,37625.064911304136,105977.89268962565,2816.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2003,Meher,47876.20975019258,100032.2764608782,2089.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2004,Meher,47824.58523164961,92860.80115549688,1941.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2005,Meher,53565.48059755695,147800.5356553318,2759.25,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2006,Meher,59109.25,139360.51,2357.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2007,Meher,75772.9,162585.69,2145.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2008,Meher,66435.44,159492.9,2400.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2010,Meher,118344.54,354124.73,2992.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2011,Meher,94732.66,289350.01,3054.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2012,Meher,102581.78,333450.37,3250.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2013,Meher,99547.03,315629.24,3170.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2014,Meher,100074.88,345253.63,3449.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2015,Meher,102865.15,357951.99,3479.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2016,Meher,98354.31,404221.04,4109.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2019,Meher,93756.63,426931.08,4553.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2020,Meher,108930.79,504055.49,4627.3,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Maize,2021,Meher,105222.66,488263.93,4640.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,1997,Meher,12999.417665769512,22694.47057744067,1745.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,1998,Meher,11545.808661609984,18199.18473207732,1576.26,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2000,Meher,13196.69317347688,21517.047284071446,1630.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2001,Meher,23983.34414974309,41648.16663750917,1736.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2003,Meher,45853.634862991086,83749.8111257841,1826.46,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2004,Meher,48811.90414878398,82921.42197644987,1698.8,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2005,Meher,44046.4817167382,82007.65877957521,1861.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2006,Meher,61179.11,122266.17,1998.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2007,Meher,81211.53,119864.54,1475.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2008,Meher,61114.62,101067.51,1653.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2010,Meher,77758.49,191458.05,2462.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2011,Meher,87502.79,263011.73,3005.75,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2012,Meher,71716.35,208301.57,2904.52,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2013,Meher,75217.04,220179.05,2927.25,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2014,Meher,94845.5,277896.22,2929.99,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2015,Meher,77189.91,224574.53,2909.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2016,Meher,72176.19,220887.91,3060.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2019,Meher,62158.67,198927.67,3200.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2020,Meher,50627.85,159454.51,3149.54,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,West Shewa,Zone (admin_2),Sorghum,2021,Meher,51210.94,180481.34,3524.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,1997,Meher,12304.807927575235,23897.78933202838,1942.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,1998,Meher,15945.21654024957,37049.75776853438,2323.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,1999,Meher,17117.10300954245,38084.79814044531,2224.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2000,Meher,20447.52874969415,44320.74626865672,2167.54,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2001,Meher,27397.53754587717,77170.18697088328,2816.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2003,Meher,14064.514616497829,22218.90772793053,1579.78,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2004,Meher,12669.58017366136,18834.623154848046,1486.6,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2005,Meher,18757.175500723588,41129.29395803184,2192.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2006,Meher,19135.87,43324.2,2264.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2007,Meher,16713.49,24963.5,1493.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2008,Meher,14434.51,25462.24,1763.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2010,Meher,20981.09,58037.59,2766.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2011,Meher,21298.62,69811.51,3277.75,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2012,Meher,23637.78,76549.64,3238.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2013,Meher,22132.34,60699.83,2742.59,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2014,Meher,28202.1,79408.52,2815.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2015,Meher,27886.73,80307.44,2879.77,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2016,Meher,26965.99,91937.19,3409.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2019,Meher,33081.89,137605.86,4159.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2020,Meher,30340.16,133514.77,4400.6,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Maize,2021,Meher,26229.61,116580.12,4444.6,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,1997,Meher,9465.818448739908,16525.489356496208,1745.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,1998,Meher,8407.340347443112,13252.145828235867,1576.26,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2000,Meher,9609.469048201614,15668.122094445804,1630.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2001,Meher,17464.01164668461,30327.049584046978,1736.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2003,Meher,4554.379305354559,4666.541316931983,1024.63,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2004,Meher,4696.193342981187,6526.282011577424,1389.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2005,Meher,6178.932162083936,9017.54210274964,1459.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2006,Meher,4741.67,8072.61,1702.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2007,Meher,4031.47,4397.85,1090.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2008,Meher,5060.04,9249.77,1828.0,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2010,Meher,6940.22,9606.43,1384.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2011,Meher,4740.48,7371.2,1554.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2012,Meher,4126.52,6636.13,1608.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2013,Meher,6175.3,13331.41,2158.83,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2014,Meher,28202.1,79408.52,2815.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2015,Meher,6398.2,16251.85,2540.07,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2019,Meher,5439.78,16304.3,2997.24,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2020,Meher,3558.39,10706.92,3008.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Oromia),Oromia,Southwest Shewa,Zone (admin_2),Sorghum,2021,Meher,1844.12,5359.0,2905.99,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,1997,Meher,12178.02491103203,27561.112099644128,2263.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,1998,Meher,17656.837824097613,44503.45386375191,2520.47,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,1999,Meher,18937.824097610577,34723.383324860195,1833.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2000,Meher,20690.52491103203,42512.73195221149,2054.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2001,Meher,16404.673741738687,29256.49743263853,1783.42,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2003,Meher,10233.976531424025,22680.803261734283,2216.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2004,Meher,7121.459824980111,15453.905330151152,2170.05,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2005,Meher,10426.86346459825,23210.02560461416,2225.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2006,Meher,8960.416507557677,22586.75949085123,2520.73,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2007,Meher,18794.68676213206,42674.99361575179,2270.59,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2008,Meher,19160.42603818616,39186.40307875895,2045.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2010,Meher,13167.261957040571,37865.4161575179,2875.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2011,Meher,17412.738794749403,66864.60133253779,3839.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2012,Meher,18265.356416070008,66839.44334128877,3659.36,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2013,Meher,20827.623910103423,74165.62319809069,3560.93,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2014,Meher,18538.53021479713,67731.88038583931,3653.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2015,Meher,29580.88,108824.87,3678.89,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2016,Meher,32150.82,126672.77,3939.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2019,Meher,32681.19,143016.31,4376.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2020,Meher,31858.67,139788.84,4387.78,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Maize,2021,Meher,31863.56,140512.95,4409.83,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,1997,Meher,3319.3124046771736,4798.072572445349,1445.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,1998,Meher,6729.505592272496,5916.33896797153,879.16,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,1999,Meher,4427.1924250127095,4283.514234875445,967.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2000,Meher,7149.288256227758,8796.827020843924,1230.45,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2001,Meher,4344.945316471785,4387.884322572446,1009.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2003,Meher,3601.231105807478,4613.288424821002,1281.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2004,Meher,1536.3452665075577,2350.4192521877485,1529.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2005,Meher,3712.899645982498,4298.837159904534,1157.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2006,Meher,3462.09600636436,4591.728289578361,1326.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2007,Meher,2868.537517899761,4025.852366746221,1403.45,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2008,Meher,4002.024164677804,6318.591169451074,1578.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2011,Meher,5076.365568814637,8458.998233890214,1666.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2020,Meher,323.18,954.42,2953.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gurage,Zone (admin_2),Sorghum,2021,Meher,1355.02,4084.4,3014.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,1995,Meher,76600.0,175759.0,2294.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,1997,Meher,18930.0,32078.0,1694.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,1998,Meher,16610.0,24222.0,1458.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,1999,Meher,18500.0,30167.0,1630.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2000,Meher,28550.0,47418.0,1660.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2001,Meher,21872.69,33749.05,1542.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2003,Meher,26943.0,41768.3,1550.25,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2004,Meher,23474.0,40876.1,1741.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2005,Meher,20713.95,37547.49,1812.67,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2006,Meher,21210.01,43839.83,2066.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2007,Meher,17622.35,27655.93,1569.37,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2008,Meher,23931.34,45183.59,1888.05,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2010,Meher,14636.27,26801.18,1831.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2011,Meher,21111.4,55251.22,2617.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2012,Meher,24125.09,64264.25,2663.79,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2013,Meher,21337.06,67277.77,3153.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2014,Meher,22733.54,78291.57,3443.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2015,Meher,20792.19,68408.36,3290.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2016,Meher,20041.09,72500.31,3617.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2019,Meher,21118.21,91038.32,4310.89,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2020,Meher,16599.69,71896.72,4331.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Maize,2021,Meher,27421.29,119012.95,4340.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,1995,Meher,20510.0,27280.0,1330.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,1997,Meher,7540.0,12135.0,1609.42,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,1998,Meher,7160.0,6930.0,967.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,1999,Meher,5930.0,6342.0,1069.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2000,Meher,11240.0,11142.0,991.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2001,Meher,6969.57,6577.23,943.71,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2003,Meher,9175.0,8507.0,927.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2004,Meher,9771.0,11296.5,1156.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2005,Meher,8070.78,10692.37,1324.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2006,Meher,8203.56,12087.14,1473.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2007,Meher,7047.76,8235.46,1168.52,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2008,Meher,9097.22,14251.28,1566.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2010,Meher,7156.19,10074.48,1407.8,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2011,Meher,7338.22,13174.66,1795.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2012,Meher,7671.22,13807.87,1799.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2013,Meher,8055.57,16629.2,2064.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2014,Meher,7070.16,13538.37,1914.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2015,Meher,5665.61,10595.75,1870.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2016,Meher,5182.61,10013.0,1932.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2019,Meher,5526.61,15437.08,2793.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2020,Meher,4653.75,13160.18,2827.87,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Hadiya,Zone (admin_2),Sorghum,2021,Meher,4697.23,12978.7,2763.05,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,1997,Meher,16621.035294117646,30537.512941176472,1837.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,1998,Meher,16348.870588235292,31426.162352941177,1922.22,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,1999,Meher,18614.8,26910.76,1445.66,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2000,Meher,21000.98823529412,41270.92941176471,1965.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2001,Meher,14399.120611764709,25558.930564705883,1775.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2005,Meher,2473.49,4620.95,1868.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2008,Meher,5697.05,11700.72,2053.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2011,Meher,3058.37,7947.55,2598.62,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2012,Meher,3095.72,8322.3,2688.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2013,Meher,2721.93,6383.29,2345.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2015,Meher,3240.23,8522.29,2630.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2019,Meher,4325.06,18502.19,4277.9,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Maize,2021,Meher,5123.73,21132.88,4124.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,1997,Meher,1784.894117647059,2407.708235294117,1348.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,1998,Meher,1253.2235294117647,1559.5670588235294,1244.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,1999,Meher,2455.8117647058825,2790.6376470588234,1136.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2000,Meher,4234.376470588235,3610.929411764706,852.77,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2001,Meher,3632.0126823529417,3449.9155058823526,949.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2003,Meher,1588.0,1436.4,904.53,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2004,Meher,1811.0,1472.2,812.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2005,Meher,2129.78,1724.34,809.63,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2006,Meher,1724.33,1474.18,854.93,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2007,Meher,2211.89,2445.77,1105.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2008,Meher,3140.13,5468.78,1741.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2010,Meher,3134.49,4820.37,1537.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2011,Meher,2689.93,5387.19,2002.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2012,Meher,2880.67,5480.52,1902.52,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2013,Meher,3766.96,7924.63,2103.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2014,Meher,2813.11,5994.86,2131.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2015,Meher,2787.95,5575.2,1999.75,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2016,Meher,2069.03,4532.14,2190.47,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2019,Meher,3189.85,8422.33,2640.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2020,Meher,1650.38,4241.6,2570.07,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Kembata Tembaro,Zone (admin_2),Sorghum,2021,Meher,1007.2,2582.42,2563.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,1997,Meher,8365.563999091524,14562.94678264446,1740.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,1998,Meher,5973.810689465837,7400.615250035643,1238.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,1999,Meher,52070.0,90403.0,1736.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2000,Meher,116020.0,173284.0,1493.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2001,Meher,19177.98,31895.55,1663.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2003,Meher,20811.0,45598.8,2191.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2005,Meher,13408.37,25364.87,1891.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2006,Meher,19821.38,38072.99,1920.8,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2008,Meher,20791.26,37823.08,1819.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2010,Meher,3056.8,5223.94,1708.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2011,Meher,24152.63,58198.22,2409.6,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2012,Meher,19139.91,49241.05,2572.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2013,Meher,9811.98,24763.1,2523.76,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2014,Meher,12504.05,33036.15,2642.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2015,Meher,14422.49,38922.19,2698.71,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2016,Meher,13719.43,41983.23,3060.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2019,Meher,15255.27,66045.93,4329.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Maize,2021,Meher,23765.16,92912.9,3909.63,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,1997,Meher,1997.6720202452725,2227.978439864254,1115.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,1998,Meher,1505.7870221905864,1440.0666259273196,956.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,1999,Meher,22610.0,23544.0,1041.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2000,Meher,39480.0,37434.0,948.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2001,Meher,2999.06,2654.3,885.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2003,Meher,3563.0,3025.2,849.06,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2005,Meher,3243.54,2379.35,733.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2006,Meher,2607.05,1866.13,715.8,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2008,Meher,1701.68,2231.43,1311.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2010,Meher,1541.77,1636.25,1061.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2011,Meher,1098.83,1353.23,1231.52,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2012,Meher,2472.31,3274.5,1324.47,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2013,Meher,1914.2,2358.0,1231.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2014,Meher,1710.25,2334.72,1365.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2015,Meher,1445.52,1893.35,1309.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2016,Meher,1373.94,1850.39,1346.78,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2019,Meher,1582.2,4030.26,2547.25,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2020,Meher,1200.37,3089.95,2574.16,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Wolayita,Zone (admin_2),Sorghum,2021,Meher,395.76,864.07,2183.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,1997,Meher,7630.0,10875.0,1425.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,1998,Meher,4150.0,8485.0,2044.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,1999,Meher,8810.0,8281.0,939.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2000,Meher,14890.0,18383.0,1234.59,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2001,Meher,5394.58,7846.71,1454.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2003,Meher,8591.0,9701.7,1129.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2004,Meher,10262.0,19343.7,1884.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2005,Meher,9578.11,9427.9,984.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2006,Meher,10262.49,12233.48,1192.06,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2007,Meher,15404.71,17571.99,1140.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2008,Meher,16530.64,27260.33,1649.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2010,Meher,18719.34,42003.55,2243.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2011,Meher,17154.94,28325.63,1651.16,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2012,Meher,19896.48,48578.07,2441.54,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2013,Meher,23397.04,62079.54,2653.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2014,Meher,22833.27,63350.45,2774.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2015,Meher,26948.13,69167.33,2566.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2016,Meher,22396.77,53973.28,2409.87,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2019,Meher,27217.4,108174.62,3974.47,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2020,Meher,33923.61,130185.1,3837.6,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Maize,2021,Meher,33627.36,127362.34,3787.46,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,1997,Meher,8360.0,4291.0,513.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,1998,Meher,7190.0,9295.0,1292.77,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,1999,Meher,13440.0,10325.0,768.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2000,Meher,30690.0,19544.0,636.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2001,Meher,8017.14,7148.87,891.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2003,Meher,10661.0,6075.6,569.89,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2004,Meher,8160.0,5363.3,657.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2005,Meher,10060.18,7884.79,783.76,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2006,Meher,11686.5,10406.19,890.45,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2007,Meher,10476.17,8562.71,817.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2008,Meher,9446.74,15132.47,1601.87,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2010,Meher,9802.92,18173.0,1853.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2011,Meher,14780.72,24635.63,1666.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2012,Meher,16878.42,28904.34,1712.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2013,Meher,16562.57,29913.92,1806.12,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2014,Meher,15334.91,33298.1,2171.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2015,Meher,9634.5,20155.76,2092.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2016,Meher,15739.02,33686.55,2140.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2019,Meher,14662.02,40009.7,2728.8,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2020,Meher,8676.82,20511.71,2363.97,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,South Omo,Zone (admin_2),Sorghum,2021,Meher,10787.66,26195.4,2428.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,1997,Meher,2210.0,3761.0,1701.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,1999,Meher,5685.0,11627.0,2045.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2000,Meher,11015.0,20737.5,1882.66,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2001,Meher,1163.42,1864.6,1602.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2003,Meher,1590.0,1839.4,1156.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2004,Meher,1475.0,3036.5,2058.64,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2005,Meher,1869.73,3960.47,2118.2,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2006,Meher,2146.67,5434.28,2531.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2007,Meher,1459.64,1970.92,1350.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2008,Meher,997.18,1887.52,1892.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2010,Meher,515.69,1080.3,2094.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2011,Meher,1573.15,5373.14,3415.53,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2012,Meher,1671.36,5628.9,3367.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2013,Meher,2456.63,7446.73,3031.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Maize,2019,Meher,3626.85,15674.56,4321.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,1997,Meher,1891.412689141906,2925.7994556432145,1546.89,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,1999,Meher,3704.289211260618,4812.630868375434,1299.2,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2000,Meher,4784.161507829527,6488.723566262085,1356.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2001,Meher,4721.08,8318.18,1761.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2003,Meher,4920.0,7517.1,1527.87,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2004,Meher,4835.0,11558.1,2390.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2005,Meher,5312.71,8809.56,1658.2,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2006,Meher,6362.51,10811.79,1699.3,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2007,Meher,7354.58,13748.48,1869.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2008,Meher,7510.3,15291.09,2036.02,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2010,Meher,8177.43,21456.45,2623.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2011,Meher,7399.81,17174.42,2320.93,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2012,Meher,7704.86,21033.15,2729.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2013,Meher,7800.36,18108.76,2321.53,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2014,Meher,7621.59,18805.1,2467.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2015,Meher,9495.3,24690.5,2600.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2016,Meher,7699.46,21555.96,2799.67,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2019,Meher,7744.97,21920.93,2830.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Sheka,Zone (admin_2),Sorghum,2021,Meher,9896.75,18231.34,1842.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,1997,Meher,2507.235890014472,5827.187650747709,2324.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,1998,Meher,1270.3328509406658,2634.2691751085385,2073.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,1999,Meher,1946.3579353593827,3945.832127351664,2027.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2000,Meher,4813.892908827786,10267.780993728897,2132.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2001,Meher,3554.9930535455865,5748.935890014472,1617.14,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2003,Meher,3248.634828750603,3344.6526772793054,1029.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2004,Meher,3045.084418716836,2596.4563434635797,852.67,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2005,Meher,3636.1792088760258,7012.4044862518085,1928.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2006,Meher,4343.427737578389,10507.402170767004,2419.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2007,Meher,4545.689242643512,7509.264351181862,1651.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2008,Meher,3905.552918475639,7158.039604438013,1832.79,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2010,Meher,2379.329715388326,6423.0666184274005,2699.53,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2011,Meher,3420.2337674867345,7593.934635793536,2220.3,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2012,Meher,4473.900578871201,10320.945537867825,2306.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2013,Meher,3702.756536420647,7003.244717800289,1891.36,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2014,Meher,4382.035455861072,10753.88017366136,2454.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2015,Meher,14098.09,34255.03,2429.76,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2016,Meher,12775.95,41462.91,3245.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2019,Meher,12935.02,56476.89,4366.2,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2020,Meher,14418.5,62470.01,4332.63,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Maize,2021,Meher,18928.54,82999.83,4384.9,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,1997,Meher,1838.6396526772792,2612.725518572118,1421.01,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,1998,Meher,1556.3434635793535,2828.1620839363245,1817.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,1999,Meher,1864.6406174626147,2399.1461649782923,1286.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2001,Meher,1431.887988422576,2104.97496382055,1470.07,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2003,Meher,1921.8427399903524,2372.290882778582,1234.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2004,Meher,2016.189097925712,2329.1664254703333,1155.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2005,Meher,1939.2373854317416,2507.135600578871,1292.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2006,Meher,2657.1351664254707,3432.0270622286544,1291.63,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2007,Meher,3264.398842257598,6162.161794500724,1887.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2008,Meher,4323.45528219971,7945.08137964303,1837.67,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2010,Meher,4455.417607332369,8480.604679208876,1903.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2011,Meher,5969.568933912205,9149.01148094549,1532.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2012,Meher,5530.223203087314,9643.638977327546,1743.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2013,Meher,6347.5932465026535,11603.948287506031,1828.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2014,Meher,6062.923540762181,13204.37824409069,2177.89,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2015,Meher,15452.36,34301.72,2219.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2016,Meher,15586.71,39895.78,2559.6,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2020,Meher,11025.74,30125.27,2732.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Bench Sheko,Zone (admin_2),Sorghum,2021,Meher,5757.74,16138.49,2802.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,1997,Meher,920.0,1472.0,1600.0,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,1998,Meher,1540.0,1800.0,1168.83,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,1999,Meher,1390.0,1871.0,1346.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2000,Meher,2060.0,3816.0,1852.43,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2001,Meher,1704.55,2239.05,1313.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2003,Meher,1969.0,2406.1,1221.99,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2004,Meher,1601.0,2228.8,1392.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2005,Meher,2025.4,3939.07,1944.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2006,Meher,1967.45,3628.05,1844.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2007,Meher,2332.65,3334.41,1429.45,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2008,Meher,1658.6,2354.79,1419.75,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2010,Meher,3648.61,6824.25,1870.37,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2011,Meher,2323.29,3896.5,1677.15,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2012,Meher,2460.66,4065.83,1652.33,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2013,Meher,2578.24,5654.15,2193.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2014,Meher,2984.15,6703.06,2246.22,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2015,Meher,3301.39,7625.94,2309.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2016,Meher,3552.03,9896.43,2786.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2019,Meher,4029.78,17287.45,4289.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2020,Meher,6017.12,25844.36,4295.14,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Maize,2021,Meher,5473.29,23075.9,4216.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,1997,Meher,670.0,594.0,886.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,1998,Meher,570.0,522.0,915.79,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,1999,Meher,430.0,403.0,937.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2000,Meher,600.0,622.0,1036.67,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2001,Meher,616.45,626.95,1017.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2003,Meher,649.0,559.4,861.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2004,Meher,1008.0,1170.8,1161.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2005,Meher,963.73,870.2,902.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2006,Meher,923.26,949.19,1028.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2007,Meher,1041.36,1120.69,1076.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2008,Meher,1588.42,2245.2,1413.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2010,Meher,1764.27,2315.6,1312.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2011,Meher,777.76,930.47,1196.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2012,Meher,1140.36,1324.24,1161.25,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2013,Meher,1505.78,2288.41,1519.75,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2014,Meher,1287.45,1940.72,1507.41,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2015,Meher,1098.55,1667.07,1517.52,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2016,Meher,869.27,1404.16,1615.33,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2019,Meher,1152.79,2991.8,2595.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2020,Meher,703.19,1756.22,2497.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Yem Special Woreda,Zone (admin_2),Sorghum,2021,Meher,1160.6,3042.58,2621.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,1997,Meher,1480.0,2003.0,1353.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,1998,Meher,5540.0,5191.0,937.0,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,1999,Meher,3350.0,2653.0,791.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2000,Meher,380.0,412.0,1084.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2001,Meher,4056.14,3655.72,901.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2003,Meher,3832.0,2068.1,539.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2004,Meher,4573.0,5608.8,1226.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2005,Meher,6414.38,5267.28,821.17,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2006,Meher,5500.23,4395.71,799.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2007,Meher,9957.95,14082.34,1414.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2008,Meher,7381.780000000001,12917.87,1749.97,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2010,Meher,10195.3,14662.27,1438.14,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2011,Meher,10363.39,22302.34,2152.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2012,Meher,11762.206318528484,27568.1017044068,2343.79,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2013,Meher,9252.30009455802,18451.28697946235,1994.24,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2014,Meher,13558.802389110511,29632.62239322102,2185.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2015,Meher,13369.467692548134,29283.372436665537,2190.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2016,Meher,12977.870561920798,29311.3480118832,2258.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2019,Meher,22739.34,84189.91,3702.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2020,Meher,26039.87,97664.75,3750.59,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Maize,2021,Meher,9805.68,29470.94,3005.5,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,1997,Meher,1940.0,2604.0,1342.27,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,1998,Meher,3710.0,3105.0,836.93,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,1999,Meher,7270.0,5809.0,799.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2000,Meher,1050.0,721.0,686.67,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2001,Meher,9255.45,8095.69,874.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2003,Meher,8268.0,3364.2000000000003,406.89,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2004,Meher,8578.0,9164.9,1068.42,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2005,Meher,7900.42,7142.52,904.07,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2006,Meher,9830.35,7756.150000000001,789.0,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2007,Meher,8115.22,8601.66,1059.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2008,Meher,6086.9400000000005,10643.54,1748.59,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2010,Meher,7173.240000000001,5864.88,817.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2011,Meher,8534.410000000002,15122.21,1771.91,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2012,Meher,2115.4550928793738,3569.4955299224625,1687.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2013,Meher,1162.458994890074,1483.9771719861624,1276.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2014,Meher,1523.5206274253972,2218.7113030140267,1456.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2015,Meher,1503.783588095635,2409.566823998063,1602.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2016,Meher,934.5641275156046,1437.2722002866058,1537.91,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2019,Meher,10938.27,24958.49,2281.76,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Segen Area Peoples Zone,Zone (admin_2),Sorghum,2021,Meher,2157.54,3816.38,1768.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,1997,Meher,9638.964705882354,17709.487058823528,1837.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,1998,Meher,9481.129411764708,18224.837647058823,1922.22,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,1999,Meher,10795.2,15606.24,1445.66,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2000,Meher,12179.011764705883,23934.070588235296,1965.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2001,Meher,8350.419388235294,14822.279435294118,1775.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2003,Meher,12308.0,24912.3,2024.07,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2004,Meher,12804.0,20493.4,1600.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2005,Meher,11894.24,21163.14,1779.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2006,Meher,12894.5,28057.94,2175.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2007,Meher,16632.63,33250.03,1999.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2008,Meher,17340.04,34419.27,1984.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2010,Meher,18492.39,46974.92,2540.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2011,Meher,21078.91,56507.1,2680.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2012,Meher,19445.5,53038.74,2727.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2013,Meher,19507.09,59623.99,3056.53,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2014,Meher,19534.41,68247.27,3493.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2015,Meher,20622.93,65152.16,3159.21,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2016,Meher,19897.77,73024.49,3669.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2019,Meher,20319.83,88104.43,4335.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2020,Meher,23188.4,98979.46,4268.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Maize,2021,Meher,20953.31,88711.29,4233.76,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,1997,Meher,1035.105882352941,1396.2917647058823,1348.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,1998,Meher,726.7764705882353,904.4329411764706,1244.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,1999,Meher,1424.1882352941177,1618.3623529411766,1136.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2000,Meher,2455.6235294117646,2094.070588235294,852.77,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2001,Meher,2106.297317647059,2000.694494117647,949.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2003,Meher,2854.0,3900.9,1366.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2004,Meher,3235.0,4627.8,1430.54,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2005,Meher,3337.99,3210.28,961.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2006,Meher,3384.4,4087.16,1207.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2007,Meher,3750.64,5382.06,1434.97,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2008,Meher,4135.59,6533.74,1579.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2010,Meher,3083.92,5798.91,1880.37,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2011,Meher,3166.79,4926.69,1555.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2012,Meher,3522.68,5449.38,1546.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2013,Meher,4452.77,7396.43,1661.09,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2014,Meher,4730.92,9307.88,1967.46,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2015,Meher,2908.19,4272.03,1468.97,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2016,Meher,3978.88,8726.14,2193.11,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2019,Meher,3939.3,10891.96,2764.95,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2020,Meher,2026.86,4891.7,2413.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Alaba Special Woreda,Zone (admin_2),Sorghum,2021,Meher,1404.11,3278.01,2334.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,1997,Meher,16098.646363147674,28024.85645732819,1740.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,1998,Meher,11495.96915886911,14241.70418073184,1238.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2001,Meher,6422.015496363279,10703.219675643795,1666.64,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2003,Meher,6771.607430705721,7900.970670336151,1166.78,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2004,Meher,5164.043247493612,1874.4841556909769,362.99,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2005,Meher,6582.392205622175,8368.652123058777,1271.37,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2006,Meher,7424.404800471791,9124.370021623748,1228.97,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2007,Meher,10520.9786986436,14023.3879673678,1332.9,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2008,Meher,12696.994470218204,20857.09720267348,1642.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2010,Meher,14854.52460978966,29904.835736190285,2013.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2011,Meher,14592.544729703164,37168.70109494791,2547.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2012,Meher,12987.31304501671,37928.6384136033,2920.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2013,Meher,16587.34628857873,54870.31525063888,3307.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2014,Meher,22188.96935915077,75983.99891488107,3424.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2015,Meher,19931.85083153136,66663.05583644584,3344.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2016,Meher,54160.80958249497,170704.85975855132,3151.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2019,Meher,57521.31,233439.3,4058.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2020,Meher,57797.17,229941.28,3978.42,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Maize,2021,Meher,38504.13,127660.89,3315.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,1997,Meher,2581.4248040834914,2879.030566250149,1115.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,1998,Meher,1945.802879229668,1860.877896885788,956.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2001,Meher,3471.831065460979,3643.715284057401,1049.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2003,Meher,4060.174759190092,2325.91173579713,572.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2004,Meher,3891.6304305091408,3126.865382347159,803.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2005,Meher,3944.344122272458,2768.323162964419,701.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2006,Meher,4593.162296048752,4071.333556123452,886.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2007,Meher,1868.7730214271671,1798.5113465696872,962.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2008,Meher,3521.317230194614,4861.438372321604,1380.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2010,Meher,4518.309241203066,5261.547110281109,1164.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2011,Meher,4773.066899941026,6965.080821702379,1459.25,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2012,Meher,8115.51791429133,10125.376099862397,1247.66,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2013,Meher,4750.191366227638,6432.015793198349,1354.05,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2014,Meher,4172.669380774523,6050.791769215647,1450.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2015,Meher,5872.247143699627,8691.098734027915,1480.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2016,Meher,7584.929502012073,11705.866161971831,1543.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2019,Meher,7707.5,20498.61,2659.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2020,Meher,1425.16,3678.34,2581.0,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gofa,Zone (admin_2),Sorghum,2021,Meher,716.49,1431.11,1997.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,1997,Meher,881.9010955223825,1535.2316619707915,1740.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,1998,Meher,629.7615070610138,780.1758132810717,1238.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2001,Meher,619.4602909376844,976.3959484961669,1576.2,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2003,Meher,875.4055435423629,1651.546373107922,1886.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2004,Meher,911.5402005111068,1249.56754472184,1370.83,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2005,Meher,868.5435502260664,1736.380155297818,1999.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2006,Meher,899.3459622567328,1905.4382701002555,2118.69,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2007,Meher,766.0641085118931,1163.532610575978,1518.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2008,Meher,758.6123825437389,1111.323786121486,1464.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2010,Meher,1744.8412168272066,3376.6011047768825,1935.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2011,Meher,1371.6116237468057,3116.732404167486,2272.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2012,Meher,1608.3563986632591,3479.196911735797,2163.2,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2013,Meher,1105.8569137015922,2637.899948889325,2385.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2014,Meher,1447.091267937881,3536.556809514449,2443.91,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2015,Meher,1570.1234774916454,3784.953084332613,2410.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2016,Meher,2358.70041750503,6508.500241448692,2759.36,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2019,Meher,1580.91,6639.8,4199.99,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2020,Meher,2646.35,11245.85,4249.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Maize,2021,Meher,2201.25,8343.98,3790.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,1997,Meher,1250.0240605183208,1394.136088367722,1115.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,1998,Meher,942.2317520988076,901.1078459904388,956.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2001,Meher,485.5947631216827,613.7172754079024,1263.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2003,Meher,543.0192647926086,662.9611362296049,1220.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2004,Meher,403.5655592687242,522.569412227246,1294.88,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2005,Meher,495.6202182032632,542.4269628464714,1094.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2006,Meher,456.0863160998624,646.505510123845,1417.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2007,Meher,185.16828582661688,202.4022744250049,1093.07,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2008,Meher,382.8515844309024,562.2302142716728,1468.53,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2010,Meher,452.8007037546688,650.7911775113033,1437.26,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2011,Meher,426.0880047179084,524.324263809711,1230.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2012,Meher,695.2968566935325,943.9420110084528,1357.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2013,Meher,430.2907017888736,637.8665441321015,1482.41,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2014,Meher,508.9995380381364,926.5484627481816,1820.33,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2015,Meher,535.80850402988,984.5712777668568,1837.54,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2016,Meher,368.3704979879276,666.403838028169,1809.06,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2020,Meher,470.78,1133.38,2407.45,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Basketo Special Woreda,Zone (admin_2),Sorghum,2021,Meher,510.96,1340.81,2624.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,1997,Meher,2311.15104520815,4023.2995266875582,1740.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,1998,Meher,1650.3823077958546,2044.5650373556032,1238.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2001,Meher,3076.59,3703.05,1203.62,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2003,Meher,4963.0,6799.0,1369.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2004,Meher,5687.0,6428.5,1130.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2005,Meher,1678.21,2432.37,1449.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2006,Meher,3802.11,5463.41,1436.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2008,Meher,4828.77,7209.27,1492.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2010,Meher,3121.74,8247.5,2641.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2011,Meher,7084.99,20192.39,2850.02,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2012,Meher,7988.98,24573.54,3075.93,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2013,Meher,3552.27,8937.64,2516.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2014,Meher,5404.4,17260.31,3193.75,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2015,Meher,6147.42,15290.61,2487.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2019,Meher,7380.36,31289.22,4239.52,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Maize,2021,Meher,6448.81,25669.01,3980.43,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,1997,Meher,11179.5455915104,12468.40637148559,1115.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,1998,Meher,8426.81606143609,8059.025874222519,956.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2001,Meher,4504.25,4071.22,903.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2003,Meher,3000.0,2690.4,896.8,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2004,Meher,3069.0,2429.3,791.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2005,Meher,2381.62,1987.82,834.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2006,Meher,2509.55,1933.13,770.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2007,Meher,2258.38,2296.41,1016.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2008,Meher,4417.11,5412.32,1225.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2010,Meher,2858.26,3912.33,1368.78,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2011,Meher,3101.84,4973.17,1603.3,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2012,Meher,4032.41,7446.66,1846.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2013,Meher,3962.59,6366.45,1606.64,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2014,Meher,2703.39,4903.07,1813.67,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2015,Meher,3216.75,4969.94,1545.02,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2016,Meher,2519.15,5135.83,2038.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2019,Meher,2919.37,7818.01,2677.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2020,Meher,2577.93,6704.26,2600.64,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Dawro,Zone (admin_2),Sorghum,2021,Meher,5946.17,15423.57,2593.87,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,1997,Meher,1952.8646991340863,3399.58724722961,1740.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,1998,Meher,1394.5316796374505,1727.6062050613057,1238.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2001,Meher,535.72,955.5,1783.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2005,Meher,606.54,952.41,1570.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2006,Meher,1518.59,2856.36,1880.93,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2007,Meher,289.19,293.84,1016.08,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2008,Meher,2432.26,4223.68,1736.52,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2011,Meher,2697.63,7891.33,2925.28,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2012,Meher,3466.51,11707.57,3377.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2013,Meher,851.83,1871.2,2196.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2015,Meher,1680.86,4571.81,2719.92,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2016,Meher,865.8,2644.62,3054.54,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2019,Meher,792.5,3352.46,4230.23,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Maize,2021,Meher,5108.73,21689.67,4245.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,1997,Meher,3496.75713149685,3899.889180737498,1115.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,1998,Meher,2635.7537448584085,2520.7157095906564,956.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2001,Meher,1223.96,1284.68,1049.61,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2003,Meher,1248.0,1510.5,1210.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2004,Meher,1415.0,2144.0,1515.19,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2005,Meher,1074.07,1327.45,1235.91,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2006,Meher,1331.26,1518.57,1140.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2007,Meher,1699.66,2142.86,1260.76,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2008,Meher,1790.24,2690.11,1502.65,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2010,Meher,1520.75,2490.9,1637.94,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2011,Meher,1253.67,1984.08,1582.62,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2012,Meher,1600.15,3285.31,2053.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2013,Meher,1061.61,2376.51,2238.59,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2014,Meher,1385.93,3184.6,2297.81,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2015,Meher,1529.61,3473.29,2270.7,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2019,Meher,2017.96,5420.39,2686.07,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2020,Meher,1107.61,2817.47,2543.74,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konta Special Woreda,Zone (admin_2),Sorghum,2021,Meher,1587.84,4103.71,2584.46,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,1997,Meher,7919.872797896181,13787.078324139386,1740.82,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,1998,Meher,5655.544657170733,7006.333513534534,1238.84,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2001,Meher,10097.324212699035,16828.654375860035,1666.64,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2003,Meher,10646.987025751918,12422.682956555927,1166.78,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2004,Meher,8119.416551995282,2947.248299587183,362.99,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2005,Meher,10349.48424415176,13158.017721643404,1271.37,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2006,Meher,11673.379237271476,14346.231708275998,1228.97,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2007,Meher,16542.117192844507,22048.949422056223,1332.9,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2008,Meher,19963.46314723806,32793.57901120503,1642.68,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2010,Meher,23355.744173383133,47019.32315903283,2013.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2011,Meher,22943.83364655003,58440.28650088461,2547.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2012,Meher,20419.930556320032,59635.134674660905,2920.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2013,Meher,26080.25679771968,86272.50480047178,3307.96,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2014,Meher,34887.67937291134,119469.5142756045,3424.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2015,Meher,31338.815690977,104814.21107922154,3344.55,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Maize,2021,Meher,27677.57,87962.79,3178.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,1997,Meher,4024.576392145668,4488.55935329479,1115.29,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,1998,Meher,3033.608540186441,2901.20604738328,956.35,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2001,Meher,5458.7541714173385,5729.007440534696,1049.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2003,Meher,6383.805976017299,3657.027127973265,572.86,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2004,Meher,6118.804010222135,4916.3652054255945,803.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2005,Meher,6201.685659524277,4352.62987418911,701.85,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2006,Meher,7221.821387851386,6401.350933752703,886.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2007,Meher,2938.268692746216,2827.796379005308,962.4,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2008,Meher,5536.561185374484,7643.631413406723,1380.57,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2010,Meher,7104.130055042265,8272.721712207587,1164.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2011,Meher,7504.685095341066,10951.18491448791,1459.25,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2012,Meher,12760.015229015136,15920.111889129152,1247.66,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2013,Meher,7468.717931983487,10113.04766266955,1354.05,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2014,Meher,6560.68108118734,9513.64976803617,1450.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2015,Meher,9232.924352270493,13664.99998820523,1480.03,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Gamo,Zone (admin_2),Sorghum,2021,Meher,2036.48,3982.95,1955.8,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,1998,Meher,3350.0,1904.0,568.36,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,1999,Meher,4120.0,3347.0,812.38,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2000,Meher,5110.0,4754.0,930.33,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2001,Meher,3667.52,2737.85,746.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2003,Meher,3252.0,1268.6,390.1,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2004,Meher,5849.0,5702.6,974.97,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2005,Meher,5410.98,3549.8,656.04,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2006,Meher,5315.87,3909.89,735.51,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2007,Meher,8204.47,11923.87,1453.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2008,Meher,9852.85,17090.32,1734.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2010,Meher,10597.97,19113.25,1803.48,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2011,Meher,9581.52,16248.65,1695.83,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2012,Meher,7544.653681471515,17683.0582955932,2343.79,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2013,Meher,5934.719905441979,11835.243020537646,1994.24,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2014,Meher,8697.047610889487,19007.307606778977,2185.49,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2015,Meher,8575.602307451863,18783.287563334463,2190.32,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2016,Meher,8324.419438079203,18801.231988116804,2258.56,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Maize,2021,Meher,11911.29,40774.44,3423.18,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,1997,Meher,4650.0,2260.0,486.02,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,1998,Meher,11930.0,4566.0,382.73,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,1999,Meher,12540.0,5372.0,428.39,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2000,Meher,13450.0,8372.0,622.45,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2001,Meher,8579.26,2953.96,344.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2003,Meher,8038.0,1391.6,173.13,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2004,Meher,8105.0,4668.3,575.98,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2005,Meher,11087.82,4250.01,383.3,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2006,Meher,11821.23,4461.41,377.41,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2007,Meher,12283.29,12464.07,1014.72,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2008,Meher,8323.83,11124.37,1336.45,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2010,Meher,8997.62,7489.97,832.44,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2011,Meher,9947.18,9521.88,957.24,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2012,Meher,14045.444907120624,23699.46447007753,1687.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2013,Meher,7718.081005109926,9852.782828013836,1276.58,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2014,Meher,10115.329372574604,14731.008696985971,1456.31,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2015,Meher,9984.286411904364,15998.183176001936,1602.34,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2016,Meher,6204.985872484395,9542.687799713392,1537.91,0.0
+HarvestStat Africa v1.2,Omo-Gibe (Former SNNPR),SNNPR,Konso,Zone (admin_2),Sorghum,2021,Meher,9846.84,25338.64,2573.28,0.0
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,1996,Meher (Annual),699620.0,1466028.0,2095.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,1996,Meher (Annual),452110.0,731963.0,1619.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,1997,Meher (Annual),751840.0,154161.0,2051.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,1997,Meher (Annual),426420.0,734956.0,1724.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,1998,Meher (Annual),577570.0,1031438.0,1786.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,1998,Meher (Annual),326700.0,412395.0,1262.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,1999,Meher (Annual),702820.0,1377752.0,1960.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,1999,Meher (Annual),351260.0,493269.0,1404.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2000,Meher (Annual),747550.0,1443799.0,1931.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2000,Meher (Annual),368030.0,513295.0,1395.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2001,Meher (Annual),871250.0,1724724.0,1980.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2001,Meher (Annual),410420.0,536990.0,1308.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2002,Meher (Annual),729461.83,1660387.424,2276.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2002,Meher (Annual),437397.55,635585.291,1453.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2004,Meher (Annual),786365.0,1551558.1,1973.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2004,Meher (Annual),500943.0,756626.6,1510.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2005,Meher (Annual),791686.0,1452647.8,1835.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2005,Meher (Annual),522499.0,794826.6,1521.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2006,Meher (Annual),858096.17,2031748.429,2368.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2006,Meher (Annual),542045.77,817642.891,1508.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2007,Meher (Annual),948732.18,2215804.82,2336.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2007,Meher (Annual),56344.65,945448.494,1679.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2008,Meher (Annual),5845.44,9917.832,1697.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2008,Meher (Annual),28288.56,47676.122,1685.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2009,Meher (Annual),933712.5,2178331.7,2333.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2009,Meher (Annual),677092.3,1259841.3,1847.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2010,Meher (Annual),1000055.87,2325533.029,2325.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2010,Meher (Annual),754878.14,1465676.728,1942.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2011,Meher (Annual),1109276.03,2880545.093,2597.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2011,Meher (Annual),739361.26,1580545.093,2138.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2012,Meher (Annual),1102256.2,3482899.29,3160.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2012,Meher (Annual),743379.32,1626737.441,2188.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2013,Meher (Annual),1115957.4,3590845.746,3218.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2013,Meher (Annual),675657.31,1489815.674,2205.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2014,Meher (Annual),1083332.83,3595409.042,3319.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2014,Meher (Annual),669575.97,173920.869,2500.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2015,Meher (Annual),1129849.71,3944110.364,3491.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2015,Meher (Annual),719399.7,1814671.697,2522.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2016,Meher (Annual),1125747.85,3953859.374,3512.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2016,Meher (Annual),759954.42,1884630.071,2480.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2017,Meher (Annual),1142653.56,4362096.931,3818.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2017,Meher (Annual),739781.8,1916601.228,2591.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2018,Meher (Annual),1146899.78,4676744.066,4078.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2018,Meher (Annual),735263.79,2081066.734,2830.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2019,Meher (Annual),1324274.98,5438311.944,4107.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2019,Meher (Annual),718966.58,2053163.606,2856.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2020,Meher (Annual),1390841.48,5981665.264,4301.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2020,Meher (Annual),629724.86,1901752.085,3020.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2021,Meher (Annual),1371868.06,5888706.426,4292.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2021,Meher (Annual),676075.0,1836612.661,2717.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Maize,2022,Meher (Annual),1464047.9,6190777.07,4229.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (Oromiya),Oromiya,All (Regional Aggregate),Region (admin_1),Sorghum,2022,Meher (Annual),612806.85,1664914.738,2717.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,1996,Meher (Annual),194650.0,359653.0,1848.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,1996,Meher (Annual),140370.0,167762.0,1195.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,1997,Meher (Annual),163240.0,311344.0,1907.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,1997,Meher (Annual),111760.0,131422.0,1176.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,1998,Meher (Annual),165470.0,324638.0,1962.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,1998,Meher (Annual),69590.0,80746.0,1160.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,1999,Meher (Annual),162670.0,288330.0,1772.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,1999,Meher (Annual),82910.0,79245.0,956.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2000,Meher (Annual),205700.0,333929.0,1623.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2000,Meher (Annual),93240.0,87370.0,937.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2001,Meher (Annual),344800.0,579274.0,1680.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2001,Meher (Annual),153800.0,146571.0,953.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2002,Meher (Annual),191490.02,327037.722,1708.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2002,Meher (Annual),84276.06,84200.946,999.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2004,Meher (Annual),216243.0,384842.6,1780.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2004,Meher (Annual),99624.0,92417.2,928.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2005,Meher (Annual),207410.0,315571.1,1521.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2005,Meher (Annual),92009.0,97593.4,1061.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2006,Meher (Annual),206397.39,374015.89,1812.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2006,Meher (Annual),103150.03,102768.411,996.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2007,Meher (Annual),220993.46,435995.934,1973.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2007,Meher (Annual),111469.9,122610.89,1100.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2008,Meher (Annual),248881.66,439811.852,1767.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2008,Meher (Annual),102474.24,139163.975,1358.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2009,Meher (Annual),280446.0,528670.08,1885.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2009,Meher (Annual),111055.1,172797.68,1556.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2010,Meher (Annual),278927.61,539079.421,1933.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2010,Meher (Annual),108743.79,216710.19,1993.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2011,Meher (Annual),237354.61,556546.34,2345.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2011,Meher (Annual),107735.23,175125.481,1626.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2012,Meher (Annual),306431.17,844723.248,2757.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2012,Meher (Annual),122731.01,196715.893,1603.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2013,Meher (Annual),305204.64,871890.174,2857.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2013,Meher (Annual),131516.72,224519.38,1707.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2014,Meher (Annual),284723.54,887752.394,3118.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2014,Meher (Annual),118211.88,219406.699,1856.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2015,Meher (Annual),310243.28,999868.525,3223.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2015,Meher (Annual),116887.44,247740.287,2119.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2016,Meher (Annual),325116.61,999735.524,3075.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2016,Meher (Annual),105741.73,215746.59,2040.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2017,Meher (Annual),322714.36,1085725.55,3364.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2017,Meher (Annual),97489.29,216894.203,2225.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2018,Meher (Annual),314535.17,1196967.078,3806.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2018,Meher (Annual),112193.73,285264.082,2543.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2019,Meher (Annual),320078.03,1257581.63,3929.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2019,Meher (Annual),102872.44,268432.922,2609.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2020,Meher (Annual),356365.9,1492438.859,4188.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2020,Meher (Annual),102785.55,284099.694,2764.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2021,Meher (Annual),313799.28,1307399.393,4166.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2021,Meher (Annual),62926.09,161787.868,2571.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Maize,2022,Meher (Annual),348216.59,1389362.156,3990.0,
+CSA (Etho-Agri Dataset.csv),Regional Benchmark (S.N.N.P.R),S.N.N.P.R,All (Regional Aggregate),Region (admin_1),Sorghum,2022,Meher (Annual),79129.69,197616.957,2497.0,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.118,,6575.12,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.275,,8829.94,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.25,,7635.93,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.1348,,6857.65,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4304,,8138.24,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.2549,,6600.89,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.134,,8321.44,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.875,,5322.94,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.1875,,5596.51,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4656,,6484.44,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.1633,,4644.76,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.418,,5047.33,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.2883,,4501.69,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4108,,7261.58,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.9268,,4984.69,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.27,,4786.92,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.987,,6019.1,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.9771,,6918.46,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.8714,,6585.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.41,,7310.62,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.998,,6060.7,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.1062,,4736.74,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.216,,6760.55,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.596,,6387.14,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.125,,6544.86,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.875,,5879.7,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.0369,,7446.65,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.6895,,6283.26,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.0937,,7175.85,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.125,,5990.6,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.375,,4581.58,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.153,,6044.07,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.341,,5243.06,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.118,,3553.16,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.3617,,5030.43,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.0816,,6645.12,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4316,,6269.54,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.6714,,6050.69,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4007,,4222.61,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.5614,,6300.12,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.417,,4269.17,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.925,,6365.55,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.2749,,6335.09,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.1059,,6989.19,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.0801,,10973.09,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3139,,6042.57,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.1668,,3589.73,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3217,,4825.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.7347,,4365.93,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.826,,4692.85,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.278,,4808.87,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3412,,5463.57,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.215,,3670.99,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.5009,,6541.77,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.489,,7661.7,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.4317,,7090.1,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3861,,3971.8,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.298,,4358.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.285,,3588.64,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.495,,4582.44,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4342,,8209.99,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.4344,,7175.33,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4826,,4927.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.8673,,4809.92,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.7929,,6495.86,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.4912,,4035.98,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.8109,,6090.86,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.5123,,5097.58,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.3198,,4933.02,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.5786,,4341.21,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.231,,5825.32,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.5671,,7404.99,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.576,,6787.88,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.466,,7947.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.3213,,6279.53,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,1.4761,,5869.76,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.326,,5374.85,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.498,,7601.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.205,,8037.75,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.5689,,7009.15,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.426,,6567.83,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.586,,6467.16,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,East Wollega,Field (GPS Crop-Cut),Maize,2016,Meher,0.498,,4936.8,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.481,,5267.43,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.21,,6778.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.328,,6081.98,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.231,,8635.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.254,,10936.21,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3796,,6688.37,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.261,,5034.19,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.2285,,5354.29,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.5023,,5971.61,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.78,,7752.54,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.2991,,7327.34,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.2275,,5529.82,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.883,,5481.75,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.182,,4492.29,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.274,,6856.0,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.124,,3801.93,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,1.138,,4814.55,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3,,3346.97,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.32,,4741.09,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.4116,,6110.96,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.66,,8197.82,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.218,,5757.24,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.425,,6371.74,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.25,,5801.35,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3151,,4988.18,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3121,,5498.91,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.308,,5011.97,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.906,,4034.93,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.402,,6522.06,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.862,,3886.29,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.76,,3352.72,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.485,,5936.12,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.375,,5338.71,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.504,,3749.02,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,1.126,,5437.34,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.256,,7758.54,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.315,,6389.61,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.416,,5324.75,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.402,,2720.64,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3751,,5871.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.357,,2802.03,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.828,,5778.44,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.628,,4866.32,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3716,,6440.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3164,,4679.67,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.621,,6224.06,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.375,,4612.65,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.927,,4111.51,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.335,,5741.68,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.403,,5785.26,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.5941,,5034.78,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.871,,5139.77,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.4418,,4944.67,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.4991,,7485.44,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.974,,6778.76,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.312,,6159.66,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.336,,5466.48,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.5132,,6133.74,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.224,,3939.79,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.266,,6144.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.62,,5498.33,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.147,,6616.61,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3751,,5002.68,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.375,,7786.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.361,,4597.74,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.124,,4890.88,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.389,,6626.24,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.2051,,4830.72,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.247,,9097.56,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.318,,8894.55,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.219,,4679.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.6512,,5286.96,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.312,,9622.27,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.3717,,7059.07,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.5,,2745.36,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.375,,8016.73,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.0936,,3286.13,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.7557,,5885.57,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.1432,,9885.08,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.502,,8214.02,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.449,,6944.14,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.544,,5258.68,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.688,,4995.88,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,West Shoa,Field (GPS Crop-Cut),Maize,2016,Meher,0.4189,,6569.7,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.264,,5444.43,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.137,,4338.98,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.144,,5225.14,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.585,,6864.79,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.133,,6524.54,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.375,,4690.34,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.654,,3771.6,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.475,,2785.28,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.147,,2602.02,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.434,,2493.31,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.286,,2689.17,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.281,,1892.65,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.139,,4363.7,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.127,,3916.18,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.441,,4253.23,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.167,,5224.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.413,,4455.69,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.26,,6243.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.34,,2989.35,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.8677,,4378.49,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.21,,3964.48,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.921,,4129.39,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.2099,,3222.0,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.447,,2641.52,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.137,,4871.07,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.203,,4141.78,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,,,5577.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.415,,3240.46,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.466,,3211.97,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.361,,4270.59,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.137,,2242.32,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.203,,4798.66,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.562,,3011.9,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.415,,3719.79,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.466,,3180.47,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.361,,7409.38,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.462,,6426.36,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.423,,6551.4,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.293,,5873.43,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.429,,5409.37,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.146,,4207.08,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.528,,7974.33,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.232,,3391.82,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.323,,4685.62,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.589,,4571.22,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.195,,2095.67,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.101,,9173.21,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.249,,2232.23,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.449,,3969.53,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.351,,7396.49,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.164,,3967.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.498,,3811.15,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.631,,5771.26,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.257,,3392.32,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.089,,3123.97,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.411,,4233.71,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.109,,3408.93,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.276,,5322.35,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.424,,4521.14,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.821,,4652.35,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.513,,3109.19,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.076,,5106.01,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.398,,2413.07,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.329,,3149.29,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.258,,3287.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.071,,3927.47,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.27,,4110.75,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.259,,4531.75,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.452,,5074.73,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.131,,2877.23,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.498,,3867.91,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.355,,3237.86,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.518,,4331.47,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.272,,3893.27,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.146,,3563.8,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.193,,3179.78,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.193,,7475.88,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.496,,5695.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.289,,6695.19,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.247,,3973.2,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.234,,4333.59,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.207,,5568.46,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.405,,4532.99,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.179,,4920.3,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.333,,3833.89,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.293,,1456.41,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.32,,3024.1,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.37,,3188.37,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.431,,5503.89,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.413,,4430.97,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.161,,3583.26,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.318,,2599.0,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.51,,4016.7,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.443,,2868.81,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.177,,2175.84,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.425,,3397.42,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.124,,2868.63,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.046,,3069.63,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.506,,4284.36,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.315,,3228.88,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.203,,3033.87,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.276,,3063.74,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.127,,4711.78,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.253,,5968.77,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.228,,4925.93,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.279,,5842.59,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.205,,5453.04,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.153,,7198.74,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.145,,1569.83,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.214,,2647.48,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.095,,4150.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.299,,3342.19,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.098,,3235.74,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.175,,4902.22,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.357,,4286.08,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.2,,4745.65,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.172,,1931.19,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.468,,2991.29,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.119,,3951.27,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.09,,4802.31,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.183,,1379.49,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.275,,2486.01,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.135,,2633.9,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.254,,1116.67,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.508,,2437.83,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.494,,3078.79,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.367,,3016.97,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.148,,3033.06,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.436,,5447.96,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.196,,3977.73,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.264,,4236.95,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.215,,3295.66,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.359,,2985.84,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.244,,3982.64,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.569,,1864.02,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.089,,4316.48,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.15,,3511.44,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.283,,3763.55,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.094,,3126.22,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.635,,3316.12,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.319,,3266.28,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.993,,2788.15,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.245,,2413.7,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.224,,3470.1,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.167,,3003.49,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.215,,2741.41,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.12,,3202.76,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.251,,5567.27,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.122,,2895.39,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.091,,3671.77,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.238,,3060.01,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.162,,3521.07,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.159,,5239.08,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.258,,4705.11,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.153,,2719.84,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.22,,2808.38,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.38,,3612.07,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.253,,7860.12,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.331,,1920.51,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.643,,1822.04,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.519,,2502.58,
+CIMMYT TAMASA 2016 (crop-cut),Omo-Gibe (Oromia Field Cuts),Oromia,Jimma,Field (GPS Crop-Cut),Maize,2016,Meher,0.295,,1189.85,

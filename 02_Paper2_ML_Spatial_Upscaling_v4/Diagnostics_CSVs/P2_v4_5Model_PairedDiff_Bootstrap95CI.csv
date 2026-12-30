@@ -1,0 +1,43 @@
+Validation,Contrast,Metric,Point_Diff,CI95,Excludes_Zero
+5-Block Spatial-Block CV,HGB - RF,R2,0.0727,"[+0.052, +0.093]",True
+5-Block Spatial-Block CV,HGB - RF,RMSE,-72.0498,"[-94.5, -48.4]",True
+5-Block Spatial-Block CV,HGB - RF,ROC_AUC,0.0041,"[-0.009, +0.018]",False
+5-Block Spatial-Block CV,HGB - ET,R2,0.0253,"[-0.003, +0.048]",False
+5-Block Spatial-Block CV,HGB - ET,RMSE,-25.8249,"[-49.3, +3.0]",False
+5-Block Spatial-Block CV,HGB - ET,ROC_AUC,0.0086,"[-0.003, +0.023]",False
+5-Block Spatial-Block CV,HGB - SVR,R2,-0.054,"[-0.156, +0.017]",False
+5-Block Spatial-Block CV,HGB - SVR,RMSE,58.3905,"[-19.7, +156.3]",False
+5-Block Spatial-Block CV,HGB - SVR,ROC_AUC,-0.0357,"[-0.084, +0.004]",False
+5-Block Spatial-Block CV,HGB - MLP,R2,0.1596,"[-0.049, +0.382]",False
+5-Block Spatial-Block CV,HGB - MLP,RMSE,-150.4496,"[-347.4, +47.2]",False
+5-Block Spatial-Block CV,HGB - MLP,ROC_AUC,-0.0234,"[-0.051, +0.003]",False
+5-Block Spatial-Block CV,Ens-5 - HGB,R2,0.0204,"[-0.033, +0.088]",False
+5-Block Spatial-Block CV,Ens-5 - HGB,RMSE,-21.5208,"[-85.2, +36.1]",False
+5-Block Spatial-Block CV,Ens-5 - HGB,ROC_AUC,0.0317,"[+0.015, +0.055]",True
+5-Block Spatial-Block CV,Ens-5 - SVR,R2,-0.0336,"[-0.082, +0.010]",False
+5-Block Spatial-Block CV,Ens-5 - SVR,RMSE,36.8697,"[-12.1, +85.2]",False
+5-Block Spatial-Block CV,Ens-5 - SVR,ROC_AUC,-0.004,"[-0.033, +0.024]",False
+5-Block Spatial-Block CV,SVR - MLP,R2,0.2135,"[+0.064, +0.400]",True
+5-Block Spatial-Block CV,SVR - MLP,RMSE,-208.84,"[-360.1, -69.5]",True
+5-Block Spatial-Block CV,SVR - MLP,ROC_AUC,0.0123,"[-0.016, +0.047]",False
+60-Profile LOPO-CV,HGB - RF,R2,0.0445,"[+0.021, +0.073]",True
+60-Profile LOPO-CV,HGB - RF,RMSE,-82.7614,"[-132.5, -39.6]",True
+60-Profile LOPO-CV,HGB - RF,ROC_AUC,0.0026,"[-0.005, +0.012]",False
+60-Profile LOPO-CV,HGB - ET,R2,0.0289,"[+0.001, +0.055]",True
+60-Profile LOPO-CV,HGB - ET,RMSE,-55.5514,"[-123.3, -1.9]",True
+60-Profile LOPO-CV,HGB - ET,ROC_AUC,-0.0032,"[-0.011, +0.004]",False
+60-Profile LOPO-CV,HGB - SVR,R2,0.0351,"[-0.008, +0.072]",False
+60-Profile LOPO-CV,HGB - SVR,RMSE,-66.6494,"[-150.1, +12.9]",False
+60-Profile LOPO-CV,HGB - SVR,ROC_AUC,0.0047,"[-0.010, +0.022]",False
+60-Profile LOPO-CV,HGB - MLP,R2,0.0385,"[+0.006, +0.070]",True
+60-Profile LOPO-CV,HGB - MLP,RMSE,-72.4888,"[-139.9, -10.3]",True
+60-Profile LOPO-CV,HGB - MLP,ROC_AUC,-0.0041,"[-0.016, +0.006]",False
+60-Profile LOPO-CV,Ens-5 - HGB,R2,0.0007,"[-0.017, +0.022]",False
+60-Profile LOPO-CV,Ens-5 - HGB,RMSE,-1.4075,"[-37.1, +41.6]",False
+60-Profile LOPO-CV,Ens-5 - HGB,ROC_AUC,0.0072,"[+0.001, +0.015]",True
+60-Profile LOPO-CV,Ens-5 - SVR,R2,0.0358,"[+0.009, +0.062]",True
+60-Profile LOPO-CV,Ens-5 - SVR,RMSE,-68.0569,"[-121.3, -15.8]",True
+60-Profile LOPO-CV,Ens-5 - SVR,ROC_AUC,0.0119,"[+0.002, +0.027]",True
+60-Profile LOPO-CV,SVR - MLP,R2,0.0034,"[-0.019, +0.031]",False
+60-Profile LOPO-CV,SVR - MLP,RMSE,-5.8393,"[-48.3, +34.4]",False
+60-Profile LOPO-CV,SVR - MLP,ROC_AUC,-0.0088,"[-0.021, +0.001]",False

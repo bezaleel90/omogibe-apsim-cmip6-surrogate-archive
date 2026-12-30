@@ -1,0 +1,25 @@
+Crop,Source,df_Abs,df_DeltaY,Abs_Share_pct,DeltaY_Share_pct
+Maize,Zone (elevation band),2,2,10.8,8.0
+Maize,Profile within Zone,57,57,60.5,13.5
+Maize,GCM (climate model),5,5,6.1,28.3
+Maize,Management (sowing),1,1,1.1,0.7
+Maize,Climate horizon / SSP,2,1,4.6,3.3
+Maize,Zone × GCM,10,10,0.2,2.4
+Maize,Zone × Management,2,2,1.1,1.7
+Maize,Zone × Climate,4,2,0.7,0.5
+Maize,GCM × Climate,10,5,2.5,2.8
+Maize,Management × GCM,5,5,0.3,1.4
+Maize,Management × Climate,2,1,0.1,0.0
+Maize,Residual (higher-order profile × GCM × mgmt),2059,1348,12.0,37.4
+Sorghum,Zone (elevation band),2,2,21.8,33.8
+Sorghum,Profile within Zone,57,57,53.6,34.2
+Sorghum,GCM (climate model),5,5,4.8,13.9
+Sorghum,Management (sowing),1,1,0.2,0.2
+Sorghum,Climate horizon / SSP,2,1,0.3,0.3
+Sorghum,Zone × GCM,10,10,0.2,0.9
+Sorghum,Zone × Management,2,2,0.0,0.2
+Sorghum,Zone × Climate,4,2,4.7,0.5
+Sorghum,GCM × Climate,10,5,2.4,1.4
+Sorghum,Management × GCM,5,5,0.1,0.6
+Sorghum,Management × Climate,2,1,0.0,0.0
+Sorghum,Residual (higher-order profile × GCM × mgmt),2059,1348,11.8,14.0

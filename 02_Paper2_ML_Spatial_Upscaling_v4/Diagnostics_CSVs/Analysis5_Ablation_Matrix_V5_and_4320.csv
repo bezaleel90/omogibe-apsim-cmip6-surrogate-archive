@@ -1,0 +1,25 @@
+Archive,Model,Validation,n_runs,R2,RMSE,Bias,ROC_AUC,PR_AUC,Brier,ECE
+V5_3984,1. Design factors only (4 vars),Random 8-fold CV (leaky),3984,0.306,1049.9,0.9,0.653,0.241,0.121,0.025
+V5_3984,1. Design factors only (4 vars),Profile-grouped 8-fold CV (60 sites),3984,0.324,1036.4,0.1,0.673,0.259,0.12,0.013
+V5_3984,1. Design factors only (4 vars),Leave-One-Profile-Out 60-fold CV,3984,0.305,1050.8,-0.0,0.644,0.235,0.122,0.025
+V5_3984,1. Design factors only (4 vars),12-Profile Unseen Hold-Out,816,0.161,1151.5,-431.3,0.715,0.419,0.17,0.099
+V5_3984,"2. Single boosted tree, APSIM inputs only (25 vars)",Random 8-fold CV (leaky),3984,0.968,224.4,-1.4,0.991,0.956,0.024,0.011
+V5_3984,"2. Single boosted tree, APSIM inputs only (25 vars)",Profile-grouped 8-fold CV (60 sites),3984,0.907,384.3,14.9,0.965,0.858,0.05,0.027
+V5_3984,"2. Single boosted tree, APSIM inputs only (25 vars)",Leave-One-Profile-Out 60-fold CV,3984,0.912,374.3,-1.1,0.97,0.859,0.048,0.025
+V5_3984,"2. Single boosted tree, APSIM inputs only (25 vars)",12-Profile Unseen Hold-Out,816,0.9,397.2,-206.1,0.968,0.912,0.082,0.086
+V5_3984,"3. Multi-model ensemble, all 70 features (+RS/Topo)",Random 8-fold CV (leaky),3984,0.966,234.0,-1.8,0.987,0.945,0.031,0.024
+V5_3984,"3. Multi-model ensemble, all 70 features (+RS/Topo)",Profile-grouped 8-fold CV (60 sites),3984,0.885,427.8,6.1,0.965,0.847,0.055,0.041
+V5_3984,"3. Multi-model ensemble, all 70 features (+RS/Topo)",Leave-One-Profile-Out 60-fold CV,3984,0.887,424.4,-8.7,0.968,0.859,0.052,0.04
+V5_3984,"3. Multi-model ensemble, all 70 features (+RS/Topo)",12-Profile Unseen Hold-Out,816,0.848,489.7,-306.0,0.963,0.897,0.094,0.091
+Complete_4320,1. Design factors only (4 vars),Random 8-fold CV (leaky),4320,0.317,1024.1,-0.9,0.659,0.238,0.119,0.016
+Complete_4320,1. Design factors only (4 vars),Profile-grouped 8-fold CV (60 sites),4320,0.332,1012.4,-0.6,0.682,0.256,0.118,0.013
+Complete_4320,1. Design factors only (4 vars),Leave-One-Profile-Out 60-fold CV,4320,0.317,1023.8,0.0,0.653,0.235,0.119,0.014
+Complete_4320,1. Design factors only (4 vars),12-Profile Unseen Hold-Out,864,0.167,1135.9,-416.1,0.714,0.399,0.168,0.097
+Complete_4320,"2. Single boosted tree, APSIM inputs only (25 vars)",Random 8-fold CV (leaky),4320,0.968,221.8,-0.9,0.993,0.966,0.021,0.011
+Complete_4320,"2. Single boosted tree, APSIM inputs only (25 vars)",Profile-grouped 8-fold CV (60 sites),4320,0.899,393.2,2.5,0.968,0.855,0.051,0.025
+Complete_4320,"2. Single boosted tree, APSIM inputs only (25 vars)",Leave-One-Profile-Out 60-fold CV,4320,0.904,383.2,5.1,0.958,0.811,0.052,0.028
+Complete_4320,"2. Single boosted tree, APSIM inputs only (25 vars)",12-Profile Unseen Hold-Out,864,0.907,378.7,-181.7,0.972,0.917,0.075,0.077
+Complete_4320,"3. Multi-model ensemble, all 70 features (+RS/Topo)",Random 8-fold CV (leaky),4320,0.965,230.6,-0.1,0.99,0.954,0.028,0.03
+Complete_4320,"3. Multi-model ensemble, all 70 features (+RS/Topo)",Profile-grouped 8-fold CV (60 sites),4320,0.879,430.3,-1.4,0.965,0.837,0.054,0.034
+Complete_4320,"3. Multi-model ensemble, all 70 features (+RS/Topo)",Leave-One-Profile-Out 60-fold CV,4320,0.882,424.9,-14.2,0.966,0.843,0.053,0.039
+Complete_4320,"3. Multi-model ensemble, all 70 features (+RS/Topo)",12-Profile Unseen Hold-Out,864,0.856,472.9,-287.9,0.963,0.905,0.087,0.087

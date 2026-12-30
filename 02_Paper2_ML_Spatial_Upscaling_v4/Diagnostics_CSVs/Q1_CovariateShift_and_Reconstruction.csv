@@ -1,0 +1,7 @@
+Predictor,Recon_r,Recon_RMSE,KS_D_TrainVsMap,KS_p
+elevation_m,0.999,35.55,0.181,0.0358
+Soil_Mean_BD,0.967,0.06,0.23,0.0032
+Soil_Mean_OC_pct,0.902,0.45,0.227,0.0037
+Soil_Mean_pH,0.98,0.14,0.106,0.4862
+Soil_Mean_Clay_pct,0.856,4.73,0.422,0.0
+Soil_Mean_Sand_pct,0.911,6.21,0.549,0.0

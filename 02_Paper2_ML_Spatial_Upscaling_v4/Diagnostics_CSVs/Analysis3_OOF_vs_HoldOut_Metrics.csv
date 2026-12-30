@@ -1,0 +1,8 @@
+Dataset_Model,n_runs,Sim_Mean_kgha,Pred_Mean_kgha,Bias_SimMinusPred_kgha,R2,RMSE_kgha,MAE_kgha,Resid_vs_Pred_Slope,Obs_Fail_Rate_pct,Mean_Pred_Prob_pct,ROC_AUC,PR_AUC,Brier,ECE,Precision_at_tau,Recall_at_tau,F1_at_tau
+"Archived V5 Hold-Out (12 profiles, tau=0.132)",816,3266.5,3592.3,-325.8,0.835,511.3,380.0,0.13,22.8,15.2,0.968,0.89,0.08,0.076,0.826,0.79,0.808
+Reproduced 55-Feat Ensemble: 48-Profile OOF,3168,3697.7,3707.4,-9.7,0.872,446.5,324.4,0.07,12.9,11.8,0.953,0.796,0.055,0.029,0.709,0.723,0.716
+Reproduced 55-Feat Ensemble: 12-Profile Hold-Out,816,3266.5,3572.5,-306.0,0.848,489.7,376.1,0.119,22.8,13.9,0.963,0.897,0.094,0.091,0.899,0.624,0.737
+Reproduced 55-Feat Ensemble: Hold-Out + OOF Monotone Fix,816,3266.5,3541.6,-275.1,0.873,448.1,339.5,0.012,22.8,13.9,0.963,0.897,0.094,0.091,0.899,0.624,0.737
+Pure APSIM-Input GBDT: 48-Profile OOF,3168,3697.7,3720.9,-23.2,0.886,420.0,300.2,0.044,12.9,11.8,0.952,0.796,0.056,0.046,0.738,0.725,0.732
+Pure APSIM-Input GBDT: 12-Profile Hold-Out,816,3266.5,3472.6,-206.1,0.9,397.2,298.4,0.032,22.8,14.7,0.968,0.912,0.082,0.086,0.948,0.688,0.798
+Pure APSIM-Input GBDT: Hold-Out + OOF Monotone Fix,816,3266.5,3435.4,-168.9,0.909,379.1,279.1,-0.016,22.8,14.7,0.968,0.912,0.082,0.086,0.948,0.688,0.798
