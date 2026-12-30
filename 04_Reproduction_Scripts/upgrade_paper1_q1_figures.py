@@ -174,8 +174,8 @@ for ax, (col, ylab, let) in zip(axes, panels_f3):
     panel_label(ax, let, x=-0.16, y=1.04)
 h_l, l_l = axes[0].get_legend_handles_labels()
 fig.legend(h_l, [f"{z} (6 GCMs: mean & [min, max])" for z in l_l], loc="upper center",
-           bbox_to_anchor=(0.5, 1.04), ncol=3, frameon=False, fontsize=7.2)
-fig.tight_layout(rect=[0, 0, 1, 0.92])
+           bbox_to_anchor=(0.5, 0.99), ncol=3, frameon=False, fontsize=7.1)
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.89])
 save_q1(fig, "Fig3_ClimateTrajectories_Q1", OUT_DIR)
 print("  [3/13] Fig3_ClimateTrajectories_Q1", flush=True)
 
@@ -208,8 +208,8 @@ for ax, (col, ylab, let) in zip(axes.flat, f4_specs):
     ax.set_ylabel(ylab, fontsize=7.2); ax.grid(axis="y")
     panel_label(ax, let, x=-0.16, y=1.04)
 h4, l4 = axes[0, 0].get_legend_handles_labels()
-fig.legend(h4, l4, loc="upper center", bbox_to_anchor=(0.5, 1.02), ncol=3, frameon=False, fontsize=7.6)
-fig.tight_layout(rect=[0, 0, 1, 0.95])
+fig.legend(h4, l4, loc="upper center", bbox_to_anchor=(0.5, 0.99), ncol=3, frameon=False, fontsize=7.5)
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.92])
 save_q1(fig, "Fig4_IndividualGCM_Structure_Q1", OUT_DIR)
 print("  [4/13] Fig4_IndividualGCM_Structure_Q1", flush=True)
 
@@ -219,7 +219,7 @@ print("  [4/13] Fig4_IndividualGCM_Structure_Q1", flush=True)
 hb369 = h6[(h6.CO2_ppm == 369) & (h6.Management == "adapted")].groupby(["Profile_ID", "Zone", "Crop_N"], as_index=False)["Hist_Yield"].mean()
 hb369 = hb369.merge(meta60[["Profile_ID", "elevation_m"]], on="Profile_ID")
 
-fig, axes = plt.subplots(2, 2, figsize=(W_DOUBLE, 4.75))
+fig, axes = plt.subplots(2, 2, figsize=(W_DOUBLE, 5.05))
 rng = np.random.default_rng(42)
 for ci, (ck, clbl, let_top, let_bot) in enumerate([
     ("Maize_30N", "Maize (Dekalb_XL82, 30 N)", "a", "c"),
@@ -240,31 +240,35 @@ for ci, (ck, clbl, let_top, let_bot) in enumerate([
     ax.set_ylim(0, 6.8); ax.set_ylabel("Baseline yield (t ha$^{-1}$)"); ax.set_title(clbl, fontsize=8.2)
     ax.grid(axis="y"); panel_label(ax, let_top, x=-0.12, y=1.05)
 
-    # Bottom row: elevation scatter + dual quadratic OLS + 2,400 m ceiling
+    # Bottom row: elevation scatter + dual quadratic OLS + 2,400 m ceiling (NO lower-left legend occlusion!)
     ax = axes[1, ci]
     for z in ["Lowland", "Midland", "Highland"]:
         sz = sub[sub.Zone == z]
         ax.scatter(sz.elevation_m, sz.Hist_Yield / 1000.0, s=19, marker=ZONE_MARKERS[z],
                    color=ZONE_COLORS[z], edgecolor="white", lw=0.35, alpha=0.85, label=z, zorder=3)
     xe = np.linspace(365, 3428, 200)
-    # All 60
     c60 = np.polyfit(sub.elevation_m, sub.Hist_Yield / 1000.0, 2)
     y60 = np.polyval(c60, xe)
     r2_60 = 1.0 - np.sum((sub.Hist_Yield/1000.0 - np.polyval(c60, sub.elevation_m))**2) / np.sum((sub.Hist_Yield/1000.0 - (sub.Hist_Yield/1000.0).mean())**2)
-    ax.plot(xe, y60, color="#111111", lw=1.5, label=f"All 60 ($R^2={r2_60:.2f}$)", zorder=4)
-    # Excl P100-P104
+    ax.plot(xe, y60, color="#111111", lw=1.5, label="All 60 (quadratic OLS)", zorder=4)
     sub55 = sub[~sub.Profile_ID.isin(["P100", "P101", "P102", "P103", "P104"])]
     c55 = np.polyfit(sub55.elevation_m, sub55.Hist_Yield / 1000.0, 2)
     xe55 = np.linspace(sub55.elevation_m.min(), 3428, 180)
     r2_55 = 1.0 - np.sum((sub55.Hist_Yield/1000.0 - np.polyval(c55, sub55.elevation_m))**2) / np.sum((sub55.Hist_Yield/1000.0 - (sub55.Hist_Yield/1000.0).mean())**2)
-    ax.plot(xe55, np.polyval(c55, xe55), color="#64748B", lw=1.4, ls="--", label=f"Excl. P100–P104 ($R^2={r2_55:.2f}$)", zorder=4)
+    ax.plot(xe55, np.polyval(c55, xe55), color="#64748B", lw=1.4, ls="--", label="Excl. P100–P104 (n = 55)", zorder=4)
     ax.axvline(2400, color="#C84B31", ls=":", lw=1.1, zorder=2)
-    ax.text(2440, 0.35, "2,400 m\nceiling", fontsize=6.6, color="#C84B31", va="bottom", ha="left")
+    ax.text(2440, 0.35, "2,400 m\nceiling", fontsize=6.5, color="#C84B31", va="bottom", ha="left")
+    # Place concise R^2 summary cleanly in open upper-right corner (zero point occlusion!)
+    ax.text(0.97, 0.95, f"All 60: $R^2={r2_60:.2f}$\nExcl. rift: $R^2={r2_55:.2f}$",
+            transform=ax.transAxes, ha="right", va="top", fontsize=6.5,
+            bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="#CBD5E1", alpha=0.92))
     ax.set_xlim(250, 3550); ax.set_ylim(0, 6.8)
     ax.set_xlabel("Profile elevation (m a.s.l.)"); ax.set_ylabel("Baseline yield (t ha$^{-1}$)")
     ax.grid(True); panel_label(ax, let_bot, x=-0.12, y=1.05)
-    ax.legend(loc="lower left", fontsize=6.4, frameon=True, facecolor="white", framealpha=0.92, edgecolor="#CBD5E1")
-fig.tight_layout()
+
+h5, l5 = axes[1, 0].get_legend_handles_labels()
+fig.legend(h5, l5, loc="upper center", bbox_to_anchor=(0.5, 0.99), ncol=5, frameon=False, fontsize=6.8, columnspacing=0.9, handletextpad=0.35)
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.93])
 save_q1(fig, "Fig5_Baseline_Elevation_Q1", OUT_DIR)
 print("  [5/13] Fig5_Baseline_Elevation_Q1", flush=True)
 
@@ -273,13 +277,14 @@ print("  [5/13] Fig5_Baseline_Elevation_Q1", flush=True)
 # ==============================================================================
 z_ord6 = ["Lowland", "Midland", "Highland", "Basin"]
 z_lbl6 = ["Lowland", "Midland", "Highland", "Basin"]
-fig, axes = plt.subplots(1, 2, figsize=(W_DOUBLE, 3.35), sharey=True)
+fig, axes = plt.subplots(1, 2, figsize=(W_DOUBLE, 3.55), sharey=True)
 series_f6 = [
-    ("TransientCO2", "ssp245_end", "adapted", "SSP2-4.5 (575 ppm) Adapted", SCEN_COLORS["SSP2-4.5"], "o", True, -0.24),
-    ("TransientCO2", "ssp245_end", "fixed",   "SSP2-4.5 (575 ppm) Fixed",   SCEN_COLORS["SSP2-4.5"], "o", False,-0.12),
-    ("TransientCO2", "ssp585_end", "adapted", "SSP5-8.5 (936 ppm) Adapted", SCEN_COLORS["SSP5-8.5 (936)"], "s", True,  0.04),
-    ("TransientCO2", "ssp585_end", "fixed",   "SSP5-8.5 (936 ppm) Fixed",   SCEN_COLORS["SSP5-8.5 (936)"], "s", False, 0.16),
-    ("Const350ppm",  "ssp585_end", "adapted", "SSP5-8.5 (350 ppm) Adapted", SCEN_COLORS["SSP5-8.5 (350)"], "^", True,  0.28),
+    ("TransientCO2", "ssp245_end", "adapted", "SSP2-4.5 (575 ppm) Adapted", SCEN_COLORS["SSP2-4.5"], "o", True,  -0.275),
+    ("TransientCO2", "ssp245_end", "fixed",   "SSP2-4.5 (575 ppm) Fixed",   SCEN_COLORS["SSP2-4.5"], "o", False, -0.165),
+    ("TransientCO2", "ssp585_end", "adapted", "SSP5-8.5 (936 ppm) Adapted", SCEN_COLORS["SSP5-8.5 (936)"], "s", True,  -0.055),
+    ("TransientCO2", "ssp585_end", "fixed",   "SSP5-8.5 (936 ppm) Fixed",   SCEN_COLORS["SSP5-8.5 (936)"], "s", False,  0.055),
+    ("Const350ppm",  "ssp585_end", "adapted", "SSP5-8.5 (350 ppm) Adapted", SCEN_COLORS["SSP5-8.5 (350)"], "^", True,   0.165),
+    ("Const350ppm",  "ssp585_end", "fixed",   "SSP5-8.5 (350 ppm) Fixed",   SCEN_COLORS["SSP5-8.5 (350)"], "^", False,  0.275),
 ]
 x6 = np.arange(len(z_ord6))
 for ax, (ck, ttl, let) in zip(axes, [("Maize_30N", "Maize (Dekalb_XL82, 30 N)", "a"), ("Sorghum_30N", "Sorghum (early, 30 N)", "b")]):
@@ -290,22 +295,22 @@ for ax, (ck, ttl, let) in zip(axes, [("Maize_30N", "Maize (Dekalb_XL82, 30 N)", 
         ylo = [ym[i] - float(sub.loc[z_ord6[i], "GCM_Min_pct"]) for i in range(4)]
         yhi = [float(sub.loc[z_ord6[i], "GCM_Max_pct"]) - ym[i] for i in range(4)]
         ax.errorbar(x6 + off, ym, yerr=[ylo, yhi], fmt=mk, color=col,
-                    mfc=col if filled else "white", mec=col, mew=1.0, ms=4.8,
-                    elinewidth=1.0, capsize=2.0, label=lbl, zorder=4)
+                    mfc=col if filled else "white", mec=col, mew=1.0, ms=4.4,
+                    elinewidth=0.95, capsize=1.9, label=lbl, zorder=4)
     ax.set_xticks(x6); ax.set_xticklabels(z_lbl6)
-    ax.set_ylim(-42, 22); ax.set_title(ttl, fontsize=8.3, pad=6); ax.grid(axis="y")
+    ax.set_ylim(-43, 22); ax.set_title(ttl, fontsize=8.3, pad=6); ax.grid(axis="y")
     panel_label(ax, let, x=-0.12, y=1.07)
 axes[0].set_ylabel("Yield change vs. baseline\n(%; 6-GCM mean & [min, max])")
 h6_l, l6_l = axes[0].get_legend_handles_labels()
-fig.legend(h6_l, l6_l, loc="upper center", bbox_to_anchor=(0.5, 1.03), ncol=3, frameon=False, fontsize=7.0)
-fig.tight_layout(rect=[0, 0, 1, 0.88])
+fig.legend(h6_l, l6_l, loc="upper center", bbox_to_anchor=(0.5, 0.99), ncol=3, frameon=False, fontsize=6.9)
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.84])
 save_q1(fig, "Fig6_Primary6GCM_Impacts_Q1", OUT_DIR)
 print("  [6/13] Fig6_Primary6GCM_Impacts_Q1", flush=True)
 
 # ==============================================================================
 # FIG 7: MATCHED-N CROSS-CROP CONTRASTS (SORGHUM MINUS MAIZE, 95% PROFILE BOOTSTRAP CIs)
 # ==============================================================================
-fig, axes = plt.subplots(1, 2, figsize=(W_DOUBLE, 3.25), sharey=True)
+fig, axes = plt.subplots(1, 2, figsize=(W_DOUBLE, 3.55), sharey=True)
 z_xc = ["Lowland", "Midland", "Highland", "Basin"]
 z_xcl = ["Lowland", "Midland", "Highland", "Basin"]
 xx = np.arange(4)
@@ -314,11 +319,13 @@ for ax, (bas, ttl, let) in zip(axes, [
     ("Const350ppm",  "Constant CO$_2$ (350 ppm hydro-thermal isolate)", "b"),
 ]):
     ax.axhline(0, color="#111111", ls="--", lw=0.85, zorder=1)
+    s5_col = SCEN_COLORS["SSP5-8.5 (936)"] if bas == "TransientCO2" else SCEN_COLORS["SSP5-8.5 (350)"]
+    s5_tag = "SSP5-8.5 (936)" if bas == "TransientCO2" else "SSP5-8.5 (350)"
     for sc, mg, lbl, col, mk, filled, off in [
         ("ssp245_end", "adapted", "SSP2-4.5 Adapted", SCEN_COLORS["SSP2-4.5"], "o", True, -0.18),
         ("ssp245_end", "fixed",   "SSP2-4.5 Fixed",   SCEN_COLORS["SSP2-4.5"], "o", False,-0.06),
-        ("ssp585_end", "adapted", "SSP5-8.5 Adapted", SCEN_COLORS["SSP5-8.5 (936)"] if bas=="TransientCO2" else SCEN_COLORS["SSP5-8.5 (350)"], "s", True, 0.06),
-        ("ssp585_end", "fixed",   "SSP5-8.5 Fixed",   SCEN_COLORS["SSP5-8.5 (936)"] if bas=="TransientCO2" else SCEN_COLORS["SSP5-8.5 (350)"], "s", False, 0.18),
+        ("ssp585_end", "adapted", f"{s5_tag} Adapted", s5_col, "s", True,  0.06),
+        ("ssp585_end", "fixed",   f"{s5_tag} Fixed",   s5_col, "s", False, 0.18),
     ]:
         sub = xc7[(xc7.Basis == bas) & (xc7.Scenario == sc) & (xc7.Management == mg)].set_index("Zone")
         ym = [float(sub.loc[z, "Sorg_minus_Maize_pp"]) for z in z_xc]
@@ -329,12 +336,11 @@ for ax, (bas, ttl, let) in zip(axes, [
                     mfc=col if filled else "white", mec=col, mew=1.0, ms=4.8,
                     elinewidth=1.0, capsize=2.2, label=lbl, zorder=4)
     ax.set_xticks(xx); ax.set_xticklabels(z_xcl)
-    ax.set_ylim(-6, 26); ax.set_title(ttl, fontsize=8.2, pad=6); ax.grid(axis="y")
-    panel_label(ax, let, x=-0.12, y=1.07)
+    ax.set_ylim(-6, 26); ax.set_title(ttl, fontsize=8.0, pad=28); ax.grid(axis="y")
+    add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.5)
+    panel_label(ax, let, x=-0.13, y=1.18)
 axes[0].set_ylabel("Sorghum − Maize response\n(pp; 95% bootstrap CI)")
-h7, l7 = axes[0].get_legend_handles_labels()
-fig.legend(h7, l7, loc="upper center", bbox_to_anchor=(0.5, 1.03), ncol=4, frameon=False, fontsize=7.2)
-fig.tight_layout(rect=[0, 0, 1, 0.90])
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.96])
 save_q1(fig, "Fig7_CrossCrop_Contrasts_Q1", OUT_DIR)
 print("  [7/13] Fig7_CrossCrop_Contrasts_Q1", flush=True)
 
@@ -382,8 +388,8 @@ for ci, (ck, clbl, let_t, let_b) in enumerate([
 axes[0, 0].set_ylabel("Direct future advantage\nAd vs. Fx (%)")
 axes[1, 0].set_ylabel("Climate-specific DiD\n(kg ha$^{-1}$)")
 h8, l8 = axes[0, 0].get_legend_handles_labels()
-fig.legend(h8, l8, loc="upper center", bbox_to_anchor=(0.5, 1.03), ncol=3, frameon=False, fontsize=7.4)
-fig.tight_layout(rect=[0, 0, 1, 0.94])
+fig.legend(h8, l8, loc="upper center", bbox_to_anchor=(0.5, 0.99), ncol=3, frameon=False, fontsize=7.4)
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.92])
 save_q1(fig, "Fig8_Adaptation_Direct_vs_DiD_Q1", OUT_DIR)
 print("  [8/13] Fig8_Adaptation_Direct_vs_DiD_Q1", flush=True)
 
@@ -421,19 +427,20 @@ g_bs = np.clip(interp_grid(p60["Base_S"].values), 500, 5000)
 g_dm = np.clip(interp_grid(p60["Diff_M"].values), -1200, 1200)
 g_ds = np.clip(interp_grid(p60["Diff_S"].values), -1200, 1200)
 
-fig = plt.figure(figsize=(W_DOUBLE, 8.7))
+fig = plt.figure(figsize=(W_DOUBLE, 8.4))
 gs9 = fig.add_gridspec(4, 2, height_ratios=[1.0, 0.055, 1.0, 0.055], hspace=0.34, wspace=0.16,
-                       left=0.09, right=0.97, top=0.96, bottom=0.065)
+                       left=0.09, right=0.97, top=0.96, bottom=0.055)
 ax9_00 = fig.add_subplot(gs9[0, 0]); ax9_01 = fig.add_subplot(gs9[0, 1])
 cax1   = fig.add_subplot(gs9[1, :])
 ax9_10 = fig.add_subplot(gs9[2, 0]); ax9_11 = fig.add_subplot(gs9[2, 1])
 cax2   = fig.add_subplot(gs9[3, :])
 
+# Use vik_r so POSITIVE sowing gains (+1000 kg/ha) are BLUE and NEGATIVE penalties (-1000 kg/ha) are RED/BROWN!
 f9_specs = [
     (ax9_00, g_bm, p60["Base_M"].values, CMAPS["batlow"], plt.Normalize(1000, 6200), "Maize: Historical Baseline (369 ppm)", "a", False),
     (ax9_01, g_bs, p60["Base_S"].values, CMAPS["batlow"], plt.Normalize(1000, 6200), "Sorghum: Historical Baseline (369 ppm)", "b", False),
-    (ax9_10, g_dm, p60["Diff_M"].values, CMAPS["vik"],    TwoSlopeNorm(vcenter=0, vmin=-1100, vmax=1100), "Maize: SSP5-8.5 Adapted − Fixed", "c", True),
-    (ax9_11, g_ds, p60["Diff_S"].values, CMAPS["vik"],    TwoSlopeNorm(vcenter=0, vmin=-1100, vmax=1100), "Sorghum: SSP5-8.5 Adapted − Fixed", "d", True),
+    (ax9_10, g_dm, p60["Diff_M"].values, CMAPS["vik_r"],  TwoSlopeNorm(vcenter=0, vmin=-1100, vmax=1100), "Maize: SSP5-8.5 Adapted − Fixed", "c", True),
+    (ax9_11, g_ds, p60["Diff_S"].values, CMAPS["vik_r"],  TwoSlopeNorm(vcenter=0, vmin=-1100, vmax=1100), "Sorghum: SSP5-8.5 Adapted − Fixed", "d", True),
 ]
 ims = []
 for ax, grd, pts, cmap, norm, ttl, let, is_div in f9_specs:
@@ -448,18 +455,16 @@ for ax, grd, pts, cmap, norm, ttl, let, is_div in f9_specs:
     if let in ("c", "d"): ax.set_xlabel("Longitude")
     if let in ("a", "c"): ax.set_ylabel("Latitude")
 
-# Center & trim colorbar widths cleanly inside their dedicated gridspec rows
+# Center & trim colorbar widths cleanly inside their dedicated gridspec rows (footnote stays in manuscript caption!)
 for cax_i, im_i, lbl_i in [
     (cax1, ims[0], "Mean dry-grain yield (kg ha$^{-1}$; 6-GCM historical baseline, 30 kg N ha$^{-1}$)"),
-    (cax2, ims[2], "SSP5-8.5 sowing advantage: Adapted − Fixed (kg ha$^{-1}$; dashed contour = 0)"),
+    (cax2, ims[2], "SSP5-8.5 sowing advantage: Adapted − Fixed (kg ha$^{-1}$; blue = gain, red = loss; dashed = 0)"),
 ]:
     pos = cax_i.get_position()
     cax_i.set_position([pos.x0 + 0.14, pos.y0 + 0.008, pos.width - 0.28, pos.height * 0.65])
     cb_i = fig.colorbar(im_i, cax=cax_i, orientation="horizontal")
-    cb_i.set_label(lbl_i, fontsize=7.2, labelpad=3)
+    cb_i.set_label(lbl_i, fontsize=7.1, labelpad=3)
     cb_i.ax.tick_params(labelsize=6.9)
-fig.text(0.5, 0.008, "Illustrative elevation-informed surface across 60 APSIM point profiles (circles); distinct from companion 250 m machine-learning predictions.",
-         ha="center", va="bottom", fontsize=6.6, style="italic", color="#475569")
 save_q1(fig, "Fig9_SpatialSurface_Illustrative_Q1", OUT_DIR)
 print("  [9/13] Fig9_SpatialSurface_Illustrative_Q1", flush=True)
 
@@ -487,8 +492,8 @@ for ax, (cr, cults, ttl, let) in zip(axes, [
     panel_label(ax, let, x=-0.10, y=1.05)
 axes[0].set_ylabel("Basin-mean yield\n(t ha$^{-1}$; constant 350 ppm)")
 h10, l10 = axes[0].get_legend_handles_labels()
-fig.legend(h10, l10, loc="upper center", bbox_to_anchor=(0.5, 1.04), ncol=4, frameon=False, fontsize=7.2)
-fig.tight_layout(rect=[0, 0, 1, 0.90])
+fig.legend(h10, l10, loc="upper center", bbox_to_anchor=(0.5, 0.99), ncol=4, frameon=False, fontsize=7.1)
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.88])
 save_q1(fig, "Fig10_Cultivar_Exploratory_Q1", OUT_DIR)
 print("  [10/13] Fig10_Cultivar_Exploratory_Q1", flush=True)
 
@@ -499,7 +504,7 @@ tam = val_ds[val_ds["Source"].str.contains("TAMASA", na=False)].copy()
 hs  = val_ds[val_ds["Source"].str.contains("HarvestStat", na=False)].copy()
 csa = val_ds[val_ds["Source"].str.contains("CSA", na=False)].copy()
 
-fig, axes = plt.subplots(1, 3, figsize=(W_WIDE, 3.25), gridspec_kw={"width_ratios": [1.05, 1.15, 1.05]})
+fig, axes = plt.subplots(1, 3, figsize=(W_WIDE, 4.15), gridspec_kw={"width_ratios": [1.02, 1.12, 1.16]})
 # Panel (a): TAMASA observed mean +/- SD vs APSIM primary 6-GCM (12.5% moisture = dry / 0.875)
 ax = axes[0]
 z_t = ["East Wollega", "West Shoa", "Jimma"]
@@ -515,12 +520,12 @@ ax.bar(xt + 0.19, sim_m, width=0.35, color=CROP_COLORS["Maize"], edgecolor="whit
 for i in range(3):
     bias_p = 100.0 * (sim_m[i] - obs_m[i]) / obs_m[i]
     top = max(obs_m[i] + obs_s[i], sim_m[i]) + 0.25
-    ax.text(i, top, f"{bias_p:+.1f}%", ha="center", va="bottom", fontsize=6.9, fontweight="bold",
+    ax.text(i, top, f"{bias_p:+.1f}%", ha="center", va="bottom", fontsize=6.8, fontweight="bold",
             color="#C84B31" if abs(bias_p) > 20 else "#009E73")
-ax.set_xticks(xt); ax.set_xticklabels(["E. Wollega\n(n=65)", "W. Shoa\n(n=102)", "Jimma\n(n=162)"], fontsize=6.9)
+ax.set_xticks(xt); ax.set_xticklabels(["E. Wollega\n(n=65)", "W. Shoa\n(n=102)", "Jimma\n(n=162)"], fontsize=6.8)
 ax.set_ylim(0, 8.8); ax.set_ylabel("Maize yield, 12.5% moisture (t ha$^{-1}$)")
-ax.grid(axis="y"); panel_label(ax, "a", x=-0.16, y=1.06)
-add_outside_legend(ax, ncol=1, y=1.01, fontsize=6.6)
+ax.grid(axis="y"); panel_label(ax, "a", x=-0.18, y=1.10)
+add_outside_legend(ax, ncol=1, y=1.01, fontsize=6.4)
 
 # Panel (b): HarvestStat vs CSA regional Maize time series + post-2014 structural break
 ax = axes[1]
@@ -534,31 +539,35 @@ for reg, col in [("Oromia", "#0072B2"), ("SNNPR", "#C84B31")]:
     ax.plot(s_hs.index, s_hs.values, "-",  color=col, lw=1.4, label=f"{reg} HS")
     ax.plot(s_cs.index, s_cs.values, "--", color=col, lw=1.1, alpha=0.8, label=f"{reg} CSA")
 ax.text(0.03, 0.96, "HS vs. CSA (20 yr):\nOromia $r=0.955$\nSNNPR $r=0.969$", transform=ax.transAxes,
-        va="top", ha="left", fontsize=6.5, bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="#CBD5E1"))
+        va="top", ha="left", fontsize=6.4, bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="#CBD5E1"))
 ax.set_xlim(1995, 2022.5); ax.set_ylim(0.5, 5.2)
 ax.set_xlabel("Year"); ax.set_ylabel("Administrative maize yield (t ha$^{-1}$)")
-ax.grid(True); panel_label(ax, "b", x=-0.16, y=1.06)
-add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.2)
+ax.grid(True); panel_label(ax, "b", x=-0.16, y=1.10)
+add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.0)
 
-# Panel (c): Top 10 HarvestStat zones dumbbell (<=2014 vs >=2015) against APSIM bounds
+# Panel (c): ALL 20 HarvestStat zones dumbbell (<=2014 vs >=2015) with standardized Wollega/Shoa spelling!
 ax = axes[2]
-z_pre  = hs_m[hs_m.Year <= 2014].groupby("Admin_2_Zone")["Yield_kgha"].mean() / 1000.0
-z_post = hs_m[hs_m.Year >= 2015].groupby("Admin_2_Zone")["Yield_kgha"].mean() / 1000.0
-zd = pd.DataFrame({"Pre": z_pre, "Post": z_post}).dropna().sort_values("Post").tail(10)
+def norm_zname(z):
+    return (str(z).replace("Wellega", "Wollega").replace("Shewa", "Shoa")
+                  .replace("Special Woreda", "Sp. Woreda"))
+hs_m["Z_Clean"] = hs_m["Admin_2_Zone"].apply(norm_zname)
+z_pre  = hs_m[hs_m.Year <= 2014].groupby("Z_Clean")["Yield_kgha"].mean() / 1000.0
+z_post = hs_m[hs_m.Year >= 2015].groupby("Z_Clean")["Yield_kgha"].mean() / 1000.0
+zd = pd.DataFrame({"Pre": z_pre, "Post": z_post}).dropna().sort_values("Post")
 yz = np.arange(len(zd))
 for i, (zn, r) in enumerate(zd.iterrows()):
-    ax.plot([r.Pre, r.Post], [i, i], color="#94A3B8", lw=1.3, zorder=2)
-ax.scatter(zd.Pre,  yz, color="#64748B", s=22, zorder=4, label="1995–2014")
-ax.scatter(zd.Post, yz, color=CROP_COLORS["Maize"], s=24, zorder=5, label="2015–2021")
+    ax.plot([r.Pre, r.Post], [i, i], color="#94A3B8", lw=1.1, zorder=2)
+ax.scatter(zd.Pre,  yz, color="#64748B", s=16, zorder=4, label="1995–2014")
+ax.scatter(zd.Post, yz, color=CROP_COLORS["Maize"], s=18, zorder=5, label="2015–2021")
 ap_lo = v6[(v6.Crop=="Maize")&(v6.Cultivar_Name=="malawi_local")&(v6.Scenario=="baseline")&(v6.Management=="adapted")]["Yield_kgha"].mean()/1000.0
 ap_hi = h6[(h6.CO2_ppm==369)&(h6.Crop_N=="Maize_30N")&(h6.Management=="adapted")]["Hist_Yield"].mean()/1000.0
 ax.axvline(ap_lo, color="#E09F3E", ls=":", lw=1.1, label="Landrace")
 ax.axvline(ap_hi, color="#009E73", ls="--", lw=1.1, label="Hybrid 6-GCM")
-ax.set_yticks(yz); ax.set_yticklabels([z for z in zd.index], fontsize=6.2)
-ax.set_xlim(0.5, 5.6); ax.set_xlabel("Dry-grain maize yield (t ha$^{-1}$)")
-ax.grid(axis="x"); panel_label(ax, "c", x=-0.22, y=1.06)
-add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.2)
-fig.tight_layout()
+ax.set_yticks(yz); ax.set_yticklabels([z for z in zd.index], fontsize=5.6)
+ax.set_xlim(0.4, 5.45); ax.set_xlabel("Dry-grain maize yield (t ha$^{-1}$)")
+ax.grid(axis="x"); panel_label(ax, "c", x=-0.28, y=1.10)
+add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.0)
+fig.tight_layout(rect=[0.0, 0.0, 0.99, 0.92])
 save_q1(fig, "Fig11_EmpiricalEvaluation_Q1", OUT_DIR)
 print("  [11/13] Fig11_EmpiricalEvaluation_Q1", flush=True)
 
@@ -598,7 +607,7 @@ print("  [12/13] Fig12_VarianceDecomp_Q1", flush=True)
 # ==============================================================================
 # FIG 13: PROCESS SENSITIVITIES (6-GCM ΔT/ΔP UNSPUN vs SPUN-UP + WARMING + N-RATE)
 # ==============================================================================
-fig, axes = plt.subplots(1, 3, figsize=(W_WIDE, 3.2))
+fig, axes = plt.subplots(1, 3, figsize=(W_WIDE, 3.55))
 
 # Panel (a): 6-GCM ΔT-only vs ΔP-only vs Full SSP5-8.5 (Unspun vs 20-yr Spun-Up, Fixed Maize, 9 profiles)
 ax = axes[0]
@@ -655,7 +664,7 @@ ax.set_ylim(-34, 12); ax.set_ylabel("SSP5-8.5 yield change (%)")
 ax.set_title("Maize N-rate check (Ens-6, 9 prof)", fontsize=7.8, pad=24)
 ax.grid(axis="y"); panel_label(ax, "c", x=-0.16, y=1.10); add_outside_legend(ax, ncol=3, y=1.01, fontsize=6.5)
 
-fig.tight_layout()
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.94])
 save_q1(fig, "Fig13_ProcessSensitivities_Q1", OUT_DIR)
 print("  [13/13] Fig13_ProcessSensitivities_Q1", flush=True)
 print("ALL 13 PAPER 1 Q1 MAIN FIGURES GENERATED!")

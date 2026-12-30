@@ -113,13 +113,19 @@ def add_outside_legend(ax, ncol=3, y=1.02, fontsize=7.2, **kwargs):
     kw.update(kwargs)
     return ax.legend(**kw)
 
-def save_q1(fig, stem, out_dir=".", dpi=450):
-    """Export both high-DPI PNG and editable TrueType vector PDF."""
+def save_q1(fig, stem, out_dir=".", dpi=450, pad_inches=0.14):
+    """Export both high-DPI PNG and editable TrueType vector PDF with generous margin."""
     os.makedirs(out_dir, exist_ok=True)
     png_p = os.path.join(out_dir, stem + ".png")
     pdf_p = os.path.join(out_dir, stem + ".pdf")
-    fig.savefig(png_p, dpi=dpi, bbox_inches="tight", pad_inches=0.06)
-    fig.savefig(pdf_p, bbox_inches="tight", pad_inches=0.06)
+    extra = [lg for lg in getattr(fig, "legends", [])]
+    if getattr(fig, "_suptitle", None) is not None:
+        extra.append(fig._suptitle)
+    kw = dict(bbox_inches="tight", pad_inches=pad_inches)
+    if extra:
+        kw["bbox_extra_artists"] = extra
+    fig.savefig(png_p, dpi=dpi, **kw)
+    fig.savefig(pdf_p, **kw)
     plt.close(fig)
     return png_p, pdf_p
 

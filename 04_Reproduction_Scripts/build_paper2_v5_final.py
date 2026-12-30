@@ -429,7 +429,7 @@ s10_rows = [[r.Benchmark_Stratum, f"{r.APSIM_Primary_ROM:+.1f}", f"{r.LOPO_Ens5_
 
 s11_hdr = ["Archive", "Feature Set", "Model", "5-Block R²", "5-Block RMSE", "LOPO R²", "LOPO RMSE", "LOGO R²", "LOGO RMSE"]
 s11_aln = ["L", "L", "L", "R", "R", "R", "R", "R", "R"]
-s11_rows = [[r.Archive, r.Feature_Set, r.Model, f"{r.BlockCV_R2:.3f}", f"{r.BlockCV_RMSE:.1f}", f"{r.LOPO_R2:.3f}", f"{r.LOPO_RMSE:.1f}",
+s11_rows = [[r.Archive, str(r.Feature_Set).replace("Paper 1 v10", "Companion"), r.Model, f"{r.BlockCV_R2:.3f}", f"{r.BlockCV_RMSE:.1f}", f"{r.LOPO_R2:.3f}", f"{r.LOPO_RMSE:.1f}",
              "—" if pd.isna(r.LOGO_R2) else f"{r.LOGO_R2:.3f}", "—" if pd.isna(r.LOGO_RMSE) else f"{r.LOGO_RMSE:.1f}"] for _, r in p1_abl.iterrows()]
 
 sup_html = [
