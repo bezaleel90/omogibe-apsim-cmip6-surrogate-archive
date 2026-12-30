@@ -185,28 +185,28 @@ cb_d.set_label("SRTM elevation (m)", fontsize=6.9); cb_d.ax.tick_params(labelsiz
 ax_in = fig.add_axes([0.465, 0.11, 0.15, 0.24])
 draw_ethiopia_inset(ax_in, title="Ethiopia")
 
-# Panel (b): CAST Nearest-Neighbor Distance (NND) Density Curves (log10 x-axis)
+# Panel (b): CAST Nearest-Neighbor Distance (NND) normalized to Dissimilarity Index (DI = d / d_bar)
 ax_d = fig.add_axes([0.67, 0.14, 0.31, 0.67])
-x_grid = np.linspace(-1.4, 1.35, 300)
+x_grid = np.linspace(-2.0, 0.78, 300)
 nnd_curves = [
-    ("Random-8 CV (leaky)",        np.log10(np.maximum(d_rand, 1e-2)),       "#94A3B8", ":",  1.5, 0.15),
-    ("LOPO-60 (1-NN)",             np.log10(np.maximum(d_lopo, 1e-2)),       "#0072B2", "--", 1.7, 0.14),
-    ("5-Block Spatial CV",         np.log10(np.maximum(d_blk5, 1e-2)),       "#C84B31", "-",  2.0, 0.16),
-    ("Prediction-to-Sample",       np.log10(np.maximum(d_p2s_sub, 1e-2)),    "#111827", "-",  2.2, 0.12),
+    ("Random-8 CV (leaky)",        np.log10(np.maximum(d_rand / d_bar, 1e-2)), "#94A3B8", ":",  1.5, 0.15),
+    ("LOPO-60 (1-NN)",             np.log10(np.maximum(d_lopo / d_bar, 1e-2)), "#0072B2", "--", 1.7, 0.14),
+    ("5-Block Spatial CV",         np.log10(np.maximum(d_blk5 / d_bar, 1e-2)), "#C84B31", "-",  2.0, 0.16),
+    ("Prediction-to-Sample",       np.log10(np.maximum(d_p2s_sub / d_bar, 1e-2)), "#111827", "-", 2.2, 0.12),
 ]
 for lbl, vals, col, ls_i, lw_i, alp in nnd_curves:
     kde = gaussian_kde(vals, bw_method=0.35)
     y_k = kde(x_grid)
     ax_d.plot(10 ** x_grid, y_k, color=col, ls=ls_i, lw=lw_i, label=lbl, zorder=4)
     ax_d.fill_between(10 ** x_grid, 0, y_k, color=col, alpha=alp, zorder=2)
-ax_d.axvline(d_aoa_lim, color="#D55E00", ls="-.", lw=1.2, zorder=5, label=f"AOA limit ({aoa_thr:.2f})")
+ax_d.axvline(aoa_thr, color="#D55E00", ls="-.", lw=1.3, zorder=5, label=f"AOA limit (DI = {aoa_thr:.2f})")
 ax_d.set_xscale("log")
-ax_d.set_xlim(0.05, 20.0); ax_d.set_ylim(0, 3.05)
-ax_d.set_xlabel("Standardized 16-predictor NN distance")
+ax_d.set_xlim(0.012, 5.8); ax_d.set_ylim(0, 3.05)
+ax_d.set_xlabel("Normalized Dissimilarity Index ($\\mathrm{DI} = d / \\bar{d}_{\\mathrm{LOO}}$)")
 ax_d.set_ylabel("Kernel density (CAST NND)")
 ax_d.set_title("Feature-space transfer distance", fontsize=7.9, pad=36)
 ax_d.grid(True, which="major")
-add_outside_legend(ax_d, ncol=2, y=1.01, fontsize=5.8)
+add_outside_legend(ax_d, ncol=2, y=1.01, fontsize=5.7)
 panel_label(ax_d, "b", x=-0.20, y=1.20)
 save_q1(fig, "Fig1_P2_StudyArea_OmoGibe_300dpi", FIG_DIR)
 print("  [1/13] Fig1_P2_StudyArea_OmoGibe_300dpi (with CAST NND)", flush=True)
@@ -238,7 +238,7 @@ for sk, df_s, df_ci, lbl, col, mk, off in scheme_specs:
         ax.errorbar(xm + off, ym, yerr=[ylo, yhi], fmt=mk, color=col, ms=4.6, elinewidth=1.0, capsize=2.0, label=lbl, zorder=4)
     else:
         ax.plot(xm + off, ym, mk, color=col, ms=4.8, mec="white", mew=0.4, label=lbl, zorder=5)
-ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=6.8, rotation=22, ha="right")
+ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=6.4, rotation=0, ha="center")
 ax.set_ylim(0.32, 1.03); ax.set_ylabel("Out-of-sample grain yield $R^2$")
 ax.set_title("Five-family generalization", fontsize=7.9, pad=42)
 ax.grid(axis="y"); panel_label(ax, "a", x=-0.16, y=1.24)
@@ -255,7 +255,7 @@ r_hi  = [max(0.0, r_cis[i][1] - rmses[i]) for i in range(6)]
 eces  = [float(lopo_b.loc[mf, "Freq_ECE"]) for _, mf in m_order]
 ax.bar(xm, rmses, width=0.52, color="#1B4F72", alpha=0.85, edgecolor="white", label="LOPO RMSE (95% CI)", zorder=3)
 ax.errorbar(xm, rmses, yerr=[r_lo, r_hi], fmt="none", ecolor="#111111", lw=0.95, capsize=2.2, zorder=4)
-ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=6.8, rotation=22, ha="right")
+ax.set_xticks(xm); ax.set_xticklabels(short_ms, fontsize=6.4, rotation=0, ha="center")
 ax.set_ylim(0, 620); ax.set_ylabel("LOPO yield RMSE (kg ha$^{-1}$)")
 ax2 = ax.twinx(); ax2.spines["top"].set_visible(False)
 ax2.plot(xm, eces, color="#C84B31", marker="D", lw=1.6, ms=4.5, label="Shortfall ECE (right)", zorder=6)
@@ -506,7 +506,7 @@ ax.legend(loc="lower right", fontsize=5.8, frameon=True, facecolor="white", fram
 ax = axes[1]
 xz = np.arange(len(z_bias)); bwb = 0.25
 b1 = ax.bar(xz - bwb, z_bias["Raw_Sample_Diff_HO_minus_Tr"], width=bwb, color="#94A3B8", label="Site shift (HO−Tr)")
-b2 = ax.bar(xz,       z_bias["Archived_HO_Bias_SimMinusPred"], width=bwb, color="#E09F3E", label="Archived 55-var HO")
+b2 = ax.bar(xz,       z_bias["Archived_HO_Bias_SimMinusPred"], width=bwb, color="#E09F3E", label="Archived aux. HO")
 b3 = ax.bar(xz + bwb, z_bias["OOF_Bias_SimMinusPred"], width=bwb, color="#0072B2", label="48-prof OOF (20-var)")
 ax.axhline(0, color="#111111", lw=0.8)
 for bars in (b1, b2, b3):
@@ -523,7 +523,7 @@ ax = axes[2]
 ax.bar(hist_e[:-1], hist_h, width=0.048, align="edge", color="#CBD5E1", edgecolor="#94A3B8", lw=0.35, alpha=0.65, zorder=1)
 ax.plot([0, 1], [0, 1], "k--", lw=0.95, label="Ideal 1:1")
 for s_key, s_lbl, col, fmt in [
-    ("Archived V5Clean Hold-Out (Calibrated Hybrid)",      "55-var HO (ECE=0.076)", "#E09F3E", "s--"),
+    ("Archived V5Clean Hold-Out (Calibrated Hybrid)",      "Arch. aux. HO (ECE=0.076)", "#E09F3E", "s--"),
     ("APSIM-Only GBDT: Hold-Out Before Calibration (Raw)", "Binary Raw (ECE=0.086)", "#94A3B8", "^:"),
     ("Complete 4,320 60-Profile LOPO-CV After Nested Platt", "Binary Platt (ECE=0.025)", "#0072B2", "o--"),
 ]:
@@ -640,7 +640,7 @@ for sc_key, sc_lbl, col, mk in [("baseline", "Baseline", SCEN_COLORS["Historical
     ax.plot(xr8, sl * xr8 + ic, color=col, lw=1.4, ls="-" if sc_key == "ssp585_end" else "--")
 ax.axhline(0, color="#111111", lw=0.8, ls=":")
 ax.set_xlabel("March–May onset rainfall (mm)"); ax.set_ylabel("APSIM Adapted − Fixed (kg ha$^{-1}$)")
-ax.set_title("Direct APSIM sowing-date test", fontsize=8.0, pad=22)
+ax.set_title("Direct APSIM sowing test (maize + sorghum)", fontsize=7.6, pad=22)
 ax.grid(True); panel_label(ax, "b", x=-0.16, y=1.12); add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.6)
 fig.tight_layout()
 save_q1(fig, "Fig4_P2_Importance_and_APSIM_Mechanism_300dpi", FIG_DIR)
@@ -976,10 +976,9 @@ ax.bar(x13 - bw13 / 2, sub_t9["CropWt_Base_kgha"] / 1000.0, width=bw13, color=SC
 ax.bar(x13 + bw13 / 2, sub_t9["CropWt_SSP585_kgha"] / 1000.0, width=bw13, color=CROP_COLORS["Maize"], edgecolor="white", label="SSP5-8.5 End-Century")
 ax.axhline(2.5, color="#C84B31", ls="--", lw=1.0, label="2.5 t ha$^{-1}$ threshold")
 for i, (_, r) in enumerate(sub_t9.iterrows()):
-    ty = max(r.CropWt_Base_kgha, r.CropWt_SSP585_kgha) / 1000.0
-    lbl_c = "0.0%" if abs(r.CropWt_Chg_pct) < 0.05 else f"{r.CropWt_Chg_pct:+.1f}%"
-    ax.text(i, ty + 0.14, lbl_c, ha="center", va="bottom", fontsize=6.6, fontweight="bold")
-ax.set_xticks(x13); ax.set_xticklabels(labels13, fontsize=6.8); ax.set_ylim(0, 6.32)
+    ty_s = r.CropWt_SSP585_kgha / 1000.0
+    ax.text(i + bw13 / 2, ty_s + 0.14, f"{ty_s:.1f} t", ha="center", va="bottom", fontsize=6.4, fontweight="bold", color=CROP_COLORS["Maize"])
+ax.set_xticks(x13); ax.set_xticklabels(labels13, fontsize=6.8); ax.set_ylim(0, 6.20)
 ax.set_ylabel("Cropland-weighted yield (t ha$^{-1}$)")
 ax.set_title("MapSPAM 2020 yield (Inside AOA)", fontsize=8.0, pad=22)
 ax.grid(axis="y"); panel_label(ax, "a", x=-0.15, y=1.12); add_outside_legend(ax, ncol=3, y=1.01, fontsize=6.2)
