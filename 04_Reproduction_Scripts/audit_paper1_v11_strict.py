@@ -20,7 +20,9 @@ def chk(name, cond, detail=""):
     print(f"  [{'PASS' if cond else 'FAIL'}] {name}" + (f" ({detail})" if detail else ""))
 
 print("=== PAPER 1 v11 ZERO-TOLERANCE FINAL SUBMISSION AUDIT ===")
-chk("Title scopes 'sowing-date adaptation'", "sowing-date adaptation of maize and sorghum" in p1.paragraphs[0].text)
+chk("Q1 software-free title ('Elevation-dependent climate impacts and sowing-date adaptation...')",
+    "Elevation-dependent climate impacts and sowing-date adaptation of rainfed maize and sorghum" in p1.paragraphs[0].text
+    and "APSIM" not in p1.paragraphs[0].text and "process-based" not in p1.paragraphs[0].text.lower())
 abs_t = p1.paragraphs[3].text; aw = len(abs_t.split())
 chk("Abstract concise (<=265 words) with unmistakable 60-profile vs 9-profile spin-up subset labels",
     aw <= 265 and "nine-profile process-sensitivity subset" in abs_t and "nine-profile unspun +17.2%" in abs_t

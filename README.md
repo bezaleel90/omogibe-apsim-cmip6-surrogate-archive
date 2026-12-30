@@ -2,14 +2,14 @@
 
 This repository provides the reproducible simulation summary archives, validation datasets, diagnostic outputs, 300-DPI figures, Python scripts, and representative APSIM NextGen templates for two linked studies across the Omo–Gibe River Basin, southwestern Ethiopia (60 elevation-stratified soil–climate profiles spanning 365–3,428 m a.s.l.). Unpublished manuscript and supplementary text files are intentionally withheld from this public repository during peer review.
 
-1. **Paper 1 (v11 — Process-Based Sensitivity Assessment):**
-   *Climate-change impacts and sowing-date adaptation of maize and sorghum across agro-ecological zones of the Omo-Gibe Basin, Ethiopia: an elevation-stratified APSIM NextGen sensitivity assessment*
+1. **Paper 1 (v11 — Crop-Climate Sensitivity & Adaptation):**
+   *Elevation-dependent climate impacts and sowing-date adaptation of rainfed maize and sorghum in Ethiopia’s Omo–Gibe Basin*
    - Wallelgn Melese Tema, Awoke Guadie, Abdulatif Zerga, and Hamid Boucika
    - **16,974 unique APSIM NextGen simulations (16,326 thirty-year runs + 648 fifty-year spin-up runs = 522,180 simulated site-years; 100% completion)** + 1,473 non-additive daily-logging re-executions, led by individual-GCM model-by-model pairing under transient SSP CO₂ (369 → 575 / 936 ppm) at matched nitrogen supply (30 kg N ha⁻¹), with unspun (216 runs) and 20-year spun-up (432 runs) six-GCM ΔT vs. ΔP factorials, a complete 216-run six-GCM 20-year SOM spin-up fixed-vs-adapted benchmark, near-closed N mass balance (93–95% closure) including active denitrification (`DenitrifiedN`), wet-end (`ACCESS-CM2`) and moderate (`MRI-ESM2-0`) onset-threshold tests, and Leave-One-GCM-Out / Moderate-4 uncertainty checks.
    - Archived outputs: `01_Paper1_APSIM_Sensitivity_v11/Diagnostics_CSVs/` and `01_Paper1_APSIM_Sensitivity_v11/Figures_300dpi/`.
 
-2. **Paper 2 (v5 — Five-Family ML Emulation, Paper 1 v10 Transfer & Spatial Risk Zoning):**
-   *Spatial Upscaling and Yield-Shortfall Risk Zoning of Process-Based Maize and Sorghum Simulations Across the Omo–Gibe Basin, Ethiopia*
+2. **Paper 2 (v5 — Five-Family ML Emulation, Paper 1 v11 Transfer & Spatial Risk Zoning):**
+   *Spatial upscaling and yield-shortfall risk zoning for rainfed maize and sorghum in Ethiopia’s Omo–Gibe Basin*
    - Wallelgn Melese Tema and Eben Afrifa-Yamoah
    - Benchmarks **five genuinely distinct machine-learning model families** (`HGB`, `RF`, `ET`, `SVR`, `MLP`) plus two ensembles (`Ens-5`, `HGB+ET`) across 18 metrics on both the canonical 4,320-run six-cultivar archive and Paper 1 v10's primary 4,320-run individual-GCM transient-CO₂ matched-30 kg N ha⁻¹ archive (with six transferred physical predictors from all 1,080 single-GCM `.met` files and SoilGrids audit: `CO₂`, wet-day frequency, max 5-day rain, dry days, PAWC, active SON), evaluated across 5-block contiguous spatial-block CV, 60-profile LOPO-CV, 6-fold Leave-One-GCM-Out (LOGO-CV; `SVR R² = 0.950`, `Ens-5 R² = 0.948 [0.913–0.963]`), 12-profile hold-out, and leaky random CV, bounded by a 60-profile Meyer–Pebesma Area of Applicability (86.9% basin area; >93.9% MapSPAM 2020 V2R0 cropland).
    - Archived outputs: `02_Paper2_ML_Spatial_Upscaling_v5/Diagnostics_CSVs/` and `02_Paper2_ML_Spatial_Upscaling_v5/Figures_300dpi/`.

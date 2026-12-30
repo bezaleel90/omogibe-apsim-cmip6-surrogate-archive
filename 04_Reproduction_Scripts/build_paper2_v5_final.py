@@ -44,7 +44,8 @@ p1_abl  = pd.read_csv(os.path.join(V5_DIR, "P2_v5_Paper1_FeatureTransfer_Ablatio
 
 short_m5 = v4mod.short_m5
 
-MS_TITLE   = v4mod.MS_TITLE
+MS_TITLE   = "Spatial upscaling and yield-shortfall risk zoning for rainfed maize and sorghum in Ethiopia’s Omo–Gibe Basin"
+SUP_TITLE  = "Supplementary Material: Spatial upscaling and yield-shortfall risk zoning for rainfed maize and sorghum in Ethiopia’s Omo–Gibe Basin"
 MS_AUTHORS = v4mod.MS_AUTHORS
 MS_AFFILS  = v4mod.MS_AFFILS
 MS_CORRESP = v4mod.MS_CORRESP
@@ -102,9 +103,8 @@ REFS_V5 = []
 for rf in v4mod.REFS_V4:
     if rf.startswith("Tema, W. M., Guadie"):
         REFS_V5.append(
-            "Tema, W. M., Guadie, A., Zerga, A., & Boucika, H. (in review). Climate-change impacts and sowing-date "
-            "adaptation of maize and sorghum across agro-ecological zones of the Omo-Gibe Basin, Ethiopia: an "
-            "elevation-stratified APSIM NextGen sensitivity assessment."
+            "Tema, W. M., Guadie, A., Zerga, A., & Boucika, H. (in review). Elevation-dependent climate impacts and "
+            "sowing-date adaptation of rainfed maize and sorghum in Ethiopia’s Omo–Gibe Basin."
         )
     else:
         REFS_V5.append(rf)
@@ -395,7 +395,7 @@ s11_rows = [[r.Archive, r.Feature_Set, r.Model, f"{r.BlockCV_R2:.3f}", f"{r.Bloc
 
 sup_html = [
     f"<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><style>{v3mod.LATEX_CSS}</style></head><body>",
-    "<div class='title-block'>", f"<h1>{v3mod.SUP_TITLE}</h1>", f"<p class='authors'>{MS_AUTHORS}</p>",
+    "<div class='title-block'>", f"<h1>{SUP_TITLE}</h1>", f"<p class='authors'>{MS_AUTHORS}</p>",
     "".join(f"<p class='affil'>{a}</p>" for a in MS_AFFILS), f"<p class='corresp'>{MS_CORRESP}</p></div>",
     "<h2>S1 Predictor Specification and Pruning Summary</h2>",
     v3mod.html_table("<b>Table S1.</b> Predictor groups evaluated in the 3×4 ablation study and final pure-APSIM spatial mapping specification.", v3mod.s1_hdr, v3mod.s1_rows, v3mod.s1_aln, False),
@@ -423,7 +423,7 @@ sup_html = [
 v3mod.render_pdf_chrome("\n".join(sup_html), os.path.join(OUT_DIR, "_sup_p2_v5_render.html"), "Paper2_Supplementary_v5_Validated.pdf")
 
 sup_doc = v3mod.setup_latex_docx()
-v3mod.docx_title(sup_doc, v3mod.SUP_TITLE, MS_AUTHORS, MS_AFFILS, MS_CORRESP)
+v3mod.docx_title(sup_doc, SUP_TITLE, MS_AUTHORS, MS_AFFILS, MS_CORRESP)
 sup_doc.add_heading("S1 Predictor Specification and Pruning Summary", level=1)
 v3mod.docx_booktabs_table(sup_doc, "Table S1. Predictor groups evaluated in the 3×4 ablation study and final pure-APSIM spatial mapping specification.", v3mod.s1_hdr, v3mod.s1_rows, v3mod.s1_aln)
 sup_doc.add_heading("S2 Full-Basin Six-Cultivar × Four-Scenario Spatial Projections", level=1)

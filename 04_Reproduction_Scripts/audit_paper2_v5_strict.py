@@ -20,8 +20,10 @@ def chk(name, cond, detail=""):
     print(f"  [{'PASS' if cond else 'FAIL'}] {name}" + (f" ({detail})" if detail else ""))
 
 print("=== PAPER 2 v5 ZERO-TOLERANCE FINAL SUBMISSION AUDIT ===")
-chk("Synchronized to Paper 1 v10 (16,974 runs, sowing-date adaptation title, zero stale 16,344 / 'Sowing & N management')",
-    "16,974" in t2 and "16,344" not in t2 and "sowing-date adaptation of maize and sorghum" in t2 and "Sowing & N management" not in t2)
+chk("Synchronized to Paper 1 v11 Q1 titles (16,974 runs, zero 'APSIM'/'Process-Based' in title, zero stale 16,344 / 'Sowing & N management')",
+    "16,974" in t2 and "16,344" not in t2 and "Elevation-dependent climate impacts and sowing-date adaptation" in t2
+    and "Spatial upscaling and yield-shortfall risk zoning for rainfed maize and sorghum" in p2.paragraphs[0].text
+    and "process-based" not in p2.paragraphs[0].text.lower() and "Sowing & N management" not in t2)
 chk("Canonical 5-model benchmark numbers present (SVR Block-CV 0.698/680, Ens-5 LOPO 0.911/370/0.977, HGB ECE 0.008, SVR ΔY slope 0.804)",
     all(k in t2 for k in ("0.698", "680", "0.911", "370", "0.977", "0.008", "0.804", "0.942")))
 chk("Primary 6-GCM Transient-CO2 Matched-30N Transfer Benchmark (Section 3.5b & Table 7: Block HGB 0.737, LOPO HGB 0.889, LOGO SVR 0.950 / Ens-5 0.948)",
