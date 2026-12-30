@@ -383,10 +383,12 @@ set_p(P[138], P[138].text.replace(
     "rather than a higher-yielding replacement for Highland maize.",
     "rather than a higher-yielding replacement for Highland maize; notably, excluding the two warmest/wettest models (Moderate-4; Table S46a) lifts pooled Highland sorghum further to +12.0% (+3.7% across the sampled 1,875–2,310 m band), reinforcing this conditional diversification hypothesis."))
 
-# P146 (Sec 5.2 Limitations): Update spin-up note to full 6-GCM result!
+# P146 (Sec 5.2 Limitations): Update spin-up note to full 6-GCM result + harmonize 169-171 kg N/ha/yr drawdown!
 set_p(P[146], P[146].text.replace(
     "In addition, profiles were not spun up to SOM equilibrium before baseline/future runs (our 20-year spin-up check deepens nine-profile maize losses by 8.5 pp).",
-    "In addition, the 60-profile primary archive was not spun up to SOM equilibrium before baseline/future runs; our six-GCM 20-year spin-up verification on nine profiles deepens simulated maize losses by 8.4–9.0 pp and overturns the unspun Midland ΔT-only gain (+4.1% → −3.2%), while confirming that wetting dominance and the Midland sowing advantage (+19.2%, DiD +6.0 pp) remain robust across all six GCMs."))
+    "In addition, the 60-profile primary archive was not spun up to SOM equilibrium before baseline/future runs; our six-GCM 20-year spin-up verification on nine profiles deepens simulated maize losses by 8.4–9.0 pp and overturns the unspun Midland ΔT-only gain (+4.1% → −3.2%), while confirming that wetting dominance and the Midland sowing advantage (+19.2%, DiD +6.0 pp) remain robust across all six GCMs.").replace(
+    "APSIM's simulated organic-N drawdown (163–172 kg N ha⁻¹ yr⁻¹)",
+    "APSIM's simulated baseline organic-N drawdown (169–171 kg N ha⁻¹ yr⁻¹; 222 kg N ha⁻¹ yr⁻¹ under SSP5-8.5)"))
 
 # P150 (Sec 6 Conclusions): Clean v10 synthesis with conditional wet-end framing, 6-GCM spin-up qualification & uncalibrated scope!
 set_p(P[150], (

@@ -1,0 +1,9 @@
+Archive,Feature_Set,Model,BlockCV_R2,BlockCV_RMSE,LOPO_R2,LOPO_RMSE,LOGO_R2,LOGO_RMSE,LOGO_ROC
+"Primary 6-GCM (4,320)",Base 18 pure-APSIM (2 cat + 16 cont),HGB,0.721,508.9,0.884,328.3,0.93,254.0,0.993
+"Primary 6-GCM (4,320)",Base 18 pure-APSIM (2 cat + 16 cont),SVR,0.698,529.1,0.785,446.8,0.935,245.2,0.993
+"Primary 6-GCM (4,320)","+Paper 1 v10 Transfer (24 vars: +CO2, WetDay, Max5d, DryDays, PAWC, ActiveSON)",HGB,0.737,493.8,0.889,320.3,0.934,247.8,0.993
+"Primary 6-GCM (4,320)","+Paper 1 v10 Transfer (24 vars: +CO2, WetDay, Max5d, DryDays, PAWC, ActiveSON)",SVR,0.632,584.4,0.828,399.6,0.95,216.1,0.996
+"Canonical 6-Cultivar (4,320)",Canonical 20 pure-APSIM (4 cat + 16 cont),HGB,0.644,738.7,0.91,371.3,,,0.97
+"Canonical 6-Cultivar (4,320)",Canonical 20 pure-APSIM (4 cat + 16 cont),SVR,0.698,680.3,0.875,437.9,,,0.965
+"Canonical 6-Cultivar (4,320)","+Paper 1 Soil Transfer (22 vars: +PAWC_mm, Active_SON_2m_kgha)",HGB,0.653,729.6,0.908,375.3,,,0.969
+"Canonical 6-Cultivar (4,320)","+Paper 1 Soil Transfer (22 vars: +PAWC_mm, Active_SON_2m_kgha)",SVR,0.645,737.7,0.853,474.7,,,0.968

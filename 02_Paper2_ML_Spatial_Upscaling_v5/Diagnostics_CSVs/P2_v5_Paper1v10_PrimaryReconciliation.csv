@@ -1,0 +1,13 @@
+Benchmark_Stratum,APSIM_Primary_ROM,LOPO_Ens5_ROM,LOGO_Ens5_ROM,APSIM_pShort_pct,LOPO_Ens5_pShort_pct
+Fixed Maize Basin SSP2-4.5,-8.5,-7.7,-8.2,13.4,11.9
+Fixed Maize Basin SSP5-8.5,-13.6,-13.3,-14.1,16.1,15.0
+Adapted Maize Lowland SSP5-8.5,-20.9,-18.7,-21.2,28.6,24.8
+Adapted Maize Midland SSP5-8.5,-7.5,-8.4,-8.7,5.9,7.4
+Adapted Maize Highland SSP5-8.5,-4.5,-5.9,-5.3,6.6,6.6
+Adapted Sorghum Lowland SSP5-8.5,-11.5,-11.4,-12.0,26.4,24.7
+Adapted Sorghum Midland SSP5-8.5,-5.5,-5.3,-5.5,5.7,6.1
+Adapted Sorghum Highland SSP2-4.5,8.4,5.7,7.8,2.8,2.8
+Adapted Sorghum Highland SSP5-8.5,9.2,5.7,8.3,4.0,4.7
+Highland Sorghum <=2400m SSP5-8.5,0.2,-0.8,-0.1,5.5,5.4
+Highland Sorghum >2400m SSP5-8.5,29.8,19.8,27.4,1.3,3.2
+Upper-Lowland (15) Maize Ad SSP5,-20.9,-18.2,-20.3,19.9,16.4
