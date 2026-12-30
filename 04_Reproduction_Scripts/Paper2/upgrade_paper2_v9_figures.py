@@ -201,14 +201,14 @@ for ri, (cr, clbl, plbls) in enumerate(rows_cfg):
         if ci == 0: a.set_ylabel("Latitude (°N)", fontsize=7.2)
         if ri == 1: a.set_xlabel("Longitude (°E)", fontsize=7.2)
 
-fig.subplots_adjust(left=0.07, right=0.98, top=0.93, bottom=0.14, wspace=0.14, hspace=0.22)
+fig.subplots_adjust(left=0.07, right=0.97, top=0.90, bottom=0.15, wspace=0.14, hspace=0.24)
 
 # Clean horizontal colorbars & quadrant legend along bottom
-cax0 = fig.add_axes([0.09, 0.055, 0.25, 0.018])
+cax0 = fig.add_axes([0.08, 0.055, 0.25, 0.018])
 cb0 = fig.colorbar(im0, cax=cax0, orientation="horizontal")
 cb0.set_label("6-GCM mean yield (t ha$^{-1}$)", fontsize=6.8); cb0.ax.tick_params(labelsize=6.2)
 
-cax1 = fig.add_axes([0.39, 0.055, 0.25, 0.018])
+cax1 = fig.add_axes([0.38, 0.055, 0.25, 0.018])
 cb1 = fig.colorbar(im1, cax=cax1, orientation="horizontal")
 cb1.set_label("6-GCM shortfall probability (navy = $\\tau$ 0.30)", fontsize=6.8); cb1.ax.tick_params(labelsize=6.2)
 
@@ -217,8 +217,8 @@ q_handles = [
     mpatches.Patch(facecolor="#C84B31", edgecolor="#444", lw=0.5, label="Inside AOA: High risk (≥0.30)"),
     mpatches.Patch(facecolor="#CBD5E1", edgecolor="#444", lw=0.5, hatch="////", label="Outside AOA (DI > 2.22)"),
 ]
-fig.legend(handles=q_handles, loc="lower right", bbox_to_anchor=(0.99, 0.025), ncol=1, frameon=True,
-           facecolor="white", edgecolor="#CBD5E1", fontsize=6.2)
+fig.legend(handles=q_handles, loc="lower right", bbox_to_anchor=(0.97, 0.025), ncol=1, frameon=True,
+           facecolor="white", edgecolor="#CBD5E1", fontsize=6.1)
 
 save_q1(fig, "Fig5_P2_Spatial_Yield_and_ShortfallRisk_Maps_300dpi", FIG_DIR)
 print("  [v9-2/3] Updated Fig12 (Fig5_P2_Spatial_Yield_and_ShortfallRisk_Maps_300dpi)", flush=True)
