@@ -2,11 +2,11 @@
 
 This repository provides the reproducible simulation summary archives, validation datasets, diagnostic outputs, Python scripts, representative APSIM NextGen templates, and companion manuscripts (Word `.docx`, compiled `.pdf`, and LaTeX `.tex`) for two linked studies across the Omo–Gibe River Basin, southwestern Ethiopia (60 elevation-stratified soil–climate profiles spanning 365–3,428 m a.s.l.):
 
-1. **Paper 1 (v8 — Process-Based Sensitivity Assessment):**
+1. **Paper 1 (v9 — Process-Based Sensitivity Assessment):**
    *Climate-change impacts and adaptation of maize and sorghum across agro-ecological zones of the Omo-Gibe Basin, Ethiopia: an elevation-stratified APSIM NextGen sensitivity assessment*
    - Wallelgn Melese Tema, Awoke Guadie, Abdulatif Zerga, and Hamid Boucika
-   - **16,074 unique 30-year APSIM NextGen simulations (482,220 simulated site-years; 100% Gregorian completion)** + 1,428 non-additive daily-logging re-executions, led by individual-GCM model-by-model pairing under transient SSP CO₂ (369 → 575 / 936 ppm) at matched nitrogen supply (30 kg N ha⁻¹).
-   - Files: `01_Paper1_APSIM_Sensitivity_v8/Manuscripts/Manuscript_v8_Validated.{docx,pdf}` and `Supplementary_Material_v8_Validated.{docx,pdf}`.
+   - **16,344 unique APSIM NextGen simulations (16,326 thirty-year runs + 18 fifty-year spin-up runs = 490,680 simulated site-years; 100% completion)** + 1,473 non-additive daily-logging re-executions, led by individual-GCM model-by-model pairing under transient SSP CO₂ (369 → 575 / 936 ppm) at matched nitrogen supply (30 kg N ha⁻¹), with a 216-run six-GCM ΔT vs. ΔP delta-perturbation factorial, true closed N mass balance including active denitrification (`DenitrifiedN`), 20-year SOM spin-up check, wet-end (`ACCESS-CM2`) and moderate (`MRI-ESM2-0`) onset-threshold tests, and Leave-One-GCM-Out / Moderate-4 uncertainty checks.
+   - Files: `01_Paper1_APSIM_Sensitivity_v9/Manuscripts/Manuscript_v9_Validated.{docx,pdf}` and `Supplementary_Material_v9_Validated.{docx,pdf}`.
 
 2. **Paper 2 (v4 — Five-Family ML Emulation & Spatial Risk Zoning):**
    *Spatial Upscaling and Yield-Shortfall Risk Zoning of Process-Based Maize and Sorghum Simulations Across the Omo–Gibe Basin, Ethiopia*
@@ -19,7 +19,7 @@ This repository provides the reproducible simulation summary archives, validatio
 - **Python:** Python 3.12 (`numpy`, `pandas`, `scipy 1.18.0`, `scikit-learn 1.9.0`, `statsmodels 0.14.6`, `matplotlib`, `rasterio`, `netCDF4`, `python-docx`, `pypdf`)
 
 ## Repository Structure
-- `01_Paper1_APSIM_Sensitivity_v8/` — Final Paper 1 v8 manuscripts (`.docx`, `.pdf`), supplementary material, verified diagnostic CSVs (CHIRTS `>35 °C`, 36-cell pre/post-EQM audit, primary 6-GCM variance decomposition, closed 30-year N balance, half-SOM `0.50 × OC`, sowing-rule threshold sensitivity, Highland `2,200/2,400/2,600 m` cutoff checks), and 300-DPI figures.
+- `01_Paper1_APSIM_Sensitivity_v9/` — Final Paper 1 v9 manuscripts (`.docx`, `.pdf`), supplementary material (`Tables S0–S49`), verified diagnostic CSVs (6-GCM ΔT/ΔP factorial, closed N balance with active denitrification & 30-yr SOM drift, 20-year spin-up, half-SOM `0.50 × OC`, MRI & ACCESS onset-threshold checks, LOGO / Moderate-4 GCM sensitivity, CHIRTS `>35 °C`, 36-cell pre/post-EQM audit, primary 6-GCM variance decomposition, Highland `2,200/2,400/2,600 m` cutoffs), and 300-DPI figures.
 - `02_Paper2_ML_Spatial_Upscaling_v4/` — Final Paper 2 v4 manuscripts (`.docx`, `.pdf`, `.tex`), supplementary material, 5-model benchmark/bootstrap/change-signal/ablation/AOA CSVs, and 300-DPI figures.
 - `03_Canonical_Datasets_and_Templates/` — Canonical 4,320-run summary archive (`OmoGibe_V6_Canonical_4320_Base.csv`), 1,200-record empirical evaluation dataset (CIMMYT TAMASA 2016 `n = 329`, CSA 1996–2022, HarvestStat Africa v1.2), master validation statistics, and representative APSIM NextGen `.apsimx` templates.
 - `04_Reproduction_Scripts/` — End-to-end Python scripts for APSIM execution, diagnostics, 5-family ML training, figure rendering, document compilation, and zero-tolerance consistency audits.

@@ -1,0 +1,9 @@
+GCM_Subset,n_GCMs,Mz_Fx_SSP245_Basin,Mz_Fx_SSP585_Basin,Mz_Fx_SSP585_SPAM,Mid_Mz_AdVsFx_pct,Mid_Mz_AdVsFx_kgha,Mid_Mz_DiD_pp,UpLow15_Mz_AdVsFx_pct,High_Mz_AdVsFx_pct,High_Sg_SSP245_All20,High_Sg_SSP585_All20,High_Sg_SSP585_le2400
+All 6 GCMs,6,-8.5,-13.6,-12.2,18.1,715.0,7.6,-5.0,3.2,8.4,9.2,0.2
+Drop ACCESS-CM2,5,-8.2,-11.9,-10.8,17.1,692.0,6.9,-4.9,3.9,8.6,9.9,1.1
+Drop CMCC-ESM2,5,-8.8,-15.6,-14.3,19.8,770.0,9.5,-4.5,3.8,7.8,8.0,-0.9
+Drop EC-Earth3,5,-7.6,-11.9,-10.2,17.9,723.0,7.4,-5.1,1.8,8.9,10.3,1.2
+Drop MPI-ESM1-2-HR,5,-10.0,-15.3,-14.1,19.2,744.0,8.4,-5.6,3.6,8.0,8.5,-1.1
+Drop MRI-ESM2-0,5,-9.0,-15.3,-13.7,17.3,668.0,7.2,-7.2,2.4,7.7,7.9,-1.2
+Drop UKESM1-0-LL,5,-7.3,-11.6,-10.1,17.1,693.0,6.5,-2.7,3.7,9.2,10.8,2.1
+Moderate 4 (excl. UKESM & ACCESS),4,-6.6,-9.0,-7.9,15.6,660.0,5.3,-2.0,4.7,9.7,12.0,3.7

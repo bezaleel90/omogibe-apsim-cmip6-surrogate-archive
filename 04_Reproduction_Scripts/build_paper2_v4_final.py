@@ -6,7 +6,7 @@ Build Final Submission-Ready Companion Paper 2 Version 4:
   - Paper2_Eben_RunConfirmation_Package_v4.zip
 
 Upgrades from v3 (4 ML families) to 5 genuinely distinct ML model families (HGB, RF, ET, SVR, MLP)
-plus 2 ensembles (Ens-5, HGB+ET), synchronized with Paper 1 v8 (16,074 unique runs) and embedding
+plus 2 ensembles (Ens-5, HGB+ET), synchronized with Paper 1 v8 (16,344 unique runs) and embedding
 https://github.com/bezaleel90/omogibe-apsim-cmip6-surrogate-archive.
 """
 import os, subprocess, zipfile
@@ -59,12 +59,12 @@ short_m5 = {
     "Tree-Boosted Ensemble (HGB+ET)": "HGB+ET (Tree Ens.)",
 }
 
-# Table 1 (aligned with Paper 1 v8 16,074-run ledger)
+# Table 1 (aligned with Paper 1 v8 16,344-run ledger)
 t1_hdr = v3mod.t1_hdr; t1_aln = v3mod.t1_aln
 t1_rows = [list(r) for r in v3mod.t1_rows]
 t1_rows[5][2] = (
     "Balanced primary factorial (60 × 6 × 3 × 4 = 4,320 thirty-year daily runs; 2,160 maize, 2,160 sorghum; "
-    "129,600 annual harvests; zero missing runs), shared with the 16,074-run companion sensitivity archive "
+    "129,600 annual harvests; zero missing runs), shared with the 16,344-run companion sensitivity archive "
     "(Tema et al., in review) and audited here alongside its 4,320 full 30-year individual-GCM runs."
 )
 
@@ -233,7 +233,7 @@ for sec_title, items in v3mod.MS_SECTIONS:
             if txt.startswith("Shared-archive disclosure and distinct scientific contribution:"):
                 txt = txt.replace("four algorithmic families", "five genuinely distinct algorithmic families (HGB, RF, ET, SVR, MLP)") \
                          .replace("4,320-run full 30-year individual-GCM archive produced in Tema et al. (in review)",
-                                  "4,320-run constant-350-ppm individual-GCM archive from the 16,074-run companion sensitivity study (Tema et al., in review)")
+                                  "4,320-run constant-350-ppm individual-GCM archive from the 16,344-run companion sensitivity study (Tema et al., in review)")
             elif txt.startswith("To resolve these methodological and regional gaps simultaneously"):
                 txt = txt.replace("four distinct machine-learning families (HGB, RF, ET, MLP)",
                                   "five genuinely distinct machine-learning families (HGB, RF, ET, SVR, MLP)") \
@@ -376,7 +376,7 @@ for sec_title, items in v3mod.MS_SECTIONS:
                     "The complete 4,320-run APSIM NextGen summary archive, five-family 60-profile leave-one-profile-out and "
                     "5-block spatial-block CV predictions, 18-metric benchmark and ablation tables, 19-stratum subgroup diagnostics, "
                     "and standalone Python reproduction scripts are publicly archived at " + GITHUB + " alongside the companion "
-                    "16,074-run sensitivity assessment (Tema et al., in review), with a persistent Zenodo DOI to be minted upon "
+                    "16,344-run sensitivity assessment (Tema et al., in review), with a persistent Zenodo DOI to be minted upon "
                     "manuscript acceptance."
                 )
             new_items.append(("p", txt))
