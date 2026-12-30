@@ -1,0 +1,19 @@
+crop,cultivar,zone,Profiles,Mean,Fail
+Maize,Dekalb_XL82,"Highland (>=1,850 m)",20,4756.067012624001,0.0
+Maize,Dekalb_XL82,"Lowland (<1,200 m)",20,4316.810349066924,15.0
+Maize,Dekalb_XL82,"Midland (1,200-1,850 m)",20,5219.7150382444615,0.0
+Maize,GH_5009,"Highland (>=1,850 m)",20,4597.51297958273,0.0
+Maize,GH_5009,"Lowland (<1,200 m)",20,4042.173305255991,15.0
+Maize,GH_5009,"Midland (1,200-1,850 m)",20,5116.369911567643,0.0
+Maize,malawi_local,"Highland (>=1,850 m)",20,2589.8734054797023,0.0
+Maize,malawi_local,"Lowland (<1,200 m)",20,2311.715505535285,15.0
+Maize,malawi_local,"Midland (1,200-1,850 m)",20,2709.6116313361863,0.0
+Sorghum,Buster,"Highland (>=1,850 m)",20,3252.651372480598,0.0
+Sorghum,Buster,"Lowland (<1,200 m)",20,3402.829417809061,15.0
+Sorghum,Buster,"Midland (1,200-1,850 m)",20,4225.880197729065,0.0
+Sorghum,early,"Highland (>=1,850 m)",20,2986.275207225608,0.0
+Sorghum,early,"Lowland (<1,200 m)",20,2646.5164550687796,15.0
+Sorghum,early,"Midland (1,200-1,850 m)",20,3407.447000940473,0.0
+Sorghum,medium,"Highland (>=1,850 m)",20,3239.5638733441792,0.0
+Sorghum,medium,"Lowland (<1,200 m)",20,3177.4518092055396,15.0
+Sorghum,medium,"Midland (1,200-1,850 m)",20,4010.7966843225804,0.0

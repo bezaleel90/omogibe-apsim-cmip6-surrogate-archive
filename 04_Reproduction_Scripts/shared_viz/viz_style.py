@@ -19,7 +19,8 @@ from matplotlib.ticker import FuncFormatter
 import shapefile
 
 STYLE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "q1_pub.mplstyle")
-BASIN_SHP  = os.path.abspath("shapefile_extracted/shapefile/omo_gibe.shp")
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+BASIN_SHP  = os.path.join(PROJECT_ROOT, "04_Data_and_Archives", "Geospatial_and_Core", "shapefile_extracted", "shapefile", "omo_gibe.shp")
 
 # Print widths in inches (Elsevier / Nature standard)
 W_SINGLE = 90.0 / 25.4    # 3.54 in
@@ -113,7 +114,7 @@ def add_outside_legend(ax, ncol=3, y=1.02, fontsize=7.2, **kwargs):
     kw.update(kwargs)
     return ax.legend(**kw)
 
-def save_q1(fig, stem, out_dir=".", dpi=450, pad_inches=0.14):
+def save_q1(fig, stem, out_dir=".", dpi=450, pad_inches=0.14, extra_artists=None):
     """Export both high-DPI PNG and editable TrueType vector PDF with generous margin."""
     os.makedirs(out_dir, exist_ok=True)
     png_p = os.path.join(out_dir, stem + ".png")
@@ -121,6 +122,8 @@ def save_q1(fig, stem, out_dir=".", dpi=450, pad_inches=0.14):
     extra = [lg for lg in getattr(fig, "legends", [])]
     if getattr(fig, "_suptitle", None) is not None:
         extra.append(fig._suptitle)
+    if extra_artists:
+        extra.extend(extra_artists)
     kw = dict(bbox_inches="tight", pad_inches=pad_inches)
     if extra:
         kw["bbox_extra_artists"] = extra
