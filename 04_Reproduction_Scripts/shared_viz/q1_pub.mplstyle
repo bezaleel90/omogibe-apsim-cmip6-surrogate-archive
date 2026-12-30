@@ -1,0 +1,49 @@
+# Shared Q1 Scientific Publication Style (Nature / Elsevier Agricultural Systems / EMS)
+font.family: sans-serif
+font.sans-serif: DejaVu Sans, Arial, Helvetica
+mathtext.fontset: dejavusans
+
+font.size: 8.0
+axes.titlesize: 8.5
+axes.titleweight: bold
+axes.labelsize: 8.0
+xtick.labelsize: 7.5
+ytick.labelsize: 7.5
+legend.fontsize: 7.2
+legend.title_fontsize: 7.5
+
+axes.edgecolor: 222222
+axes.linewidth: 0.7
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+grid.color: CBD5E1
+grid.linestyle: --
+grid.linewidth: 0.55
+grid.alpha: 0.45
+
+xtick.direction: out
+ytick.direction: out
+xtick.major.width: 0.7
+ytick.major.width: 0.7
+xtick.major.size: 3.2
+ytick.major.size: 3.2
+xtick.color: 222222
+ytick.color: 222222
+
+legend.frameon: False
+legend.borderpad: 0.3
+legend.handlelength: 1.5
+legend.columnspacing: 1.0
+
+lines.linewidth: 1.5
+lines.markersize: 4.5
+patch.linewidth: 0.6
+
+figure.dpi: 150
+savefig.dpi: 450
+savefig.bbox: tight
+savefig.pad_inches: 0.06
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
