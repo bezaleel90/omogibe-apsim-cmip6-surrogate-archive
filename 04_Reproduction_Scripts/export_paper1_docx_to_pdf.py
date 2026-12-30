@@ -96,6 +96,11 @@ def render_paragraph_xml_html(p):
         rPr = r_el.find(qn("w:rPr"))
         is_b = rPr is not None and rPr.find(qn("w:b")) is not None and rPr.find(qn("w:b")).get(qn("w:val")) not in ("0", "false")
         is_i = rPr is not None and rPr.find(qn("w:i")) is not None and rPr.find(qn("w:i")).get(qn("w:val")) not in ("0", "false")
+        va = rPr.find(qn("w:vertAlign")).get(qn("w:val")) if (rPr is not None and rPr.find(qn("w:vertAlign")) is not None) else None
+        if va == "superscript":
+            esc = f"<sup>{esc}</sup>"
+        elif va == "subscript":
+            esc = f"<sub>{esc}</sub>"
         if is_b and is_i:
             out.append(f"<b><i>{esc}</i></b>")
         elif is_b:

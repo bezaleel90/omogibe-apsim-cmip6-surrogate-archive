@@ -2,11 +2,11 @@
 
 This repository provides the reproducible simulation summary archives, validation datasets, diagnostic outputs, 300-DPI figures, Python scripts, and representative APSIM NextGen templates for two linked studies across the Omo–Gibe River Basin, southwestern Ethiopia (60 elevation-stratified soil–climate profiles spanning 365–3,428 m a.s.l.). Unpublished manuscript and supplementary text files are intentionally withheld from this public repository during peer review.
 
-1. **Paper 1 (v9 — Process-Based Sensitivity Assessment):**
-   *Climate-change impacts and adaptation of maize and sorghum across agro-ecological zones of the Omo-Gibe Basin, Ethiopia: an elevation-stratified APSIM NextGen sensitivity assessment*
+1. **Paper 1 (v10 — Process-Based Sensitivity Assessment):**
+   *Climate-change impacts and sowing-date adaptation of maize and sorghum across agro-ecological zones of the Omo-Gibe Basin, Ethiopia: an elevation-stratified APSIM NextGen sensitivity assessment*
    - Wallelgn Melese Tema, Awoke Guadie, Abdulatif Zerga, and Hamid Boucika
-   - **16,344 unique APSIM NextGen simulations (16,326 thirty-year runs + 18 fifty-year spin-up runs = 490,680 simulated site-years; 100% completion)** + 1,473 non-additive daily-logging re-executions, led by individual-GCM model-by-model pairing under transient SSP CO₂ (369 → 575 / 936 ppm) at matched nitrogen supply (30 kg N ha⁻¹), with a 216-run six-GCM ΔT vs. ΔP delta-perturbation factorial, true closed N mass balance including active denitrification (`DenitrifiedN`), 20-year SOM spin-up check, wet-end (`ACCESS-CM2`) and moderate (`MRI-ESM2-0`) onset-threshold tests, and Leave-One-GCM-Out / Moderate-4 uncertainty checks.
-   - Archived outputs: `01_Paper1_APSIM_Sensitivity_v9/Diagnostics_CSVs/` and `01_Paper1_APSIM_Sensitivity_v9/Figures_300dpi/`.
+   - **16,974 unique APSIM NextGen simulations (16,326 thirty-year runs + 648 fifty-year spin-up runs = 522,180 simulated site-years; 100% completion)** + 1,473 non-additive daily-logging re-executions, led by individual-GCM model-by-model pairing under transient SSP CO₂ (369 → 575 / 936 ppm) at matched nitrogen supply (30 kg N ha⁻¹), with unspun (216 runs) and 20-year spun-up (432 runs) six-GCM ΔT vs. ΔP factorials, a complete 216-run six-GCM 20-year SOM spin-up fixed-vs-adapted benchmark, near-closed N mass balance (93–95% closure) including active denitrification (`DenitrifiedN`), wet-end (`ACCESS-CM2`) and moderate (`MRI-ESM2-0`) onset-threshold tests, and Leave-One-GCM-Out / Moderate-4 uncertainty checks.
+   - Archived outputs: `01_Paper1_APSIM_Sensitivity_v10/Diagnostics_CSVs/` and `01_Paper1_APSIM_Sensitivity_v10/Figures_300dpi/`.
 
 2. **Paper 2 (v4 — Five-Family ML Emulation & Spatial Risk Zoning):**
    *Spatial Upscaling and Yield-Shortfall Risk Zoning of Process-Based Maize and Sorghum Simulations Across the Omo–Gibe Basin, Ethiopia*
@@ -19,7 +19,7 @@ This repository provides the reproducible simulation summary archives, validatio
 - **Python:** Python 3.12 (`numpy`, `pandas`, `scipy 1.18.0`, `scikit-learn 1.9.0`, `statsmodels 0.14.6`, `matplotlib`, `rasterio`, `netCDF4`, `python-docx`, `pypdf`)
 
 ## Repository Structure
-- `01_Paper1_APSIM_Sensitivity_v9/` — Verified diagnostic CSVs (6-GCM ΔT/ΔP factorial, closed N balance with active denitrification & 30-yr SOM drift, 20-year spin-up, half-SOM `0.50 × OC`, MRI & ACCESS onset-threshold checks, LOGO / Moderate-4 GCM sensitivity, CHIRTS `>35 °C`, 36-cell pre/post-EQM audit, primary 6-GCM variance decomposition, Highland `2,200/2,400/2,600 m` cutoffs) and 300-DPI figures.
+- `01_Paper1_APSIM_Sensitivity_v10/` — Verified diagnostic CSVs (unspun & 20-year spun-up 6-GCM ΔT/ΔP factorials, full 6-GCM 20-year spin-up fixed-vs-adapted benchmark, near-closed N balance with active denitrification & 30-yr SOM drift, half-SOM `0.50 × OC`, MRI & ACCESS onset-threshold checks, LOGO / Moderate-4 GCM sensitivity, CHIRTS `>35 °C`, 36-cell pre/post-EQM audit, primary 6-GCM variance decomposition, Highland `2,200/2,400/2,600 m` cutoffs) and 300-DPI figures.
 - `02_Paper2_ML_Spatial_Upscaling_v4/` — Five-model benchmark, bootstrap, change-signal, ablation, and AOA diagnostic CSVs and 300-DPI figures.
 - `03_Canonical_Datasets_and_Templates/` — Canonical 4,320-run summary archive (`OmoGibe_V6_Canonical_4320_Base.csv`), 1,200-record empirical evaluation dataset (CIMMYT TAMASA 2016 `n = 329`, CSA 1996–2022, HarvestStat Africa v1.2), master validation statistics, and representative APSIM NextGen `.apsimx` templates.
 - `04_Reproduction_Scripts/` — End-to-end Python scripts for APSIM execution, diagnostics, 5-family ML training, figure rendering, document compilation, and zero-tolerance consistency audits.
