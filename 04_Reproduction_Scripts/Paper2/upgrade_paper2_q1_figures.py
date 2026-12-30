@@ -734,7 +734,7 @@ ax.axvline(0, color="#111111", lw=0.85); ax.set_yticks(yp9); ax.set_yticklabels(
 ax.set_xlabel("Local marginal shift ($\\Delta p$, unseen sites)")
 ax.set_title("Local XAI at 3 unseen hold-out sites", fontsize=7.7, pad=30)
 ax.grid(axis="x"); panel_label(ax, "d", x=-0.24, y=1.14); add_outside_legend(ax, ncol=2, y=1.01, fontsize=5.8)
-fig.subplots_adjust(left=0.23, right=0.89, top=0.92, bottom=0.09, wspace=0.42, hspace=0.46)
+fig.tight_layout(w_pad=2.2, h_pad=1.6)
 save_q1(fig, "Fig_Q1_ExplainableAI_MarginalSHAP_and_2DInteractions_300dpi", FIG_DIR, pad_inches=0.18)
 print("  [9/13] Fig_Q1_ExplainableAI_MarginalSHAP_and_2DInteractions_300dpi", flush=True)
 
