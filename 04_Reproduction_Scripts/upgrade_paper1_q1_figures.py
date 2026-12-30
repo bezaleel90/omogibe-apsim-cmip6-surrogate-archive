@@ -147,7 +147,7 @@ print("  [2/13] Fig2_Workflow_Q1", flush=True)
 # ==============================================================================
 # FIG 3: CLIMATE TRAJECTORIES BY ZONE (Individual-GCM spaghetti + bold mean + [min,max] envelope)
 # ==============================================================================
-fig, axes = plt.subplots(1, 3, figsize=(W_DOUBLE, 2.55))
+fig, axes = plt.subplots(1, 3, figsize=(W_DOUBLE, 2.95))
 sc_ord = ["historical", "ssp245_end", "ssp585_end"]
 sc_lbl = ["Historical\n(1985–2014)", "SSP2-4.5\n(2070–2099)", "SSP5-8.5\n(2070–2099)"]
 x_sc = np.arange(3)
@@ -174,9 +174,9 @@ for ax, (col, ylab, let) in zip(axes, panels_f3):
     panel_label(ax, let, x=-0.16, y=1.04)
 h_l, l_l = axes[0].get_legend_handles_labels()
 fig.legend(h_l, [f"{z} (6 GCMs: mean & [min, max])" for z in l_l], loc="upper center",
-           bbox_to_anchor=(0.5, 0.99), ncol=3, frameon=False, fontsize=7.1)
-fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.89])
-save_q1(fig, "Fig3_ClimateTrajectories_Q1", OUT_DIR)
+           bbox_to_anchor=(0.5, 0.955), ncol=3, frameon=False, fontsize=7.1)
+fig.tight_layout(rect=[0.0, 0.0, 1.0, 0.84])
+save_q1(fig, "Fig3_ClimateTrajectories_Q1", OUT_DIR, pad_inches=0.18)
 print("  [3/13] Fig3_ClimateTrajectories_Q1", flush=True)
 
 # ==============================================================================
