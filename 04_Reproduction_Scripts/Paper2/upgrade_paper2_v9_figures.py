@@ -191,7 +191,7 @@ for ri, (cr, clbl, plbls) in enumerate(rows_cfg):
                 out_aoa.astype(float), levels=[0.5, 1.5], colors="none", hatches=["////"])
     ax.contour(np.linspace(ext[0], ext[1], aoa.shape[1]), np.linspace(ext[3], ext[2], aoa.shape[0]),
                out_aoa.astype(float), levels=[0.5], colors="#111111", linewidths=0.65, linestyles="--")
-    ax.set_title(f"{clbl}\nRisk–AOA decision quadrants", fontsize=7.6, pad=5)
+    ax.set_title(f"{clbl}\nRisk–AOA decision zones", fontsize=7.6, pad=5)
     panel_label(ax, plbls[2], x=-0.08, y=1.08)
 
     for ci in range(3):

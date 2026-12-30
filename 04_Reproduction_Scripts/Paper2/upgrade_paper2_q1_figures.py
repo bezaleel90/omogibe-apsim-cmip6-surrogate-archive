@@ -601,9 +601,10 @@ for i, vt in enumerate(v_tran):
 ax.set_xticks(xa); ax.set_xticklabels(cats_a, fontsize=6.3, rotation=28, ha="right")
 ax.set_ylim(0.65, 1.02); ax.set_ylabel("Primary 6-GCM yield $R^2$")
 ax.set_title("Physical feature transfer", fontsize=7.6, pad=24)
-ax.grid(axis="y"); panel_label(ax, "c", x=-0.20, y=1.14); add_outside_legend(ax, ncol=2, y=1.01, fontsize=5.9)
+ax.grid(axis="y"); panel_label(ax, "c", x=-0.20, y=1.14)
+leg_7c = ax.legend(loc="lower center", bbox_to_anchor=(0.40, 1.01), ncol=2, frameon=False, fontsize=5.8, columnspacing=0.8, handletextpad=0.4)
 fig.tight_layout(w_pad=1.5)
-save_q1(fig, "Fig5_Q1_APSIM_vs_Surrogate_Reconciliation_300dpi", FIG_DIR)
+save_q1(fig, "Fig5_Q1_APSIM_vs_Surrogate_Reconciliation_300dpi", FIG_DIR, pad_inches=0.18, extra_artists=[leg_7c])
 print("  [7/13] Fig5_Q1_APSIM_vs_Surrogate_Reconciliation_300dpi (scrubbed & dumbbell)", flush=True)
 
 # ==============================================================================
@@ -733,8 +734,8 @@ ax.axvline(0, color="#111111", lw=0.85); ax.set_yticks(yp9); ax.set_yticklabels(
 ax.set_xlabel("Local marginal shift ($\\Delta p$, unseen sites)")
 ax.set_title("Local XAI at 3 unseen hold-out sites", fontsize=7.7, pad=30)
 ax.grid(axis="x"); panel_label(ax, "d", x=-0.24, y=1.14); add_outside_legend(ax, ncol=2, y=1.01, fontsize=5.8)
-fig.tight_layout()
-save_q1(fig, "Fig_Q1_ExplainableAI_MarginalSHAP_and_2DInteractions_300dpi", FIG_DIR)
+fig.subplots_adjust(left=0.23, right=0.89, top=0.92, bottom=0.09, wspace=0.42, hspace=0.46)
+save_q1(fig, "Fig_Q1_ExplainableAI_MarginalSHAP_and_2DInteractions_300dpi", FIG_DIR, pad_inches=0.18)
 print("  [9/13] Fig_Q1_ExplainableAI_MarginalSHAP_and_2DInteractions_300dpi", flush=True)
 
 # ==============================================================================
@@ -763,9 +764,9 @@ for idx_v, (ax, (vk, let, ttl_v, xlbl)) in enumerate(zip(axes.flat, var_meta)):
     if idx_v % 3 == 0: ax.set_ylabel("Annual shortfall probability")
     ax.grid(True); panel_label(ax, let, x=-0.14 if idx_v % 3 == 0 else -0.08, y=1.06)
 h_pdp, l_pdp = axes[0, 0].get_legend_handles_labels()
-leg_pdp = fig.legend(h_pdp, l_pdp, loc="upper center", bbox_to_anchor=(0.5, 1.015), ncol=3, frameon=False, fontsize=7.3)
-fig.tight_layout(rect=[0, 0, 1, 0.94])
-save_q1(fig, "Fig7_Q1_Nonlinear_PartialDependence_6Vars_300dpi", FIG_DIR, extra_artists=[leg_pdp])
+fig.subplots_adjust(top=0.85, bottom=0.11, left=0.09, right=0.98, hspace=0.38, wspace=0.14)
+leg_pdp = fig.legend(h_pdp, l_pdp, loc="upper center", bbox_to_anchor=(0.5, 0.975), ncol=3, frameon=False, fontsize=7.3)
+save_q1(fig, "Fig7_Q1_Nonlinear_PartialDependence_6Vars_300dpi", FIG_DIR, pad_inches=0.18, extra_artists=[leg_pdp])
 print("  [10/13] Fig7_Q1_Nonlinear_PartialDependence_6Vars_300dpi", flush=True)
 
 # ==============================================================================
@@ -874,7 +875,8 @@ ax.set_xlabel("Out-of-profile Dissimilarity Index (DI)"); ax.set_ylabel("Site LO
 ax.set_title("Error-distance profile (DI vs. RMSE)", fontsize=7.8, pad=32)
 ax.set_xlim(0.10, 3.05); ax.set_ylim(100, 1280)
 ax.grid(True); panel_label(ax, "d", x=-0.20, y=1.18); add_outside_legend(ax, ncol=2, y=1.01, fontsize=6.0)
-save_q1(fig, "Fig3_P2_Lowland_Bimodality_and_AOA_Map_300dpi", FIG_DIR)
+fig.subplots_adjust(right=0.90)
+save_q1(fig, "Fig3_P2_Lowland_Bimodality_and_AOA_Map_300dpi", FIG_DIR, pad_inches=0.18)
 print("  [11/13] Fig3_P2_Lowland_Bimodality_and_AOA_Map_300dpi (with LPD & DI-RMSE)", flush=True)
 
 # ==============================================================================
