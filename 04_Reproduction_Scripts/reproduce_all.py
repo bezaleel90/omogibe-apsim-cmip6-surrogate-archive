@@ -6,7 +6,7 @@ Run from the project root:
   python reproduce_all.py --paper1-figs    # Regenerate all 23 Paper 1 Q1 figures (13 main + 10 supp)
   python reproduce_all.py --paper2-figs    # Regenerate all 16 Paper 2 Q1 figures (13 main + 3 supp)
   python reproduce_all.py --sync-paper1    # Re-embed Paper 1 Q1 figures & export clean PDF
-  python reproduce_all.py --build-paper2   # Rebuild Paper 2 v8 manuscript, supplement & zip
+  python reproduce_all.py --build-paper2   # Rebuild Paper 2 v9 manuscript, supplement & zip
   python reproduce_all.py --all            # Run full figure regeneration, builds & strict audits
 """
 import argparse, os, subprocess, sys
@@ -26,7 +26,7 @@ def main():
     ap.add_argument("--paper1-figs", action="store_true", help="Regenerate Paper 1 Main (1-13) & Supp (S1-S10) Q1 figures")
     ap.add_argument("--paper2-figs", action="store_true", help="Regenerate Paper 2 Main (1-13) & Supp (S1-S3) Q1 figures")
     ap.add_argument("--sync-paper1",  action="store_true", help="Re-embed Paper 1 Q1 figures and export Paper 1 PDF")
-    ap.add_argument("--build-paper2", action="store_true", help="Build Paper 2 v8 manuscript, supplement & zip")
+    ap.add_argument("--build-paper2", action="store_true", help="Build Paper 2 v9 manuscript, supplement & zip")
     ap.add_argument("--all",          action="store_true", help="Run full pipeline (figures + builds + audits)")
     args = ap.parse_args()
 
@@ -50,14 +50,15 @@ def main():
     if args.all or args.paper2_figs:
         run_py(r"03_Scripts\Paper2\upgrade_paper2_q1_figures.py")
         run_py(r"03_Scripts\Paper2\upgrade_paper2_supp_and_xai_maps.py")
+        run_py(r"03_Scripts\Paper2\upgrade_paper2_v9_figures.py")
 
     if args.all or args.build_paper2:
-        run_py(r"03_Scripts\Paper2\build_paper2_v8_final.py")
+        run_py(r"03_Scripts\Paper2\build_paper2_v9_final.py")
 
     if args.all or args.audit:
         run_py(r"03_Scripts\Paper1\audit_paper1_v11_strict.py")
-        run_py(r"03_Scripts\Paper2\audit_paper2_v8_strict.py")
-        print("\nALL STRICT SUBMISSION AUDITS PASSED (Paper 1: 10/10 | Paper 2 v8: 13/13)!")
+        run_py(r"03_Scripts\Paper2\audit_paper2_v9_strict.py")
+        print("\nALL STRICT SUBMISSION AUDITS PASSED (Paper 1: 10/10 | Paper 2 v9: 13/13)!")
 
 if __name__ == "__main__":
     main()

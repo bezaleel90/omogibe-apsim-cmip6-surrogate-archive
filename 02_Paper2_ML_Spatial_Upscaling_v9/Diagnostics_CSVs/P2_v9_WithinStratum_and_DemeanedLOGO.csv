@@ -1,0 +1,19 @@
+Diagnostic,Validation,Model,Mean_Stratum_R2,Median_Stratum_R2,Min_Stratum_R2,Max_Stratum_R2,Mean_Stratum_RMSE,WithinDesign_R2,DeltaY_r,DeltaY_R2,DeltaY_Slope,DeltaY_RMSE
+Canonical Within-(Crop x Cultivar x Scenario),5-Block Spatial-Block CV,HGB,0.4548,0.4409,0.2421,0.7568,710.8,0.4616,,,,
+Canonical Within-(Crop x Cultivar x Scenario),5-Block Spatial-Block CV,SVR,0.3937,0.5348,-0.4098,0.7647,707.3,0.488,,,,
+Canonical Within-(Crop x Cultivar x Scenario),5-Block Spatial-Block CV,Ens-5,0.4297,0.454,0.1182,0.784,717.6,0.4546,,,,
+Canonical Within-(Crop x Cultivar x Scenario),60-Profile LOPO-CV,HGB,0.8601,0.8581,0.6902,0.9434,356.1,0.864,,,,
+Canonical Within-(Crop x Cultivar x Scenario),60-Profile LOPO-CV,SVR,0.7469,0.7711,0.4368,0.866,467.2,0.7721,,,,
+Canonical Within-(Crop x Cultivar x Scenario),60-Profile LOPO-CV,Ens-5,0.8344,0.8457,0.6528,0.921,385.8,0.8421,,,,
+Primary 6-GCM Within-(Crop x Mgmt x Scenario),5-Block Spatial-Block CV,HGB,0.7007,0.7361,0.4736,0.8424,448.3,0.6508,,,,
+Primary 6-GCM Within-(Crop x Mgmt x Scenario),5-Block Spatial-Block CV,SVR,0.5662,0.5774,0.4629,0.6443,531.3,0.5456,,,,
+Primary 6-GCM Within-(Crop x Mgmt x Scenario),5-Block Spatial-Block CV,Ens-5,0.6728,0.6849,0.506,0.7939,463.9,0.6384,,,,
+Primary 6-GCM Within-(Crop x Mgmt x Scenario),60-Profile LOPO-CV,HGB,0.8711,0.8728,0.7938,0.9342,293.6,0.8531,,,,
+Primary 6-GCM Within-(Crop x Mgmt x Scenario),60-Profile LOPO-CV,SVR,0.8263,0.8203,0.7457,0.9201,342.8,0.7969,,,,
+Primary 6-GCM Within-(Crop x Mgmt x Scenario),60-Profile LOPO-CV,Ens-5,0.8656,0.8602,0.786,0.9457,301.0,0.8425,,,,
+Primary 6-GCM De-meaned LOGO (Within-Profile Climate & Inter-GCM),6-Fold LOGO-CV,HGB,0.624,0.3981,0.9338,,247.8,0.624,0.873,0.7612,0.7683,273.6
+Primary 6-GCM De-meaned LOGO (Within-Profile Climate & Inter-GCM),6-Fold LOGO-CV,RF,0.5463,0.2737,0.9202,,272.2,0.5463,0.8416,0.7075,0.7157,302.7
+Primary 6-GCM De-meaned LOGO (Within-Profile Climate & Inter-GCM),6-Fold LOGO-CV,ET,0.6178,0.3881,0.9327,,249.8,0.6178,0.8667,0.7508,0.7367,279.4
+Primary 6-GCM De-meaned LOGO (Within-Profile Climate & Inter-GCM),6-Fold LOGO-CV,SVR,0.6189,0.3899,0.9329,,249.5,0.6189,0.8766,0.7676,0.7886,269.9
+Primary 6-GCM De-meaned LOGO (Within-Profile Climate & Inter-GCM),6-Fold LOGO-CV,MLP,0.339,-0.0582,0.8837,,328.6,0.339,0.784,0.6087,0.6021,350.2
+Primary 6-GCM De-meaned LOGO (Within-Profile Climate & Inter-GCM),6-Fold LOGO-CV,Ens-5,0.6378,0.4202,0.9363,,243.2,0.6378,0.8856,0.7785,0.7223,263.5

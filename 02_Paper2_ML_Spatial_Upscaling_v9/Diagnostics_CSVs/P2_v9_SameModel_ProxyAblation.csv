@@ -1,0 +1,33 @@
+Model_Class,Feature_Set,n_features,Validation,n_eval,R2,RMSE,Bias,MappedClass_ROC,MappedClass_PR,MappedClass_F1,MappedClass_MCC,MappedClass_Brier
+HGB,1. Design only (4 vars),4,Random 8-fold CV (leaky),4320,0.3163,1024.5,-0.8,0.6472,0.3039,0.193,0.1038,0.1582
+HGB,1. Design only (4 vars),4,5-Block Spatial-Block CV,4320,0.2024,1106.5,36.1,0.5142,0.2064,0.0891,-0.0629,0.1738
+HGB,1. Design only (4 vars),4,60-Profile LOPO-CV,4320,0.3172,1023.8,-0.0,0.6436,0.2942,0.1951,0.1115,0.1581
+HGB,1. Design only (4 vars),4,12-Profile Unseen Hold-Out,864,0.1673,1136.0,-416.1,0.7318,0.5243,0.1262,0.1025,0.2313
+HGB,2. Pure-APSIM spatial (20 vars),20,Random 8-fold CV (leaky),4320,0.9712,210.2,-1.2,0.9888,0.962,0.8779,0.8478,0.0542
+HGB,2. Pure-APSIM spatial (20 vars),20,5-Block Spatial-Block CV,4320,0.6445,738.7,-161.8,0.8594,0.679,0.6367,0.558,0.1114
+HGB,2. Pure-APSIM spatial (20 vars),20,60-Profile LOPO-CV,4320,0.9102,371.3,6.9,0.9549,0.8643,0.7892,0.7365,0.0739
+HGB,2. Pure-APSIM spatial (20 vars),20,12-Profile Unseen Hold-Out,864,0.9144,364.2,-150.2,0.9491,0.9169,0.7826,0.7027,0.1137
+HGB,3. Pure-APSIM + hydraulic (25 vars),25,Random 8-fold CV (leaky),4320,0.9709,211.2,-0.6,0.9882,0.9608,0.8806,0.8513,0.0547
+HGB,3. Pure-APSIM + hydraulic (25 vars),25,5-Block Spatial-Block CV,4320,0.6288,754.9,-175.8,0.8572,0.6845,0.6283,0.5513,0.1106
+HGB,3. Pure-APSIM + hydraulic (25 vars),25,60-Profile LOPO-CV,4320,0.9071,377.5,9.4,0.9536,0.8613,0.781,0.726,0.0748
+HGB,3. Pure-APSIM + hydraulic (25 vars),25,12-Profile Unseen Hold-Out,864,0.9167,359.3,-152.4,0.9487,0.917,0.7953,0.7195,0.114
+HGB,4. Full +RS/Topo/Aux (74 vars),74,Random 8-fold CV (leaky),4320,0.9716,208.7,-0.8,0.9892,0.9622,0.886,0.8569,0.0536
+HGB,4. Full +RS/Topo/Aux (74 vars),74,5-Block Spatial-Block CV,4320,0.6227,761.0,-165.1,0.8368,0.6854,0.6178,0.5406,0.1105
+HGB,4. Full +RS/Topo/Aux (74 vars),74,60-Profile LOPO-CV,4320,0.8895,411.8,-16.0,0.956,0.8787,0.7813,0.7258,0.0724
+HGB,4. Full +RS/Topo/Aux (74 vars),74,12-Profile Unseen Hold-Out,864,0.8395,498.7,-297.2,0.9585,0.9268,0.7621,0.6981,0.1238
+RF,1. Design only (4 vars),4,Random 8-fold CV (leaky),4320,0.3158,1024.8,-1.1,0.6461,0.3034,0.208,0.117,0.1582
+RF,1. Design only (4 vars),4,5-Block Spatial-Block CV,4320,0.2015,1107.2,37.0,0.5135,0.2064,0.0891,-0.0629,0.1738
+RF,1. Design only (4 vars),4,60-Profile LOPO-CV,4320,0.3165,1024.3,1.8,0.6424,0.2954,0.1912,0.0935,0.1582
+RF,1. Design only (4 vars),4,12-Profile Unseen Hold-Out,864,0.168,1135.5,-415.0,0.7281,0.5212,0.1262,0.1025,0.2314
+RF,2. Pure-APSIM spatial (20 vars),20,Random 8-fold CV (leaky),4320,0.9677,222.8,-0.7,0.9878,0.957,0.8751,0.8439,0.0552
+RF,2. Pure-APSIM spatial (20 vars),20,5-Block Spatial-Block CV,4320,0.5788,804.1,-196.3,0.8596,0.6616,0.6401,0.5613,0.1132
+RF,2. Pure-APSIM spatial (20 vars),20,60-Profile LOPO-CV,4320,0.8713,444.5,12.8,0.9533,0.8388,0.7703,0.7115,0.0798
+RF,2. Pure-APSIM spatial (20 vars),20,12-Profile Unseen Hold-Out,864,0.8325,509.5,-223.9,0.9504,0.9177,0.7583,0.6882,0.1306
+RF,3. Pure-APSIM + hydraulic (25 vars),25,Random 8-fold CV (leaky),4320,0.9676,223.1,-1.6,0.9876,0.9573,0.8781,0.8476,0.0553
+RF,3. Pure-APSIM + hydraulic (25 vars),25,5-Block Spatial-Block CV,4320,0.5379,842.3,-207.9,0.8519,0.6382,0.6236,0.5394,0.1165
+RF,3. Pure-APSIM + hydraulic (25 vars),25,60-Profile LOPO-CV,4320,0.8552,471.5,-2.2,0.9529,0.8382,0.772,0.7132,0.0806
+RF,3. Pure-APSIM + hydraulic (25 vars),25,12-Profile Unseen Hold-Out,864,0.7986,558.7,-266.7,0.9505,0.9128,0.7695,0.6988,0.1382
+RF,4. Full +RS/Topo/Aux (74 vars),74,Random 8-fold CV (leaky),4320,0.9653,230.6,-1.6,0.989,0.9609,0.8874,0.8591,0.0544
+RF,4. Full +RS/Topo/Aux (74 vars),74,5-Block Spatial-Block CV,4320,0.5976,785.9,-167.0,0.8624,0.6955,0.6635,0.5866,0.1103
+RF,4. Full +RS/Topo/Aux (74 vars),74,60-Profile LOPO-CV,4320,0.8528,475.3,-2.0,0.9522,0.8345,0.7668,0.7056,0.0795
+RF,4. Full +RS/Topo/Aux (74 vars),74,12-Profile Unseen Hold-Out,864,0.7818,581.5,-296.8,0.9583,0.9251,0.7667,0.6999,0.1356

@@ -1,0 +1,14 @@
+Predictor,n_pairs,LOO_Pearson_r,LOO_RMSE,LOO_Bias
+Annual_Rain_mm,360,0.993,84.8,-0.76
+Onset_Rain_MAM_mm,360,0.989,32.1,-0.22
+GS_Rain_MJJAS_mm,360,0.995,41.9,-0.39
+WetDay_Freq_pct,360,0.986,0.84,0.0
+Max5Day_Rain_mm,360,0.964,12.92,-0.06
+DryDays_yr,360,0.986,3.08,-0.0
+GS_Tmax_Mean_C,360,0.989,0.44,-0.0
+GS_Tmin_Mean_C,360,0.998,0.27,0.0
+GS_Tmean_C,360,0.996,0.32,0.0
+GS_Hot_Days_GT32C,360,0.932,16.65,0.7
+GS_Extreme_Heat_Days_GT35C,360,0.938,9.2,0.52
+GS_Mean_VPD_kPa,360,0.956,0.18,0.0
+GS_Radn_Mean_MJ,360,0.903,0.94,-0.01

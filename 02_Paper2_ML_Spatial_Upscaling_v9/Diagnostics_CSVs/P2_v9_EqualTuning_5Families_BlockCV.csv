@@ -1,0 +1,11 @@
+Archive,Model,Fixed_R2,Fixed_RMSE,NestedTuned_R2,NestedTuned_RMSE,Delta_R2
+"Canonical 6-Cultivar (4,320)",HGB,0.6445,738.7,0.6418,741.5,-0.0027
+"Canonical 6-Cultivar (4,320)",RF,0.5788,804.1,0.5753,807.4,-0.0036
+"Canonical 6-Cultivar (4,320)",ET,0.6203,763.5,0.6232,760.5,0.0029
+"Canonical 6-Cultivar (4,320)",SVR,0.6619,720.4,0.6698,712.0,0.0078
+"Canonical 6-Cultivar (4,320)",MLP,0.4747,898.0,0.4705,901.5,-0.0042
+"Primary 6-GCM 30N (4,320)",HGB,0.7372,493.8,0.7372,493.8,0.0
+"Primary 6-GCM 30N (4,320)",RF,0.7236,506.4,0.7274,502.9,0.0038
+"Primary 6-GCM 30N (4,320)",ET,0.6987,528.7,0.7061,522.2,0.0073
+"Primary 6-GCM 30N (4,320)",SVR,0.658,563.3,0.6546,566.1,-0.0034
+"Primary 6-GCM 30N (4,320)",MLP,0.4885,688.9,0.4898,688.0,0.0013
